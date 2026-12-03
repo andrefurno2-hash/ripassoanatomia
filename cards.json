@@ -76,4 +76,4184 @@
     "q": "Da quali radici del plesso brachiale è formato il tronco superiore?",
     "a": "C5 e C6"
   }
+ {
+  "id": 1001,
+  "topic": "Organi di senso",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura dell'orecchio rileva le accelerazioni lineari orizzontali?",
+  "a": "Utricolo",
+  "opzioni": [
+   "Utricolo",
+   "Coclea",
+   "Sacculo",
+   "Canali semicircolari"
+  ]
+ },
+ {
+  "id": 1002,
+  "topic": "Encefalo - corteccia e lobi",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Lungo quale solco si trova la corteccia visiva primaria (area 17)?",
+  "a": "Solco calcarino",
+  "opzioni": [
+   "Solco parieto-occipitale",
+   "Solco calcarino",
+   "Solco intraparietale",
+   "Solco collaterale"
+  ]
+ },
+ {
+  "id": 1003,
+  "topic": "Midollo spinale",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quanti segmenti cervicali ha il midollo spinale?",
+  "a": "Otto",
+  "opzioni": [
+   "Cinque",
+   "Sette",
+   "Otto",
+   "Dodici"
+  ]
+ },
+ {
+  "id": 1004,
+  "topic": "Midollo spinale",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "In quali segmenti si trova la colonna intermedio-laterale (neuroni pregangliari simpatici)?",
+  "a": "T1-L2",
+  "opzioni": [
+   "C1-C8",
+   "S2-S4",
+   "L3-S1",
+   "T1-L2"
+  ]
+ },
+ {
+  "id": 1005,
+  "topic": "Nuclei della base",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale è la principale struttura di output GABAergico dei nuclei della base verso il talamo?",
+  "a": "Globo pallido interno",
+  "opzioni": [
+   "Globo pallido interno",
+   "Globo pallido esterno",
+   "Nucleo subtalamico",
+   "Nucleo caudato"
+  ]
+ },
+ {
+  "id": 1006,
+  "topic": "Sistema nervoso periferico",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale nervo si divide a livello del ginocchio nei nervi tibiale e peroneo comune?",
+  "a": "Nervo ischiatico",
+  "opzioni": [
+   "Nervo safeno",
+   "Nervo ischiatico",
+   "Nervo otturatorio",
+   "Nervo femorale"
+  ]
+ },
+ {
+  "id": 1007,
+  "topic": "Nervi cranici",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Da quale forame esce la branca mascellare del trigemino (V2)?",
+  "a": "Forame rotondo",
+  "opzioni": [
+   "Fessura orbitaria superiore",
+   "Forame lacero",
+   "Forame rotondo",
+   "Forame ovale"
+  ]
+ },
+ {
+  "id": 1008,
+  "topic": "Sistema nervoso periferico",
+  "d": 1,
+  "tipo": "scelta multipla",
+  "q": "Quanti nervi spinali sono presenti nell'uomo?",
+  "a": "31 paia",
+  "opzioni": [
+   "33 paia",
+   "12 paia",
+   "24 paia",
+   "31 paia"
+  ]
+ },
+ {
+  "id": 1009,
+  "topic": "Clinica neuroanatomica",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale lesione cerebellare provoca atassia ipsilaterale degli arti?",
+  "a": "Emisfero cerebellare",
+  "opzioni": [
+   "Emisfero cerebellare",
+   "Verme cerebellare",
+   "Lobo flocculonodulare",
+   "Nucleo rosso"
+  ]
+ },
+ {
+  "id": 1010,
+  "topic": "Ventricoli e liquor",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura mette in comunicazione il terzo con il quarto ventricolo?",
+  "a": "Acquedotto cerebrale",
+  "opzioni": [
+   "Forame di Luschka",
+   "Acquedotto cerebrale",
+   "Forame di Magendie",
+   "Forame interventricolare"
+  ]
+ },
+ {
+  "id": 1011,
+  "topic": "Ventricoli e liquor",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura mette in comunicazione il quarto ventricolo con lo spazio subaracnoideo lateralmente?",
+  "a": "Forami di Luschka",
+  "opzioni": [
+   "Acquedotto cerebrale",
+   "Forame di Monro",
+   "Forami di Luschka",
+   "Forame di Magendie"
+  ]
+ },
+ {
+  "id": 1012,
+  "topic": "Cervelletto",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "In quale strato si trovano le cellule dei granuli del cervelletto?",
+  "a": "Strato dei granuli",
+  "opzioni": [
+   "Sostanza bianca",
+   "Strato molecolare",
+   "Strato di Purkinje",
+   "Strato dei granuli"
+  ]
+ },
+ {
+  "id": 1013,
+  "topic": "Cervelletto",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Attraverso quale peduncolo il cervelletto riceve la maggior parte delle fibre dal ponte?",
+  "a": "Peduncolo cerebellare medio",
+  "opzioni": [
+   "Peduncolo cerebellare medio",
+   "Peduncolo cerebellare superiore",
+   "Peduncolo cerebellare inferiore",
+   "Peduncolo cerebrale"
+  ]
+ },
+ {
+  "id": 1014,
+  "topic": "Vascolarizzazione",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale arteria collega le due arterie cerebrali anteriori nel circolo di Willis?",
+  "a": "Comunicante anteriore",
+  "opzioni": [
+   "Carotide interna",
+   "Comunicante anteriore",
+   "Comunicante posteriore",
+   "Basilare"
+  ]
+ },
+ {
+  "id": 1015,
+  "topic": "Sistema nervoso periferico",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale nervo innerva il muscolo tibiale anteriore?",
+  "a": "Nervo peroneo profondo",
+  "opzioni": [
+   "Nervo surale",
+   "Nervo tibiale",
+   "Nervo peroneo profondo",
+   "Nervo peroneo superficiale"
+  ]
+ },
+ {
+  "id": 1016,
+  "topic": "Organi di senso",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura dell'orecchio contiene l'organo del Corti?",
+  "a": "Coclea",
+  "opzioni": [
+   "Utricolo",
+   "Canali semicircolari",
+   "Sacculo",
+   "Coclea"
+  ]
+ },
+ {
+  "id": 1017,
+  "topic": "Midollo spinale",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale spazio intervertebrale è tra i più usati per la puntura lombare nell'adulto?",
+  "a": "Tra L3 e L4",
+  "opzioni": [
+   "Tra L3 e L4",
+   "Tra S1 e S2",
+   "Tra T12 e L1",
+   "Tra L1 e L2"
+  ]
+ },
+ {
+  "id": 1018,
+  "topic": "Ventricoli e liquor",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura mette in comunicazione il quarto ventricolo con lo spazio subaracnoideo sulla linea mediana?",
+  "a": "Forame di Magendie",
+  "opzioni": [
+   "Forami di Luschka",
+   "Forame di Magendie",
+   "Acquedotto cerebrale",
+   "Forame di Monro"
+  ]
+ },
+ {
+  "id": 1019,
+  "topic": "Nervi cranici",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale nervo cranico trasmette il gusto del terzo posteriore della lingua?",
+  "a": "Glossofaringeo (IX)",
+  "opzioni": [
+   "Vestibolococleare (VIII)",
+   "Facciale (VII)",
+   "Glossofaringeo (IX)",
+   "Accessorio (XI)"
+  ]
+ },
+ {
+  "id": 1020,
+  "topic": "Ventricoli e liquor",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura separa i due corni anteriori dei ventricoli laterali?",
+  "a": "Setto pellucido",
+  "opzioni": [
+   "Fornice",
+   "Corpo calloso",
+   "Talamo",
+   "Setto pellucido"
+  ]
+ },
+ {
+  "id": 1021,
+  "topic": "Sistema nervoso autonomo",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Dove si trovano i gangli celiaco e mesenterici?",
+  "a": "Davanti all'aorta addominale",
+  "opzioni": [
+   "Davanti all'aorta addominale",
+   "Nel plesso brachiale",
+   "Lungo la colonna cervicale",
+   "Nella parete intestinale"
+  ]
+ },
+ {
+  "id": 1022,
+  "topic": "Nuclei della base",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura forma la parete laterale del corno anteriore del ventricolo laterale?",
+  "a": "Nucleo caudato",
+  "opzioni": [
+   "Fornice",
+   "Nucleo caudato",
+   "Talamo",
+   "Putamen"
+  ]
+ },
+ {
+  "id": 1023,
+  "topic": "Diencefalo",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale nucleo del talamo elabora le informazioni visive?",
+  "a": "Corpo genicolato laterale",
+  "opzioni": [
+   "Nucleo ventrale laterale",
+   "Corpo genicolato mediale",
+   "Corpo genicolato laterale",
+   "Nucleo anteriore"
+  ]
+ },
+ {
+  "id": 1024,
+  "topic": "Vie sensitive",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quali fibre del nervo ottico decussano nel chiasma ottico?",
+  "a": "Quelle della retina nasale",
+  "opzioni": [
+   "Quelle della retina temporale",
+   "Quelle di tutta la retina",
+   "Nessuna fibra",
+   "Quelle della retina nasale"
+  ]
+ },
+ {
+  "id": 1025,
+  "topic": "Sistema nervoso periferico",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale nervo innerva il muscolo quadricipite femorale?",
+  "a": "Nervo femorale",
+  "opzioni": [
+   "Nervo femorale",
+   "Nervo otturatorio",
+   "Nervo ischiatico",
+   "Nervo gluteo superiore"
+  ]
+ },
+ {
+  "id": 1026,
+  "topic": "Encefalo - corteccia e lobi",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale fascio associativo collega l'area di Broca con l'area di Wernicke?",
+  "a": "Fascicolo arcuato",
+  "opzioni": [
+   "Fascicolo longitudinale inferiore",
+   "Fascicolo arcuato",
+   "Fascicolo uncinato",
+   "Fascicolo del cingolo"
+  ]
+ },
+ {
+  "id": 1027,
+  "topic": "Vascolarizzazione",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale arteria dà rami talamo-perforanti al talamo posteromediale?",
+  "a": "Cerebrale posteriore",
+  "opzioni": [
+   "Coroidea anteriore",
+   "Cerebrale media",
+   "Cerebrale posteriore",
+   "Comunicante anteriore"
+  ]
+ },
+ {
+  "id": 1028,
+  "topic": "Meningi",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale spazio si trova tra l'aracnoide e la pia madre?",
+  "a": "Spazio subaracnoideo",
+  "opzioni": [
+   "Spazio subdurale",
+   "Spazio perivascolare",
+   "Spazio epidurale",
+   "Spazio subaracnoideo"
+  ]
+ },
+ {
+  "id": 1029,
+  "topic": "Vascolarizzazione",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale seno venoso decorre nel margine superiore della falce cerebrale?",
+  "a": "Seno sagittale superiore",
+  "opzioni": [
+   "Seno sagittale superiore",
+   "Seno retto",
+   "Seno occipitale",
+   "Seno sagittale inferiore"
+  ]
+ },
+ {
+  "id": 1030,
+  "topic": "Neurofisiologia e istologia",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quali cellule rivestono i ventricoli cerebrali?",
+  "a": "Cellule ependimali",
+  "opzioni": [
+   "Oligodendrociti",
+   "Cellule ependimali",
+   "Astrociti protoplasmatici",
+   "Cellule microgliali"
+  ]
+ },
+ {
+  "id": 1031,
+  "topic": "Ventricoli e liquor",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale idrocefalo si ha per ostruzione dell'acquedotto cerebrale?",
+  "a": "Idrocefalo non comunicante",
+  "opzioni": [
+   "Idrocefalo normoteso",
+   "Idrocefalo post-emorragico",
+   "Idrocefalo non comunicante",
+   "Idrocefalo comunicante"
+  ]
+ },
+ {
+  "id": 1032,
+  "topic": "Ventricoli e liquor",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale ventricolo si trova tra ponte, bulbo e cervelletto?",
+  "a": "Quarto ventricolo",
+  "opzioni": [
+   "Ventricolo laterale",
+   "Terzo ventricolo",
+   "Cavo del setto",
+   "Quarto ventricolo"
+  ]
+ },
+ {
+  "id": 1033,
+  "topic": "Sistema nervoso autonomo",
+  "d": 1,
+  "tipo": "scelta multipla",
+  "q": "Quale divisione del sistema autonomo ha origine toraco-lombare?",
+  "a": "Simpatico",
+  "opzioni": [
+   "Simpatico",
+   "Somatico",
+   "Parasimpatico",
+   "Enterico"
+  ]
+ },
+ {
+  "id": 1034,
+  "topic": "Cervelletto",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale nucleo cerebellare profondo è il più mediale?",
+  "a": "Nucleo del fastigio",
+  "opzioni": [
+   "Nucleo globoso",
+   "Nucleo del fastigio",
+   "Nucleo emboliforme",
+   "Nucleo dentato"
+  ]
+ },
+ {
+  "id": 1035,
+  "topic": "Clinica neuroanatomica",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale sindrome è dovuta a interruzione della via simpatica oculare?",
+  "a": "Sindrome di Horner",
+  "opzioni": [
+   "Sindrome di Weber",
+   "Sindrome di Wallenberg",
+   "Sindrome di Horner",
+   "Sindrome di Parinaud"
+  ]
+ },
+ {
+  "id": 1036,
+  "topic": "Nervi cranici",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "In quale sede emerge il nervo facciale dal tronco encefalico?",
+  "a": "Solco bulbo-pontino",
+  "opzioni": [
+   "Solco ponto-mesencefalico",
+   "Solco bulbare anterolaterale",
+   "Fossa interpeduncolare",
+   "Solco bulbo-pontino"
+  ]
+ },
+ {
+  "id": 1037,
+  "topic": "Midollo spinale",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Che tipo morfologico di neurone è presente nei gangli spinali?",
+  "a": "Pseudounipolare",
+  "opzioni": [
+   "Pseudounipolare",
+   "Anassonico",
+   "Multipolare",
+   "Bipolare"
+  ]
+ },
+ {
+  "id": 1038,
+  "topic": "Riflessi e nuclei dei nervi cranici",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale nucleo del trigemino riceve la sensibilità dolorifica del volto?",
+  "a": "Nucleo spinale",
+  "opzioni": [
+   "Nucleo mesencefalico",
+   "Nucleo spinale",
+   "Nucleo sensitivo principale",
+   "Nucleo motorio"
+  ]
+ },
+ {
+  "id": 1039,
+  "topic": "Sistema nervoso periferico",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale nervo attraversa il tunnel carpale?",
+  "a": "Nervo mediano",
+  "opzioni": [
+   "Nervo muscolocutaneo",
+   "Nervo ulnare",
+   "Nervo mediano",
+   "Nervo radiale"
+  ]
+ },
+ {
+  "id": 1040,
+  "topic": "Sistema limbico",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale giro appartiene al lobo limbico?",
+  "a": "Giro del cingolo",
+  "opzioni": [
+   "Giro angolare",
+   "Giro sopramarginale",
+   "Giro precentrale",
+   "Giro del cingolo"
+  ]
+ },
+ {
+  "id": 1041,
+  "topic": "Nervi cranici",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale nucleo riceve le afferenze gustative viscerali dei nervi VII, IX e X?",
+  "a": "Nucleo del tratto solitario",
+  "opzioni": [
+   "Nucleo del tratto solitario",
+   "Nucleo ambiguo",
+   "Nucleo dell'ipoglosso",
+   "Nucleo salivatorio inferiore"
+  ]
+ },
+ {
+  "id": 1042,
+  "topic": "Tronco encefalico",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura mesencefalica contiene i neuroni dopaminergici coinvolti nel morbo di Parkinson?",
+  "a": "Substantia nigra",
+  "opzioni": [
+   "Grigio periacqueduttale",
+   "Substantia nigra",
+   "Nucleo rosso",
+   "Collicolo superiore"
+  ]
+ },
+ {
+  "id": 1043,
+  "topic": "Sistema nervoso autonomo",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale neurotrasmettitore è rilasciato dai neuroni pregangliari autonomi?",
+  "a": "Acetilcolina",
+  "opzioni": [
+   "Serotonina",
+   "Noradrenalina",
+   "Acetilcolina",
+   "Dopamina"
+  ]
+ },
+ {
+  "id": 1044,
+  "topic": "Neurofisiologia e istologia",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale cellula forma la guaina mielinica nel SNP?",
+  "a": "Cellula di Schwann",
+  "opzioni": [
+   "Cellula ependimale",
+   "Astrocita",
+   "Oligodendrocita",
+   "Cellula di Schwann"
+  ]
+ },
+ {
+  "id": 1045,
+  "topic": "Diencefalo",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale nucleo talamico proietta all'area motoria e riceve da cervelletto e nuclei della base?",
+  "a": "Nucleo ventrale laterale",
+  "opzioni": [
+   "Nucleo ventrale laterale",
+   "Nucleo ventrale posterolaterale",
+   "Nucleo anteriore",
+   "Nucleo dorsomediale"
+  ]
+ },
+ {
+  "id": 1046,
+  "topic": "Riflessi e nuclei dei nervi cranici",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale riflesso ha afferenza dal trigemino ed efferenza dal facciale?",
+  "a": "Riflesso corneale",
+  "opzioni": [
+   "Riflesso masseterino",
+   "Riflesso corneale",
+   "Riflesso faringeo",
+   "Riflesso fotomotore"
+  ]
+ },
+ {
+  "id": 1047,
+  "topic": "Encefalo - corteccia e lobi",
+  "d": 1,
+  "tipo": "scelta multipla",
+  "q": "Quale solco separa il lobo temporale dal lobo frontale?",
+  "a": "Solco laterale",
+  "opzioni": [
+   "Solco collaterale",
+   "Solco centrale",
+   "Solco laterale",
+   "Solco parieto-occipitale"
+  ]
+ },
+ {
+  "id": 1048,
+  "topic": "Clinica neuroanatomica",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale lesione provoca atassia del tronco con andatura a base allargata?",
+  "a": "Verme cerebellare",
+  "opzioni": [
+   "Flocculo",
+   "Emisfero laterale",
+   "Nucleo dentato",
+   "Verme cerebellare"
+  ]
+ },
+ {
+  "id": 1049,
+  "topic": "Cervelletto",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Con quale sistema è principalmente collegato il lobo flocculonodulare?",
+  "a": "Sistema vestibolare",
+  "opzioni": [
+   "Sistema vestibolare",
+   "Sistema corticospinale",
+   "Sistema olfattivo",
+   "Sistema reticolare"
+  ]
+ },
+ {
+  "id": 1050,
+  "topic": "Neurofisiologia e istologia",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quali fibre trasportano il dolore lento e urente?",
+  "a": "Fibre C",
+  "opzioni": [
+   "Fibre Aα",
+   "Fibre C",
+   "Fibre B",
+   "Fibre Aβ"
+  ]
+ },
+ {
+  "id": 1051,
+  "topic": "Verifica vero/falso",
+  "d": 2,
+  "tipo": "vero/falso",
+  "q": "Il liquor cerebrospinale circola nello spazio subaracnoideo.",
+  "a": "Vero",
+  "opzioni": [
+   "Vero",
+   "Falso"
+  ]
+ },
+ {
+  "id": 1052,
+  "topic": "Nuclei della base",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale neurotrasmettitore è rilasciato dalla via nigrostriatale?",
+  "a": "Dopamina",
+  "opzioni": [
+   "Glutammato",
+   "GABA",
+   "Dopamina",
+   "Serotonina"
+  ]
+ },
+ {
+  "id": 1053,
+  "topic": "Vascolarizzazione",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale arteria origina dalla basilare e irrora il ponte inferiore e il cervelletto anteriore?",
+  "a": "Cerebellare antero-inferiore",
+  "opzioni": [
+   "Spinale posteriore",
+   "Coroidea posteriore",
+   "Cerebellare postero-inferiore",
+   "Cerebellare antero-inferiore"
+  ]
+ },
+ {
+  "id": 1054,
+  "topic": "Riflessi e nuclei dei nervi cranici",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale nucleo del trigemino è responsabile della propriocezione masticatoria?",
+  "a": "Nucleo mesencefalico",
+  "opzioni": [
+   "Nucleo mesencefalico",
+   "Nucleo motorio",
+   "Nucleo sensitivo principale",
+   "Nucleo spinale"
+  ]
+ },
+ {
+  "id": 1055,
+  "topic": "Meningi",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura forma i seni venosi della dura madre?",
+  "a": "Dura madre",
+  "opzioni": [
+   "Periostio cranico",
+   "Dura madre",
+   "Aracnoide",
+   "Pia madre"
+  ]
+ },
+ {
+  "id": 1056,
+  "topic": "Vie sensitive",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Dove terminano le fibre uditive prima di raggiungere la corteccia?",
+  "a": "Corpo genicolato mediale",
+  "opzioni": [
+   "Corpo genicolato laterale",
+   "Nucleo dorsomediale",
+   "Corpo genicolato mediale",
+   "Nucleo ventrale posteriore"
+  ]
+ },
+ {
+  "id": 1057,
+  "topic": "Meningi",
+  "d": 1,
+  "tipo": "scelta multipla",
+  "q": "Quale meninge aderisce direttamente alla superficie dell'encefalo?",
+  "a": "Pia madre",
+  "opzioni": [
+   "Periostio",
+   "Aracnoide",
+   "Dura madre",
+   "Pia madre"
+  ]
+ },
+ {
+  "id": 1058,
+  "topic": "Meningi",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale nervo cranico innerva la dura madre della fossa cranica anteriore e media?",
+  "a": "Trigemino",
+  "opzioni": [
+   "Trigemino",
+   "Glossofaringeo",
+   "Vago",
+   "Facciale"
+  ]
+ },
+ {
+  "id": 1059,
+  "topic": "Sistema limbico",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura è il principale sito di neurogenesi adulta nell'encefalo?",
+  "a": "Giro dentato",
+  "opzioni": [
+   "Setto pellucido",
+   "Giro dentato",
+   "Giro del cingolo",
+   "Amigdala"
+  ]
+ },
+ {
+  "id": 1060,
+  "topic": "Midollo spinale",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Da quali cellule è rivestito il canale centrale del midollo?",
+  "a": "Cellule ependimali",
+  "opzioni": [
+   "Astrociti fibrosi",
+   "Cellule di Schwann",
+   "Cellule ependimali",
+   "Oligodendrociti"
+  ]
+ },
+ {
+  "id": 1061,
+  "topic": "Vie sensitive",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Dove decussano le fibre del tratto spinotalamico laterale?",
+  "a": "Midollo spinale",
+  "opzioni": [
+   "Bulbo encefalico",
+   "Talamo dorsale",
+   "Ponte di Varolio",
+   "Midollo spinale"
+  ]
+ },
+ {
+  "id": 1062,
+  "topic": "Cervelletto",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale nucleo cerebellare è il principale per i movimenti volontari programmati dagli emisferi laterali?",
+  "a": "Nucleo dentato",
+  "opzioni": [
+   "Nucleo dentato",
+   "Nucleo emboliforme",
+   "Nucleo globoso",
+   "Nucleo del fastigio"
+  ]
+ },
+ {
+  "id": 1063,
+  "topic": "Sviluppo del SNC",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale difetto deriva dalla mancata chiusura del neuroporo rostrale?",
+  "a": "Anencefalia",
+  "opzioni": [
+   "Microcefalia",
+   "Anencefalia",
+   "Siringomielia",
+   "Spina bifida"
+  ]
+ },
+ {
+  "id": 1064,
+  "topic": "Organi di senso",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura riceve per prima gli assoni dei neuroni olfattivi?",
+  "a": "Bulbo olfattivo",
+  "opzioni": [
+   "Corteccia piriforme",
+   "Talamo",
+   "Bulbo olfattivo",
+   "Ippocampo"
+  ]
+ },
+ {
+  "id": 1065,
+  "topic": "Sviluppo del SNC",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura embrionale induce la formazione della placca neurale?",
+  "a": "Notocorda",
+  "opzioni": [
+   "Cresta neurale",
+   "Placode otico",
+   "Somiti",
+   "Notocorda"
+  ]
+ },
+ {
+  "id": 1066,
+  "topic": "Nuclei della base",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale sottile lamina di sostanza grigia si trova tra capsula esterna e capsula extrema?",
+  "a": "Claustro",
+  "opzioni": [
+   "Claustro",
+   "Nucleo caudato",
+   "Putamen",
+   "Amigdala"
+  ]
+ },
+ {
+  "id": 1067,
+  "topic": "Verifica vero/falso",
+  "d": 3,
+  "tipo": "vero/falso",
+  "q": "Le cellule di Purkinje esercitano un'azione eccitatoria sui nuclei cerebellari profondi.",
+  "a": "Falso",
+  "opzioni": [
+   "Vero",
+   "Falso"
+  ]
+ },
+ {
+  "id": 1068,
+  "topic": "Cervelletto",
+  "d": 1,
+  "tipo": "scelta multipla",
+  "q": "Come si chiama la porzione mediana del cervelletto?",
+  "a": "Verme",
+  "opzioni": [
+   "Nodulo",
+   "Verme",
+   "Flocculo",
+   "Tonsilla"
+  ]
+ },
+ {
+  "id": 1069,
+  "topic": "Verifica vero/falso",
+  "d": 2,
+  "tipo": "vero/falso",
+  "q": "Il nervo trocleare innerva il muscolo obliquo superiore.",
+  "a": "Vero",
+  "opzioni": [
+   "Vero",
+   "Falso"
+  ]
+ },
+ {
+  "id": 1070,
+  "topic": "Riflessi e nuclei dei nervi cranici",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale fascicolo coordina i movimenti oculari coniugati tra i nuclei dei nervi III, IV e VI?",
+  "a": "Fascicolo longitudinale mediale",
+  "opzioni": [
+   "Lemnisco laterale",
+   "Fascicolo tegmentale centrale",
+   "Fascicolo longitudinale mediale",
+   "Fascicolo mammillo-talamico"
+  ]
+ },
+ {
+  "id": 1071,
+  "topic": "Sistema nervoso autonomo",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale ganglio parasimpatico è associato al nervo oculomotore?",
+  "a": "Ganglio ciliare",
+  "opzioni": [
+   "Ganglio sottomandibolare",
+   "Ganglio pterigopalatino",
+   "Ganglio otico",
+   "Ganglio ciliare"
+  ]
+ },
+ {
+  "id": 1072,
+  "topic": "Sviluppo del SNC",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura del tubo neurale contiene i neuroni motori somatici?",
+  "a": "Placca basale",
+  "opzioni": [
+   "Placca basale",
+   "Placca del tetto",
+   "Placca del pavimento",
+   "Placca alare"
+  ]
+ },
+ {
+  "id": 1073,
+  "topic": "Ventricoli e liquor",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura limita inferiormente il terzo ventricolo?",
+  "a": "Ipotalamo",
+  "opzioni": [
+   "Talamo",
+   "Ipotalamo",
+   "Mesencefalo",
+   "Fornice"
+  ]
+ },
+ {
+  "id": 1074,
+  "topic": "Nuclei della base",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "La degenerazione di quale struttura è alla base della malattia di Parkinson?",
+  "a": "Substantia nigra",
+  "opzioni": [
+   "Nucleo subtalamico",
+   "Nucleo caudato",
+   "Substantia nigra",
+   "Globo pallido"
+  ]
+ },
+ {
+  "id": 1075,
+  "topic": "Meningi",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quali strutture fissano il midollo alla dura madre lateralmente?",
+  "a": "Legamenti denticolati",
+  "opzioni": [
+   "Filum terminale esterno",
+   "Legamento giallo",
+   "Legamento nucale",
+   "Legamenti denticolati"
+  ]
+ },
+ {
+  "id": 1076,
+  "topic": "Sistema nervoso autonomo",
+  "d": 1,
+  "tipo": "scelta multipla",
+  "q": "Quale divisione del sistema autonomo ha origine cranio-sacrale?",
+  "a": "Parasimpatico",
+  "opzioni": [
+   "Parasimpatico",
+   "Simpatico",
+   "Somatico",
+   "Enterico"
+  ]
+ },
+ {
+  "id": 1077,
+  "topic": "Neurofisiologia e istologia",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura rilascia i neurotrasmettitori nella sinapsi?",
+  "a": "Terminale presinaptico",
+  "opzioni": [
+   "Segmento iniziale",
+   "Terminale presinaptico",
+   "Dendrite apicale",
+   "Nodo di Ranvier"
+  ]
+ },
+ {
+  "id": 1078,
+  "topic": "Midollo spinale",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale spazio attorno al midollo contiene grasso e plesso venoso vertebrale interno?",
+  "a": "Spazio epidurale",
+  "opzioni": [
+   "Spazio perivascolare",
+   "Spazio subdurale",
+   "Spazio epidurale",
+   "Spazio subaracnoideo"
+  ]
+ },
+ {
+  "id": 1079,
+  "topic": "Clinica neuroanatomica",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quali strutture sono danneggiate nella sclerosi laterale amiotrofica?",
+  "a": "Primo e secondo motoneurone",
+  "opzioni": [
+   "Solo il primo motoneurone",
+   "Solo il secondo motoneurone",
+   "Neuroni sensitivi e motori",
+   "Primo e secondo motoneurone"
+  ]
+ },
+ {
+  "id": 1080,
+  "topic": "Clinica neuroanatomica",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quali sintomi caratterizzano la malattia di Parkinson?",
+  "a": "Tremore a riposo e bradicinesia",
+  "opzioni": [
+   "Tremore a riposo e bradicinesia",
+   "Tremore intenzionale e dismetria",
+   "Corea e atetosi",
+   "Spasticità e iperreflessia"
+  ]
+ },
+ {
+  "id": 1081,
+  "topic": "Riflessi e nuclei dei nervi cranici",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale riflesso dipende dai segmenti C5-C6?",
+  "a": "Bicipitale",
+  "opzioni": [
+   "Achilleo",
+   "Bicipitale",
+   "Patellare",
+   "Tricipitale"
+  ]
+ },
+ {
+  "id": 1082,
+  "topic": "Sviluppo del SNC",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale derivato del prosencefalo forma gli emisferi cerebrali?",
+  "a": "Telencefalo",
+  "opzioni": [
+   "Metencefalo",
+   "Diencefalo",
+   "Telencefalo",
+   "Mielencefalo"
+  ]
+ },
+ {
+  "id": 1083,
+  "topic": "Clinica neuroanatomica",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale lesione provoca la sindrome della cauda equina?",
+  "a": "Compressione delle radici lombosacrali",
+  "opzioni": [
+   "Lesione dei cordoni posteriori",
+   "Compressione del midollo cervicale",
+   "Lesione del plesso brachiale",
+   "Compressione delle radici lombosacrali"
+  ]
+ },
+ {
+  "id": 1084,
+  "topic": "Clinica neuroanatomica",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale quadro causa una lesione periferica del nervo facciale?",
+  "a": "Paralisi dell'emivolto, fronte inclusa",
+  "opzioni": [
+   "Paralisi dell'emivolto, fronte inclusa",
+   "Paralisi del terzo inferiore del volto",
+   "Paralisi bilaterale del volto",
+   "Anestesia dell'emivolto"
+  ]
+ },
+ {
+  "id": 1085,
+  "topic": "Organi di senso",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale muscolo dell'iride è innervato dal simpatico?",
+  "a": "Muscolo dilatatore della pupilla",
+  "opzioni": [
+   "Muscolo ciliare",
+   "Muscolo dilatatore della pupilla",
+   "Muscolo retto superiore",
+   "Muscolo sfintere della pupilla"
+  ]
+ },
+ {
+  "id": 1086,
+  "topic": "Sviluppo del SNC",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale difetto deriva dalla mancata chiusura del neuroporo caudale?",
+  "a": "Spina bifida",
+  "opzioni": [
+   "Anencefalia",
+   "Idrocefalo",
+   "Spina bifida",
+   "Microcefalia"
+  ]
+ },
+ {
+  "id": 1087,
+  "topic": "Clinica neuroanatomica",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale quadro è tipico della lesione dei fasci posteriori del midollo?",
+  "a": "Atassia sensitiva",
+  "opzioni": [
+   "Paralisi flaccida",
+   "Anestesia termodolorifica",
+   "Spasticità",
+   "Atassia sensitiva"
+  ]
+ },
+ {
+  "id": 1088,
+  "topic": "Vascolarizzazione",
+  "d": 1,
+  "tipo": "scelta multipla",
+  "q": "Da quale arteria origina la carotide interna?",
+  "a": "Carotide comune",
+  "opzioni": [
+   "Carotide comune",
+   "Tronco brachiocefalico",
+   "Succlavia",
+   "Vertebrale"
+  ]
+ },
+ {
+  "id": 1089,
+  "topic": "Encefalo - corteccia e lobi",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale strato della neocorteccia contiene le cellule piramidali giganti di Betz?",
+  "a": "Strato V",
+  "opzioni": [
+   "Strato III",
+   "Strato V",
+   "Strato II",
+   "Strato IV"
+  ]
+ },
+ {
+  "id": 1090,
+  "topic": "Neurofisiologia e istologia",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Come si chiamano le interruzioni della guaina mielinica?",
+  "a": "Nodi di Ranvier",
+  "opzioni": [
+   "Placche motrici",
+   "Spine dendritiche",
+   "Nodi di Ranvier",
+   "Incisure di Schmidt-Lanterman"
+  ]
+ },
+ {
+  "id": 1091,
+  "topic": "Organi di senso",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale zona della retina ha la massima acuità visiva?",
+  "a": "Fovea centrale",
+  "opzioni": [
+   "Papilla ottica",
+   "Macula periferica",
+   "Ora serrata",
+   "Fovea centrale"
+  ]
+ },
+ {
+  "id": 1092,
+  "topic": "Vie sensitive",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Dove terminano le fibre del tratto spinocerebellare dorsale?",
+  "a": "Cervelletto",
+  "opzioni": [
+   "Cervelletto",
+   "Collicolo superiore",
+   "Talamo",
+   "Corteccia parietale"
+  ]
+ },
+ {
+  "id": 1093,
+  "topic": "Riflessi e nuclei dei nervi cranici",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale sindrome è dovuta a lesione del fascicolo longitudinale mediale?",
+  "a": "Oftalmoplegia internucleare",
+  "opzioni": [
+   "Oftalmoplegia esterna progressiva",
+   "Oftalmoplegia internucleare",
+   "Oftalmoplegia di Parinaud",
+   "Oftalmoplegia dolorosa"
+  ]
+ },
+ {
+  "id": 1094,
+  "topic": "Nervi cranici",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale nucleo parasimpatico del III nervo cranico determina la costrizione pupillare?",
+  "a": "Nucleo di Edinger-Westphal",
+  "opzioni": [
+   "Nucleo ambiguo",
+   "Nucleo motore dorsale del vago",
+   "Nucleo di Edinger-Westphal",
+   "Nucleo salivatorio superiore"
+  ]
+ },
+ {
+  "id": 1095,
+  "topic": "Neurofisiologia e istologia",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale ione entra nel terminale presinaptico e innesca il rilascio del neurotrasmettitore?",
+  "a": "Calcio",
+  "opzioni": [
+   "Sodio",
+   "Magnesio",
+   "Potassio",
+   "Calcio"
+  ]
+ },
+ {
+  "id": 1096,
+  "topic": "Sistema nervoso periferico",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale plesso origina dalle radici L1-L4?",
+  "a": "Plesso lombare",
+  "opzioni": [
+   "Plesso lombare",
+   "Plesso sacrale",
+   "Plesso brachiale",
+   "Plesso cervicale"
+  ]
+ },
+ {
+  "id": 1097,
+  "topic": "Organi di senso",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quali cellule retiniche sono responsabili della visione dei colori?",
+  "a": "Coni",
+  "opzioni": [
+   "Cellule orizzontali",
+   "Coni",
+   "Cellule amacrine",
+   "Bastoncelli"
+  ]
+ },
+ {
+  "id": 1098,
+  "topic": "Nervi cranici",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Da quale canale esce il nervo ipoglosso?",
+  "a": "Canale dell'ipoglosso",
+  "opzioni": [
+   "Forame magno",
+   "Forame giugulare",
+   "Canale dell'ipoglosso",
+   "Meato acustico interno"
+  ]
+ },
+ {
+  "id": 1099,
+  "topic": "Midollo spinale",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale arteria irrora i due terzi anteriori del midollo spinale?",
+  "a": "Arteria spinale anteriore",
+  "opzioni": [
+   "Arteria intercostale posteriore",
+   "Arteria spinale posteriore",
+   "Arteria vertebrale",
+   "Arteria spinale anteriore"
+  ]
+ },
+ {
+  "id": 1100,
+  "topic": "Midollo spinale",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Dove si trovano i motoneuroni alfa del midollo?",
+  "a": "Corno anteriore",
+  "opzioni": [
+   "Corno anteriore",
+   "Corno laterale",
+   "Corno posteriore",
+   "Sostanza grigia intermedia"
+  ]
+ },
+ {
+  "id": 1101,
+  "topic": "Vascolarizzazione",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quali arterie irrorano i nuclei della base e la capsula interna?",
+  "a": "Arterie lenticolo-striate",
+  "opzioni": [
+   "Arterie pontine",
+   "Arterie lenticolo-striate",
+   "Arterie spinali",
+   "Arterie corticali terminali"
+  ]
+ },
+ {
+  "id": 1102,
+  "topic": "Riflessi e nuclei dei nervi cranici",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale nervo cranico presenta il ganglio genicolato?",
+  "a": "Facciale (VII)",
+  "opzioni": [
+   "Vago (X)",
+   "Trigemino (V)",
+   "Facciale (VII)",
+   "Glossofaringeo (IX)"
+  ]
+ },
+ {
+  "id": 1103,
+  "topic": "Sistema nervoso periferico",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale nervo del plesso brachiale innerva il muscolo deltoide?",
+  "a": "Nervo ascellare",
+  "opzioni": [
+   "Nervo mediano",
+   "Nervo muscolocutaneo",
+   "Nervo radiale",
+   "Nervo ascellare"
+  ]
+ },
+ {
+  "id": 1104,
+  "topic": "Sistema nervoso periferico",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale plesso origina da C5-T1?",
+  "a": "Plesso brachiale",
+  "opzioni": [
+   "Plesso brachiale",
+   "Plesso cervicale",
+   "Plesso sacrale",
+   "Plesso lombare"
+  ]
+ },
+ {
+  "id": 1105,
+  "topic": "Ventricoli e liquor",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale cisterna subaracnoidea si trova sotto il cervelletto?",
+  "a": "Cisterna magna",
+  "opzioni": [
+   "Cisterna chiasmatica",
+   "Cisterna magna",
+   "Cisterna ambiens",
+   "Cisterna interpeduncolare"
+  ]
+ },
+ {
+  "id": 1106,
+  "topic": "Ventricoli e liquor",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale volume approssimativo di liquor è presente nell'adulto?",
+  "a": "150 mL",
+  "opzioni": [
+   "1000 mL",
+   "500 mL",
+   "150 mL",
+   "50 mL"
+  ]
+ },
+ {
+  "id": 1107,
+  "topic": "Nervi cranici",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale nervo cranico emerge dalla faccia dorsale del tronco encefalico?",
+  "a": "Trocleare (IV)",
+  "opzioni": [
+   "Abducente (VI)",
+   "Oculomotore (III)",
+   "Facciale (VII)",
+   "Trocleare (IV)"
+  ]
+ },
+ {
+  "id": 1108,
+  "topic": "Ventricoli e liquor",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale ventricolo ha un corno inferiore nel lobo temporale?",
+  "a": "Ventricolo laterale",
+  "opzioni": [
+   "Ventricolo laterale",
+   "Terzo ventricolo",
+   "Quarto ventricolo",
+   "Canale centrale"
+  ]
+ },
+ {
+  "id": 1109,
+  "topic": "Nuclei della base",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura è considerata lo striato ventrale?",
+  "a": "Nucleo accumbens",
+  "opzioni": [
+   "Putamen",
+   "Nucleo accumbens",
+   "Nucleo caudato",
+   "Globo pallido"
+  ]
+ },
+ {
+  "id": 1110,
+  "topic": "Vie motorie",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale quadro si osserva tipicamente nella lesione del primo motoneurone?",
+  "a": "Spasticità e iperreflessia",
+  "opzioni": [
+   "Atrofia e fascicolazioni",
+   "Ipotonia e areflessia",
+   "Spasticità e iperreflessia",
+   "Tremore e rigidità"
+  ]
+ },
+ {
+  "id": 1111,
+  "topic": "Nuclei della base",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura degenera principalmente nella corea di Huntington?",
+  "a": "Striato",
+  "opzioni": [
+   "Nucleo subtalamico",
+   "Nucleo rosso",
+   "Substantia nigra",
+   "Striato"
+  ]
+ },
+ {
+  "id": 1112,
+  "topic": "Cervelletto",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quali fibre afferenti generano il complex spike nelle cellule di Purkinje?",
+  "a": "Fibre rampicanti",
+  "opzioni": [
+   "Fibre rampicanti",
+   "Fibre muscoidi",
+   "Fibre parallele",
+   "Fibre a canestro"
+  ]
+ },
+ {
+  "id": 1113,
+  "topic": "Vie motorie",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale percentuale approssimativa di fibre corticospinali decussa a livello bulbare?",
+  "a": "85-90%",
+  "opzioni": [
+   "20-30%",
+   "85-90%",
+   "50-60%",
+   "100%"
+  ]
+ },
+ {
+  "id": 1114,
+  "topic": "Ventricoli e liquor",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Dove si forma la maggior parte del liquor?",
+  "a": "Plessi corioidei",
+  "opzioni": [
+   "Pia madre",
+   "Granulazioni aracnoidee",
+   "Plessi corioidei",
+   "Ependima del canale"
+  ]
+ },
+ {
+  "id": 1115,
+  "topic": "Sistema nervoso autonomo",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale ganglio parasimpatico è associato al nervo glossofaringeo?",
+  "a": "Ganglio otico",
+  "opzioni": [
+   "Ganglio pterigopalatino",
+   "Ganglio ciliare",
+   "Ganglio sottomandibolare",
+   "Ganglio otico"
+  ]
+ },
+ {
+  "id": 1116,
+  "topic": "Tronco encefalico",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quali rilievi del tetto del mesencefalo sono coinvolti nei riflessi uditivi?",
+  "a": "Collicoli inferiori",
+  "opzioni": [
+   "Collicoli inferiori",
+   "Corpi genicolati laterali",
+   "Collicoli superiori",
+   "Corpi mammillari"
+  ]
+ },
+ {
+  "id": 1117,
+  "topic": "Encefalo - corteccia e lobi",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale parte del corpo calloso è la più posteriore?",
+  "a": "Splenio",
+  "opzioni": [
+   "Rostro",
+   "Splenio",
+   "Ginocchio",
+   "Tronco"
+  ]
+ },
+ {
+  "id": 1118,
+  "topic": "Diencefalo",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale nucleo del talamo è collegato alle vie uditive?",
+  "a": "Corpo genicolato mediale",
+  "opzioni": [
+   "Nucleo dorsomediale",
+   "Pulvinar",
+   "Corpo genicolato mediale",
+   "Corpo genicolato laterale"
+  ]
+ },
+ {
+  "id": 1119,
+  "topic": "Sistema limbico",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura riceve afferenze olfattive primarie senza passare dal talamo?",
+  "a": "Corteccia piriforme",
+  "opzioni": [
+   "Corteccia calcarina",
+   "Giro del cingolo",
+   "Ippocampo",
+   "Corteccia piriforme"
+  ]
+ },
+ {
+  "id": 1120,
+  "topic": "Sviluppo del SNC",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale derivato del romboencefalo forma il cervelletto?",
+  "a": "Metencefalo",
+  "opzioni": [
+   "Metencefalo",
+   "Mielencefalo",
+   "Mesencefalo",
+   "Diencefalo"
+  ]
+ },
+ {
+  "id": 1121,
+  "topic": "Sistema nervoso periferico",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale nervo innerva il muscolo bicipite brachiale?",
+  "a": "Nervo muscolocutaneo",
+  "opzioni": [
+   "Nervo ulnare",
+   "Nervo muscolocutaneo",
+   "Nervo mediano",
+   "Nervo ascellare"
+  ]
+ },
+ {
+  "id": 1122,
+  "topic": "Neurofisiologia e istologia",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale ione è responsabile della ripolarizzazione del potenziale d'azione?",
+  "a": "Potassio",
+  "opzioni": [
+   "Calcio",
+   "Cloro",
+   "Potassio",
+   "Sodio"
+  ]
+ },
+ {
+  "id": 1123,
+  "topic": "Vascolarizzazione",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale arteria collega la carotide interna con la cerebrale posteriore nel circolo di Willis?",
+  "a": "Comunicante posteriore",
+  "opzioni": [
+   "Cerebrale media",
+   "Basilare",
+   "Comunicante anteriore",
+   "Comunicante posteriore"
+  ]
+ },
+ {
+  "id": 1124,
+  "topic": "Vie motorie",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale tratto origina dai nuclei vestibolari laterali e facilita i muscoli estensori?",
+  "a": "Tratto vestibolospinale",
+  "opzioni": [
+   "Tratto vestibolospinale",
+   "Tratto tettospinale",
+   "Tratto reticolospinale",
+   "Tratto rubrospinale"
+  ]
+ },
+ {
+  "id": 1125,
+  "topic": "Sistema limbico",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura appartiene alla formazione ippocampale insieme a ippocampo e subicolo?",
+  "a": "Giro dentato",
+  "opzioni": [
+   "Amigdala",
+   "Giro dentato",
+   "Fornice",
+   "Giro del cingolo"
+  ]
+ },
+ {
+  "id": 1126,
+  "topic": "Nuclei della base",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura glutammatergica della via indiretta stimola il globo pallido interno?",
+  "a": "Nucleo subtalamico",
+  "opzioni": [
+   "Nucleo caudato",
+   "Nucleo accumbens",
+   "Nucleo subtalamico",
+   "Putamen"
+  ]
+ },
+ {
+  "id": 1127,
+  "topic": "Vascolarizzazione",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale seno venoso è situato a lato della sella turcica e contiene la carotide interna?",
+  "a": "Seno cavernoso",
+  "opzioni": [
+   "Seno sigmoideo",
+   "Seno sagittale superiore",
+   "Seno trasverso",
+   "Seno cavernoso"
+  ]
+ },
+ {
+  "id": 1128,
+  "topic": "Sviluppo del SNC",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura del tubo neurale contiene i neuroni sensitivi?",
+  "a": "Placca alare",
+  "opzioni": [
+   "Placca alare",
+   "Placca del tetto",
+   "Placca del pavimento",
+   "Placca basale"
+  ]
+ },
+ {
+  "id": 1129,
+  "topic": "Neurofisiologia e istologia",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura cellulare corrisponde ai corpi di Nissl?",
+  "a": "Reticolo endoplasmatico rugoso",
+  "opzioni": [
+   "Mitocondri neuronali",
+   "Reticolo endoplasmatico rugoso",
+   "Apparato di Golgi",
+   "Neurofilamenti"
+  ]
+ },
+ {
+  "id": 1130,
+  "topic": "Vie sensitive",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Dove decussano le fibre del lemnisco mediale?",
+  "a": "Bulbo",
+  "opzioni": [
+   "Mesencefalo",
+   "Midollo spinale",
+   "Bulbo",
+   "Ponte"
+  ]
+ },
+ {
+  "id": 1131,
+  "topic": "Vie sensitive",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "In quale nucleo del talamo terminano le vie sensitive somatiche del tronco e degli arti?",
+  "a": "Nucleo ventrale posterolaterale",
+  "opzioni": [
+   "Nucleo ventrale posteromediale",
+   "Nucleo ventrale laterale",
+   "Corpo genicolato laterale",
+   "Nucleo ventrale posterolaterale"
+  ]
+ },
+ {
+  "id": 1132,
+  "topic": "Organi di senso",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quali cellule della retina formano il nervo ottico?",
+  "a": "Cellule gangliari",
+  "opzioni": [
+   "Cellule gangliari",
+   "Cellule di Müller",
+   "Cellule bipolari",
+   "Bastoncelli"
+  ]
+ },
+ {
+  "id": 1133,
+  "topic": "Encefalo - corteccia e lobi",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale fascio connette l'ippocampo con i corpi mammillari?",
+  "a": "Fornice",
+  "opzioni": [
+   "Cingolo",
+   "Fornice",
+   "Fascio uncinato",
+   "Stria terminale"
+  ]
+ },
+ {
+  "id": 1134,
+  "topic": "Clinica neuroanatomica",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale segno indica una lesione dei cordoni posteriori?",
+  "a": "Segno di Romberg",
+  "opzioni": [
+   "Segno di Hoffmann",
+   "Segno di Babinski",
+   "Segno di Romberg",
+   "Clono"
+  ]
+ },
+ {
+  "id": 1135,
+  "topic": "Nervi cranici",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale nervo cranico passa attraverso la lamina cribrosa dell'etmoide?",
+  "a": "Olfattivo (I)",
+  "opzioni": [
+   "Trigemino (V)",
+   "Oculomotore (III)",
+   "Ottico (II)",
+   "Olfattivo (I)"
+  ]
+ },
+ {
+  "id": 1136,
+  "topic": "Encefalo - corteccia e lobi",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale strato della neocorteccia riceve le principali afferenze talamiche specifiche?",
+  "a": "Strato IV",
+  "opzioni": [
+   "Strato IV",
+   "Strato VI",
+   "Strato V",
+   "Strato I"
+  ]
+ },
+ {
+  "id": 1137,
+  "topic": "Sistema nervoso autonomo",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale nervo cranico fornisce la maggior parte dell'innervazione parasimpatica agli organi toracici e addominali?",
+  "a": "Vago",
+  "opzioni": [
+   "Oculomotore",
+   "Vago",
+   "Facciale",
+   "Glossofaringeo"
+  ]
+ },
+ {
+  "id": 1138,
+  "topic": "Tronco encefalico",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Attraverso quali peduncoli cerebellari il ponte si connette al cervelletto?",
+  "a": "Peduncoli cerebellari medi",
+  "opzioni": [
+   "Peduncoli cerebellari inferiori",
+   "Peduncoli cerebrali",
+   "Peduncoli cerebellari medi",
+   "Peduncoli cerebellari superiori"
+  ]
+ },
+ {
+  "id": 1139,
+  "topic": "Vascolarizzazione",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale arteria irrora la faccia laterale dell'emisfero, compresa l'area motoria di mano e volto?",
+  "a": "Cerebrale media",
+  "opzioni": [
+   "Cerebrale posteriore",
+   "Basilare",
+   "Cerebrale anteriore",
+   "Cerebrale media"
+  ]
+ },
+ {
+  "id": 1140,
+  "topic": "Diencefalo",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quali strutture limitano lateralmente il terzo ventricolo?",
+  "a": "Talamo e ipotalamo",
+  "opzioni": [
+   "Talamo e ipotalamo",
+   "Globo pallido e capsula",
+   "Fornice e setto",
+   "Caudato e putamen"
+  ]
+ },
+ {
+  "id": 1141,
+  "topic": "Organi di senso",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale recettore cutaneo è sensibile alla vibrazione ad alta frequenza?",
+  "a": "Corpuscolo di Pacini",
+  "opzioni": [
+   "Terminazione di Ruffini",
+   "Corpuscolo di Pacini",
+   "Disco di Merkel",
+   "Corpuscolo di Meissner"
+  ]
+ },
+ {
+  "id": 1142,
+  "topic": "Meningi",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale prolungamento durale separa i due emisferi cerebrali?",
+  "a": "Falce cerebrale",
+  "opzioni": [
+   "Falce cerebellare",
+   "Tentorio del cervelletto",
+   "Falce cerebrale",
+   "Diaframma della sella"
+  ]
+ },
+ {
+  "id": 1143,
+  "topic": "Nervi cranici",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale nervo innerva il muscolo massetere?",
+  "a": "Mandibolare (V3)",
+  "opzioni": [
+   "Oftalmico (V1)",
+   "Mascellare (V2)",
+   "Facciale (VII)",
+   "Mandibolare (V3)"
+  ]
+ },
+ {
+  "id": 1144,
+  "topic": "Neurofisiologia e istologia",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale cellula gliale è il macrofago residente del SNC?",
+  "a": "Microglia",
+  "opzioni": [
+   "Microglia",
+   "Cellula ependimale",
+   "Oligodendrocita",
+   "Astrocita"
+  ]
+ },
+ {
+  "id": 1145,
+  "topic": "Neurofisiologia e istologia",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale tipo di neurone è tipico del ganglio spirale della coclea?",
+  "a": "Bipolare",
+  "opzioni": [
+   "Pseudounipolare",
+   "Bipolare",
+   "Unipolare",
+   "Multipolare"
+  ]
+ },
+ {
+  "id": 1146,
+  "topic": "Midollo spinale",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Come si chiama la principale arteria che irrora il midollo toraco-lombare inferiore?",
+  "a": "Arteria di Adamkiewicz",
+  "opzioni": [
+   "Arteria spinale posteriore",
+   "Arteria lombare prima",
+   "Arteria di Adamkiewicz",
+   "Arteria sacrale mediana"
+  ]
+ },
+ {
+  "id": 1147,
+  "topic": "Sviluppo del SNC",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quali tre vescicole encefaliche primarie si formano nel tubo neurale?",
+  "a": "Prosencefalo, mesencefalo, romboencefalo",
+  "opzioni": [
+   "Telencefalo, diencefalo, mesencefalo",
+   "Telencefalo, mesencefalo, metencefalo",
+   "Prosencefalo, metencefalo, mielencefalo",
+   "Prosencefalo, mesencefalo, romboencefalo"
+  ]
+ },
+ {
+  "id": 1148,
+  "topic": "Nervi cranici",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale nervo cranico innerva i muscoli sternocleidomastoideo e trapezio?",
+  "a": "Accessorio (XI)",
+  "opzioni": [
+   "Accessorio (XI)",
+   "Vago (X)",
+   "Ipoglosso (XII)",
+   "Glossofaringeo (IX)"
+  ]
+ },
+ {
+  "id": 1149,
+  "topic": "Riflessi e nuclei dei nervi cranici",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale nucleo contiene i motoneuroni del nervo abducente?",
+  "a": "Nucleo dell'abducente",
+  "opzioni": [
+   "Nucleo dell'ipoglosso",
+   "Nucleo dell'abducente",
+   "Nucleo del trocleare",
+   "Nucleo ambiguo"
+  ]
+ },
+ {
+  "id": 1150,
+  "topic": "Vascolarizzazione",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale arteria dà rami paramediani per il ponte?",
+  "a": "Basilare",
+  "opzioni": [
+   "Cerebrale media",
+   "Spinale anteriore",
+   "Basilare",
+   "Cerebellare superiore"
+  ]
+ },
+ {
+  "id": 1151,
+  "topic": "Neurofisiologia e istologia",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale fibra nervosa è mielinica e a conduzione più rapida?",
+  "a": "Aα",
+  "opzioni": [
+   "B",
+   "C",
+   "Aδ",
+   "Aα"
+  ]
+ },
+ {
+  "id": 1152,
+  "topic": "Sistema nervoso periferico",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale nervo innerva gli adduttori della coscia?",
+  "a": "Nervo otturatorio",
+  "opzioni": [
+   "Nervo otturatorio",
+   "Nervo ischiatico",
+   "Nervo tibiale",
+   "Nervo femorale"
+  ]
+ },
+ {
+  "id": 1153,
+  "topic": "Riflessi e nuclei dei nervi cranici",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale riflesso ha afferenza dal II nervo cranico ed efferenza dal III?",
+  "a": "Riflesso fotomotore",
+  "opzioni": [
+   "Riflesso corneale",
+   "Riflesso fotomotore",
+   "Riflesso faringeo",
+   "Riflesso masseterino"
+  ]
+ },
+ {
+  "id": 1154,
+  "topic": "Organi di senso",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Dove si trovano i corpi cellulari dei neuroni cocleari primari?",
+  "a": "Ganglio spirale",
+  "opzioni": [
+   "Ganglio di Scarpa",
+   "Ganglio di Gasser",
+   "Ganglio spirale",
+   "Ganglio genicolato"
+  ]
+ },
+ {
+  "id": 1155,
+  "topic": "Riflessi e nuclei dei nervi cranici",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Qual è il centro del riflesso achilleo?",
+  "a": "S1-S2",
+  "opzioni": [
+   "C5-C6",
+   "L2-L4",
+   "T10-T12",
+   "S1-S2"
+  ]
+ },
+ {
+  "id": 1156,
+  "topic": "Sistema limbico",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale circuito collega ippocampo, corpi mammillari, talamo anteriore e giro del cingolo?",
+  "a": "Circuito di Papez",
+  "opzioni": [
+   "Circuito di Papez",
+   "Circuito di Meyer",
+   "Circuito di Yakovlev",
+   "Circuito di Guillain-Mollaret"
+  ]
+ },
+ {
+  "id": 1157,
+  "topic": "Verifica vero/falso",
+  "d": 1,
+  "tipo": "vero/falso",
+  "q": "Il cervelletto fa parte del tronco encefalico.",
+  "a": "Falso",
+  "opzioni": [
+   "Vero",
+   "Falso"
+  ]
+ },
+ {
+  "id": 1158,
+  "topic": "Verifica vero/falso",
+  "d": 2,
+  "tipo": "vero/falso",
+  "q": "Le fibre del lemnisco mediale decussano nel bulbo.",
+  "a": "Vero",
+  "opzioni": [
+   "Vero",
+   "Falso"
+  ]
+ },
+ {
+  "id": 1159,
+  "topic": "Vascolarizzazione",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale arteria irrora la faccia mediale dell'emisfero, compresa l'area motoria dell'arto inferiore?",
+  "a": "Cerebrale anteriore",
+  "opzioni": [
+   "Cerebrale posteriore",
+   "Cerebrale anteriore",
+   "Coroidea anteriore",
+   "Cerebrale media"
+  ]
+ },
+ {
+  "id": 1160,
+  "topic": "Sviluppo del SNC",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Da quale foglietto embrionale deriva il tubo neurale?",
+  "a": "Ectoderma",
+  "opzioni": [
+   "Trofoblasto",
+   "Mesoderma",
+   "Ectoderma",
+   "Endoderma"
+  ]
+ },
+ {
+  "id": 1161,
+  "topic": "Vie sensitive",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Dove fanno sinapsi i primi neuroni della via lemniscale?",
+  "a": "Nuclei gracile e cuneato",
+  "opzioni": [
+   "Corno posteriore",
+   "Nucleo ventrale posterolaterale",
+   "Ganglio spinale",
+   "Nuclei gracile e cuneato"
+  ]
+ },
+ {
+  "id": 1162,
+  "topic": "Vascolarizzazione",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Da quale arteria origina l'arteria vertebrale?",
+  "a": "Succlavia",
+  "opzioni": [
+   "Succlavia",
+   "Tronco brachiocefalico",
+   "Carotide comune",
+   "Arco aortico"
+  ]
+ },
+ {
+  "id": 1163,
+  "topic": "Sistema nervoso periferico",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale nervo è lesionato nelle fratture della diafisi dell'omero?",
+  "a": "Nervo radiale",
+  "opzioni": [
+   "Nervo ascellare",
+   "Nervo radiale",
+   "Nervo mediano",
+   "Nervo ulnare"
+  ]
+ },
+ {
+  "id": 1164,
+  "topic": "Tronco encefalico",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura del tronco regola lo stato di veglia con proiezioni diffuse alla corteccia?",
+  "a": "Formazione reticolare",
+  "opzioni": [
+   "Nucleo rosso mesencefalico",
+   "Oliva inferiore bulbare",
+   "Formazione reticolare",
+   "Substantia nigra compatta"
+  ]
+ },
+ {
+  "id": 1165,
+  "topic": "Tronco encefalico",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura del bulbo contiene il nucleo olivare inferiore?",
+  "a": "Oliva",
+  "opzioni": [
+   "Tubercolo gracile",
+   "Area postrema",
+   "Piramide",
+   "Oliva"
+  ]
+ },
+ {
+  "id": 1166,
+  "topic": "Riflessi e nuclei dei nervi cranici",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale nervo cranico presenta i gangli giugulare e nodoso?",
+  "a": "Vago (X)",
+  "opzioni": [
+   "Vago (X)",
+   "Accessorio (XI)",
+   "Glossofaringeo (IX)",
+   "Facciale (VII)"
+  ]
+ },
+ {
+  "id": 1167,
+  "topic": "Sistema nervoso autonomo",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quali gangli parasimpatici sono associati al nervo facciale?",
+  "a": "Pterigopalatino e sottomandibolare",
+  "opzioni": [
+   "Ciliare e pterigopalatino",
+   "Pterigopalatino e sottomandibolare",
+   "Ciliare e sottolinguale",
+   "Otico e sottomandibolare"
+  ]
+ },
+ {
+  "id": 1168,
+  "topic": "Vie motorie",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale via discendente origina dal nucleo rosso?",
+  "a": "Tratto rubrospinale",
+  "opzioni": [
+   "Tratto reticolospinale",
+   "Tratto tettospinale",
+   "Tratto rubrospinale",
+   "Tratto vestibolospinale"
+  ]
+ },
+ {
+  "id": 1169,
+  "topic": "Cervelletto",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale neurotrasmettitore usano le cellule di Purkinje?",
+  "a": "GABA",
+  "opzioni": [
+   "Acetilcolina",
+   "Glutammato",
+   "Dopamina",
+   "GABA"
+  ]
+ },
+ {
+  "id": 1170,
+  "topic": "Vascolarizzazione",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale arteria origina dalla vertebrale e irrora la parte laterale del bulbo e il cervelletto?",
+  "a": "Cerebellare postero-inferiore",
+  "opzioni": [
+   "Cerebellare postero-inferiore",
+   "Cerebellare superiore",
+   "Cerebellare antero-inferiore",
+   "Spinale anteriore"
+  ]
+ },
+ {
+  "id": 1171,
+  "topic": "Neurofisiologia e istologia",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale è il principale neurotrasmettitore inibitorio del cervello?",
+  "a": "GABA",
+  "opzioni": [
+   "Noradrenalina",
+   "GABA",
+   "Acetilcolina",
+   "Glutammato"
+  ]
+ },
+ {
+  "id": 1172,
+  "topic": "Vie sensitive",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "In quale nucleo del talamo terminano le afferenze sensitive del volto?",
+  "a": "Nucleo ventrale posteromediale",
+  "opzioni": [
+   "Nucleo ventrale posterolaterale",
+   "Nucleo dorsomediale",
+   "Nucleo ventrale posteromediale",
+   "Nucleo ventrale anteriore"
+  ]
+ },
+ {
+  "id": 1173,
+  "topic": "Sistema limbico",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura è principalmente coinvolta nella formazione della memoria dichiarativa?",
+  "a": "Ippocampo",
+  "opzioni": [
+   "Corpo mammillare",
+   "Giro del cingolo",
+   "Amigdala",
+   "Ippocampo"
+  ]
+ },
+ {
+  "id": 1174,
+  "topic": "Sistema nervoso autonomo",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura costituisce la catena gangliare simpatica paravertebrale?",
+  "a": "Tronco simpatico",
+  "opzioni": [
+   "Tronco simpatico",
+   "Ganglio otico",
+   "Plesso celiaco",
+   "Ganglio ciliare"
+  ]
+ },
+ {
+  "id": 1175,
+  "topic": "Nervi cranici",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale nervo cranico trasmette il gusto dei due terzi anteriori della lingua?",
+  "a": "Facciale (VII)",
+  "opzioni": [
+   "Ipoglosso (XII)",
+   "Facciale (VII)",
+   "Vago (X)",
+   "Glossofaringeo (IX)"
+  ]
+ },
+ {
+  "id": 1176,
+  "topic": "Encefalo - corteccia e lobi",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale area di Brodmann corrisponde alla corteccia motoria primaria?",
+  "a": "Area 4",
+  "opzioni": [
+   "Area 6",
+   "Area 17",
+   "Area 4",
+   "Area 22"
+  ]
+ },
+ {
+  "id": 1177,
+  "topic": "Neurofisiologia e istologia",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale neurotrasmettitore è prodotto principalmente dai neuroni dei nuclei del rafe?",
+  "a": "Serotonina",
+  "opzioni": [
+   "Istamina",
+   "Dopamina",
+   "Noradrenalina",
+   "Serotonina"
+  ]
+ },
+ {
+  "id": 1178,
+  "topic": "Meningi",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale seno venoso raccoglie il sangue della falce cerebrale inferiormente e confluisce nel seno retto?",
+  "a": "Seno sagittale inferiore",
+  "opzioni": [
+   "Seno sagittale inferiore",
+   "Seno sagittale superiore",
+   "Seno petroso superiore",
+   "Seno cavernoso"
+  ]
+ },
+ {
+  "id": 1179,
+  "topic": "Sistema nervoso autonomo",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale ghiandola riceve fibre simpatiche colinergiche?",
+  "a": "Ghiandole sudoripare",
+  "opzioni": [
+   "Ghiandole lacrimali",
+   "Ghiandole sudoripare",
+   "Ghiandole salivari",
+   "Ghiandole sebacee"
+  ]
+ },
+ {
+  "id": 1180,
+  "topic": "Vascolarizzazione",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale arteria irrora la corteccia visiva primaria?",
+  "a": "Cerebrale posteriore",
+  "opzioni": [
+   "Cerebrale anteriore",
+   "Cerebrale media",
+   "Cerebrale posteriore",
+   "Basilare"
+  ]
+ },
+ {
+  "id": 1181,
+  "topic": "Organi di senso",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Dove si trovano i corpi cellulari dei neuroni sensitivi primari del volto?",
+  "a": "Ganglio di Gasser",
+  "opzioni": [
+   "Ganglio genicolato",
+   "Ganglio ciliare",
+   "Ganglio spirale",
+   "Ganglio di Gasser"
+  ]
+ },
+ {
+  "id": 1182,
+  "topic": "Midollo spinale",
+  "d": 1,
+  "tipo": "scelta multipla",
+  "q": "Come si chiama l'insieme delle radici nervose lombosacrali sotto il cono midollare?",
+  "a": "Cauda equina",
+  "opzioni": [
+   "Cauda equina",
+   "Plesso sacrale",
+   "Filum terminale",
+   "Ingrossamento lombosacrale"
+  ]
+ },
+ {
+  "id": 1183,
+  "topic": "Clinica neuroanatomica",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale segno differenzia la paralisi facciale centrale da quella periferica?",
+  "a": "Risparmio della fronte",
+  "opzioni": [
+   "Perdita della lacrimazione",
+   "Risparmio della fronte",
+   "Perdita del gusto",
+   "Iperacusia"
+  ]
+ },
+ {
+  "id": 1184,
+  "topic": "Encefalo - corteccia e lobi",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Dove si trova l'area di Wernicke nell'emisfero dominante?",
+  "a": "Giro temporale superiore posteriore",
+  "opzioni": [
+   "Giro parietale superiore",
+   "Giro frontale inferiore posteriore",
+   "Giro temporale superiore posteriore",
+   "Giro temporale medio anteriore"
+  ]
+ },
+ {
+  "id": 1185,
+  "topic": "Vie motorie",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale tratto origina dal collicolo superiore e coordina i movimenti di capo e occhi?",
+  "a": "Tratto tettospinale",
+  "opzioni": [
+   "Tratto reticolospinale",
+   "Tratto vestibolospinale",
+   "Tratto rubrospinale",
+   "Tratto tettospinale"
+  ]
+ },
+ {
+  "id": 1186,
+  "topic": "Vascolarizzazione",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale arteria origina dalla biforcazione terminale della basilare?",
+  "a": "Cerebrali posteriori",
+  "opzioni": [
+   "Cerebrali posteriori",
+   "Cerebrali medie",
+   "Cerebrali anteriori",
+   "Comunicanti posteriori"
+  ]
+ },
+ {
+  "id": 1187,
+  "topic": "Sviluppo del SNC",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale vescicola dà origine al bulbo?",
+  "a": "Mielencefalo",
+  "opzioni": [
+   "Metencefalo",
+   "Mielencefalo",
+   "Diencefalo",
+   "Mesencefalo"
+  ]
+ },
+ {
+  "id": 1188,
+  "topic": "Verifica vero/falso",
+  "d": 3,
+  "tipo": "vero/falso",
+  "q": "Il nucleo subtalamico è glutammatergico.",
+  "a": "Vero",
+  "opzioni": [
+   "Vero",
+   "Falso"
+  ]
+ },
+ {
+  "id": 1189,
+  "topic": "Organi di senso",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale recettore segnala la lunghezza del muscolo?",
+  "a": "Fuso neuromuscolare",
+  "opzioni": [
+   "Disco di Merkel",
+   "Organo tendineo del Golgi",
+   "Fuso neuromuscolare",
+   "Corpuscolo di Pacini"
+  ]
+ },
+ {
+  "id": 1190,
+  "topic": "Neurofisiologia e istologia",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quali fibre trasportano il dolore acuto e rapido?",
+  "a": "Fibre Aδ",
+  "opzioni": [
+   "Fibre Aβ",
+   "Fibre Aα",
+   "Fibre C",
+   "Fibre Aδ"
+  ]
+ },
+ {
+  "id": 1191,
+  "topic": "Clinica neuroanatomica",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale lesione provoca emianopsia omonima controlaterale?",
+  "a": "Lesione del tratto ottico",
+  "opzioni": [
+   "Lesione del tratto ottico",
+   "Lesione del chiasma ottico",
+   "Lesione della papilla",
+   "Lesione del nervo ottico"
+  ]
+ },
+ {
+  "id": 1192,
+  "topic": "Nervi cranici",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Attraverso quale struttura passano oculomotore, trocleare e abducente per entrare nell'orbita?",
+  "a": "Fessura orbitaria superiore",
+  "opzioni": [
+   "Fessura orbitaria inferiore",
+   "Fessura orbitaria superiore",
+   "Forame rotondo",
+   "Canale ottico"
+  ]
+ },
+ {
+  "id": 1193,
+  "topic": "Verifica vero/falso",
+  "d": 1,
+  "tipo": "vero/falso",
+  "q": "Il bulbo è la parte più caudale del tronco encefalico.",
+  "a": "Vero",
+  "opzioni": [
+   "Vero",
+   "Falso"
+  ]
+ },
+ {
+  "id": 1194,
+  "topic": "Vascolarizzazione",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale seno venoso continua nella vena giugulare interna?",
+  "a": "Seno sigmoideo",
+  "opzioni": [
+   "Seno retto",
+   "Seno petroso superiore",
+   "Seno sigmoideo",
+   "Seno sagittale inferiore"
+  ]
+ },
+ {
+  "id": 1195,
+  "topic": "Clinica neuroanatomica",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale lesione provoca emianopsia bitemporale?",
+  "a": "Lesione del chiasma ottico",
+  "opzioni": [
+   "Lesione del nervo ottico",
+   "Lesione del tratto ottico",
+   "Lesione della corteccia occipitale",
+   "Lesione del chiasma ottico"
+  ]
+ },
+ {
+  "id": 1196,
+  "topic": "Nervi cranici",
+  "d": 1,
+  "tipo": "scelta multipla",
+  "q": "Quale muscolo estrinseco dell'occhio è innervato dal nervo abducente?",
+  "a": "Retto laterale",
+  "opzioni": [
+   "Retto laterale",
+   "Obliquo superiore",
+   "Retto mediale",
+   "Retto superiore"
+  ]
+ },
+ {
+  "id": 1197,
+  "topic": "Clinica neuroanatomica",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura è erniata nell'ernia tonsillare?",
+  "a": "Tonsille cerebellari",
+  "opzioni": [
+   "Uncus del temporale",
+   "Tonsille cerebellari",
+   "Giro del cingolo",
+   "Lobo frontale"
+  ]
+ },
+ {
+  "id": 1198,
+  "topic": "Sistema nervoso autonomo",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale neurotrasmettitore è rilasciato dai neuroni postgangliari simpatici sulla maggior parte degli organi?",
+  "a": "Noradrenalina",
+  "opzioni": [
+   "GABA",
+   "Acetilcolina",
+   "Noradrenalina",
+   "Glutammato"
+  ]
+ },
+ {
+  "id": 1199,
+  "topic": "Neurofisiologia e istologia",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "In quale zona del neurone origina di solito il potenziale d'azione?",
+  "a": "Segmento iniziale dell'assone",
+  "opzioni": [
+   "Soma neuronale",
+   "Dendriti apicali",
+   "Terminale presinaptico",
+   "Segmento iniziale dell'assone"
+  ]
+ },
+ {
+  "id": 1200,
+  "topic": "Organi di senso",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale muscolo dell'iride è innervato dal parasimpatico?",
+  "a": "Muscolo sfintere della pupilla",
+  "opzioni": [
+   "Muscolo sfintere della pupilla",
+   "Muscolo tarsale",
+   "Muscolo dilatatore della pupilla",
+   "Muscolo ciliare"
+  ]
+ },
+ {
+  "id": 1201,
+  "topic": "Sistema limbico",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura è coinvolta nella risposta emotiva alla paura?",
+  "a": "Amigdala",
+  "opzioni": [
+   "Ippocampo",
+   "Amigdala",
+   "Nucleo accumbens",
+   "Giro del cingolo"
+  ]
+ },
+ {
+  "id": 1202,
+  "topic": "Riflessi e nuclei dei nervi cranici",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale nucleo invia fibre parasimpatiche alla ghiandola parotide?",
+  "a": "Nucleo salivatorio inferiore",
+  "opzioni": [
+   "Nucleo di Edinger-Westphal",
+   "Nucleo ambiguo",
+   "Nucleo salivatorio inferiore",
+   "Nucleo salivatorio superiore"
+  ]
+ },
+ {
+  "id": 1203,
+  "topic": "Meningi",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale arteria è la principale responsabile dell'ematoma epidurale?",
+  "a": "Arteria meningea media",
+  "opzioni": [
+   "Arteria carotide interna",
+   "Arteria cerebrale media",
+   "Arteria vertebrale",
+   "Arteria meningea media"
+  ]
+ },
+ {
+  "id": 1204,
+  "topic": "Sistema nervoso periferico",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale nervo passa dietro l'epicondilo mediale dell'omero?",
+  "a": "Nervo ulnare",
+  "opzioni": [
+   "Nervo ulnare",
+   "Nervo radiale",
+   "Nervo ascellare",
+   "Nervo mediano"
+  ]
+ },
+ {
+  "id": 1205,
+  "topic": "Nervi cranici",
+  "d": 1,
+  "tipo": "scelta multipla",
+  "q": "Quale nervo cranico innerva il muscolo elevatore della palpebra superiore?",
+  "a": "Oculomotore (III)",
+  "opzioni": [
+   "Trocleare (IV)",
+   "Oculomotore (III)",
+   "Vestibolococleare (VIII)",
+   "Abducente (VI)"
+  ]
+ },
+ {
+  "id": 1206,
+  "topic": "Ventricoli e liquor",
+  "d": 1,
+  "tipo": "scelta multipla",
+  "q": "Come si chiama il forame che mette in comunicazione i ventricoli laterali con il terzo?",
+  "a": "Forame di Monro",
+  "opzioni": [
+   "Acquedotto di Silvio",
+   "Forame di Magendie",
+   "Forame di Monro",
+   "Forame di Luschka"
+  ]
+ },
+ {
+  "id": 1207,
+  "topic": "Neurofisiologia e istologia",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale valore approssimativo ha il potenziale di riposo di un neurone?",
+  "a": "-70 mV",
+  "opzioni": [
+   "-30 mV",
+   "+30 mV",
+   "+70 mV",
+   "-70 mV"
+  ]
+ },
+ {
+  "id": 1208,
+  "topic": "Organi di senso",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quali cellule trasducono lo stimolo sonoro in segnale nervoso?",
+  "a": "Cellule ciliate interne",
+  "opzioni": [
+   "Cellule ciliate interne",
+   "Cellule di Deiters",
+   "Cellule del ganglio spirale",
+   "Cellule di Hensen"
+  ]
+ },
+ {
+  "id": 1209,
+  "topic": "Organi di senso",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale recettore segnala la tensione del muscolo?",
+  "a": "Organo tendineo del Golgi",
+  "opzioni": [
+   "Fuso neuromuscolare",
+   "Organo tendineo del Golgi",
+   "Corpuscolo di Pacini",
+   "Corpuscolo di Meissner"
+  ]
+ },
+ {
+  "id": 1210,
+  "topic": "Organi di senso",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Dove si trovano i neuroni recettori olfattivi?",
+  "a": "Epitelio olfattivo",
+  "opzioni": [
+   "Bulbo olfattivo",
+   "Corteccia piriforme",
+   "Epitelio olfattivo",
+   "Tubercolo olfattivo"
+  ]
+ },
+ {
+  "id": 1211,
+  "topic": "Nervi cranici",
+  "d": 1,
+  "tipo": "scelta multipla",
+  "q": "Da quale forame esce il nervo ottico?",
+  "a": "Canale ottico",
+  "opzioni": [
+   "Fessura orbitaria superiore",
+   "Forame rotondo",
+   "Forame ovale",
+   "Canale ottico"
+  ]
+ },
+ {
+  "id": 1212,
+  "topic": "Sistema nervoso periferico",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale lesione provoca il piede cadente?",
+  "a": "Nervo peroneo comune",
+  "opzioni": [
+   "Nervo peroneo comune",
+   "Nervo femorale",
+   "Nervo otturatorio",
+   "Nervo tibiale"
+  ]
+ },
+ {
+  "id": 1213,
+  "topic": "Vie sensitive",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale via trasmette il tatto grossolano e la pressione?",
+  "a": "Tratto spinotalamico anteriore",
+  "opzioni": [
+   "Fascicolo gracile",
+   "Tratto spinotalamico anteriore",
+   "Tratto spinocerebellare dorsale",
+   "Tratto spinotalamico laterale"
+  ]
+ },
+ {
+  "id": 1214,
+  "topic": "Nervi cranici",
+  "d": 1,
+  "tipo": "scelta multipla",
+  "q": "Quale muscolo estrinseco dell'occhio è innervato dal nervo trocleare?",
+  "a": "Obliquo superiore",
+  "opzioni": [
+   "Retto laterale",
+   "Obliquo inferiore",
+   "Obliquo superiore",
+   "Retto inferiore"
+  ]
+ },
+ {
+  "id": 1215,
+  "topic": "Riflessi e nuclei dei nervi cranici",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Qual è il centro del riflesso patellare?",
+  "a": "L2-L4",
+  "opzioni": [
+   "S1-S2",
+   "C5-C6",
+   "T10-T12",
+   "L2-L4"
+  ]
+ },
+ {
+  "id": 1216,
+  "topic": "Sistema nervoso autonomo",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale tessuto è innervato direttamente da fibre pregangliari simpatiche?",
+  "a": "Midollare del surrene",
+  "opzioni": [
+   "Midollare del surrene",
+   "Muscolo sfintere della pupilla",
+   "Ghiandole salivari",
+   "Muscolo ciliare"
+  ]
+ },
+ {
+  "id": 1217,
+  "topic": "Nuclei della base",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura separa il nucleo lenticolare da talamo e caudato?",
+  "a": "Capsula interna",
+  "opzioni": [
+   "Capsula esterna",
+   "Capsula interna",
+   "Capsula extrema",
+   "Corpo calloso"
+  ]
+ },
+ {
+  "id": 1218,
+  "topic": "Encefalo - corteccia e lobi",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "In quale giro si trova la corteccia somatosensitiva primaria (aree 3, 1, 2)?",
+  "a": "Giro postcentrale",
+  "opzioni": [
+   "Giro angolare",
+   "Giro sopramarginale",
+   "Giro postcentrale",
+   "Giro precentrale"
+  ]
+ },
+ {
+  "id": 1219,
+  "topic": "Cervelletto",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale strato della corteccia cerebellare è situato più superficialmente?",
+  "a": "Strato molecolare",
+  "opzioni": [
+   "Strato di Purkinje",
+   "Sostanza bianca",
+   "Strato dei granuli",
+   "Strato molecolare"
+  ]
+ },
+ {
+  "id": 1220,
+  "topic": "Vie motorie",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale quadro si osserva tipicamente nella lesione del secondo motoneurone?",
+  "a": "Ipotonia e areflessia",
+  "opzioni": [
+   "Ipotonia e areflessia",
+   "Spasticità e iperreflessia",
+   "Atassia e dismetria",
+   "Tremore e rigidità"
+  ]
+ },
+ {
+  "id": 1221,
+  "topic": "Tronco encefalico",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "In quale parte dell'encefalo si trova il locus coeruleus, principale nucleo noradrenergico?",
+  "a": "Ponte",
+  "opzioni": [
+   "Ipotalamo",
+   "Ponte",
+   "Mesencefalo",
+   "Bulbo"
+  ]
+ },
+ {
+  "id": 1222,
+  "topic": "Cervelletto",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale è l'ordine dei nuclei cerebellari profondi dal laterale al mediale?",
+  "a": "Dentato, emboliforme, globoso, del fastigio",
+  "opzioni": [
+   "Dentato, globoso, fastigio, emboliforme",
+   "Emboliforme, dentato, fastigio, globoso",
+   "Dentato, emboliforme, globoso, del fastigio",
+   "Del fastigio, globoso, emboliforme, dentato"
+  ]
+ },
+ {
+  "id": 1223,
+  "topic": "Vie sensitive",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Dove terminano le fibre del tratto ottico per la visione cosciente?",
+  "a": "Corpo genicolato laterale",
+  "opzioni": [
+   "Corpo genicolato mediale",
+   "Collicolo superiore",
+   "Pulvinar",
+   "Corpo genicolato laterale"
+  ]
+ },
+ {
+  "id": 1224,
+  "topic": "Sistema nervoso periferico",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale nervo innerva i muscoli estensori dell'avambraccio?",
+  "a": "Nervo radiale",
+  "opzioni": [
+   "Nervo radiale",
+   "Nervo ulnare",
+   "Nervo ascellare",
+   "Nervo mediano"
+  ]
+ },
+ {
+  "id": 1225,
+  "topic": "Neurofisiologia e istologia",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale cellula gliale partecipa alla barriera ematoencefalica?",
+  "a": "Astrocita",
+  "opzioni": [
+   "Microglia",
+   "Astrocita",
+   "Oligodendrocita",
+   "Cellula di Schwann"
+  ]
+ },
+ {
+  "id": 1226,
+  "topic": "Midollo spinale",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Dove si trovano i corpi cellulari dei neuroni sensitivi primari dei nervi spinali?",
+  "a": "Gangli spinali",
+  "opzioni": [
+   "Gangli simpatici",
+   "Corno laterale",
+   "Gangli spinali",
+   "Corno posteriore"
+  ]
+ },
+ {
+  "id": 1227,
+  "topic": "Organi di senso",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale muscolo modifica la curvatura del cristallino?",
+  "a": "Muscolo ciliare",
+  "opzioni": [
+   "Muscolo retto mediale",
+   "Muscolo sfintere della pupilla",
+   "Muscolo dilatatore della pupilla",
+   "Muscolo ciliare"
+  ]
+ },
+ {
+  "id": 1228,
+  "topic": "Clinica neuroanatomica",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale arteria è occlusa nell'ictus con emiparesi controlaterale più marcata a faccia e braccio?",
+  "a": "Cerebrale media",
+  "opzioni": [
+   "Cerebrale media",
+   "Cerebrale posteriore",
+   "Basilare",
+   "Cerebrale anteriore"
+  ]
+ },
+ {
+  "id": 1229,
+  "topic": "Riflessi e nuclei dei nervi cranici",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale nucleo del trigemino è responsabile del tatto discriminativo del volto?",
+  "a": "Nucleo sensitivo principale",
+  "opzioni": [
+   "Nucleo motorio",
+   "Nucleo sensitivo principale",
+   "Nucleo spinale",
+   "Nucleo mesencefalico"
+  ]
+ },
+ {
+  "id": 1230,
+  "topic": "Nuclei della base",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura lesa causa emiballismo controlaterale?",
+  "a": "Nucleo subtalamico",
+  "opzioni": [
+   "Globo pallido esterno",
+   "Nucleo caudato",
+   "Nucleo subtalamico",
+   "Putamen"
+  ]
+ },
+ {
+  "id": 1231,
+  "topic": "Nuclei della base",
+  "d": 1,
+  "tipo": "scelta multipla",
+  "q": "Quali strutture formano il corpo striato?",
+  "a": "Caudato e putamen",
+  "opzioni": [
+   "Caudato e substantia nigra",
+   "Putamen e globo pallido",
+   "Globo pallido e nucleo subtalamico",
+   "Caudato e putamen"
+  ]
+ },
+ {
+  "id": 1232,
+  "topic": "Sistema nervoso periferico",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale nervo è lesionato nella frattura del collo chirurgico dell'omero?",
+  "a": "Nervo ascellare",
+  "opzioni": [
+   "Nervo ascellare",
+   "Nervo radiale",
+   "Nervo ulnare",
+   "Nervo mediano"
+  ]
+ },
+ {
+  "id": 1233,
+  "topic": "Diencefalo",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale nucleo ipotalamico regola i ritmi circadiani?",
+  "a": "Nucleo soprachiasmatico",
+  "opzioni": [
+   "Nucleo ventromediale",
+   "Nucleo soprachiasmatico",
+   "Nucleo dorsomediale",
+   "Nucleo paraventricolare"
+  ]
+ },
+ {
+  "id": 1234,
+  "topic": "Sistema limbico",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale fascicolo connette l'amigdala con la corteccia orbitofrontale e il polo temporale?",
+  "a": "Fascicolo uncinato",
+  "opzioni": [
+   "Fascicolo arcuato",
+   "Fascicolo del cingolo",
+   "Fascicolo uncinato",
+   "Fascicolo longitudinale superiore"
+  ]
+ },
+ {
+  "id": 1235,
+  "topic": "Encefalo - corteccia e lobi",
+  "d": 1,
+  "tipo": "scelta multipla",
+  "q": "Quanti strati cellulari ha la neocorteccia?",
+  "a": "Sei",
+  "opzioni": [
+   "Cinque",
+   "Tre",
+   "Quattro",
+   "Sei"
+  ]
+ },
+ {
+  "id": 1236,
+  "topic": "Clinica neuroanatomica",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale sindrome è dovuta a lesione del peduncolo cerebrale e del III nervo?",
+  "a": "Sindrome di Weber",
+  "opzioni": [
+   "Sindrome di Weber",
+   "Sindrome di Millard-Gubler",
+   "Sindrome di Horner",
+   "Sindrome di Wallenberg"
+  ]
+ },
+ {
+  "id": 1237,
+  "topic": "Midollo spinale",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura corrisponde alla lamina II di Rexed, coinvolta nella modulazione del dolore?",
+  "a": "Sostanza gelatinosa",
+  "opzioni": [
+   "Sostanza reticolare",
+   "Sostanza gelatinosa",
+   "Sostanza grigia intermedia",
+   "Sostanza grigia centrale"
+  ]
+ },
+ {
+  "id": 1238,
+  "topic": "Midollo spinale",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale nucleo, tra C8 e L3, dà origine al tratto spinocerebellare dorsale?",
+  "a": "Nucleo toracico di Clarke",
+  "opzioni": [
+   "Nucleo intermedio laterale",
+   "Nucleo proprio",
+   "Nucleo toracico di Clarke",
+   "Sostanza gelatinosa"
+  ]
+ },
+ {
+  "id": 1239,
+  "topic": "Encefalo - corteccia e lobi",
+  "d": 1,
+  "tipo": "scelta multipla",
+  "q": "Quale solco separa il lobo frontale dal lobo parietale sulla faccia laterale?",
+  "a": "Solco centrale",
+  "opzioni": [
+   "Solco laterale",
+   "Solco parieto-occipitale",
+   "Solco calcarino",
+   "Solco centrale"
+  ]
+ },
+ {
+  "id": 1240,
+  "topic": "Sistema nervoso periferico",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quali radici formano il nervo frenico?",
+  "a": "C3, C4, C5",
+  "opzioni": [
+   "C3, C4, C5",
+   "C1, C2, C3",
+   "C6, C7, C8",
+   "C5, C6, C7"
+  ]
+ },
+ {
+  "id": 1241,
+  "topic": "Clinica neuroanatomica",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale segno indica una lesione del tratto corticospinale?",
+  "a": "Segno di Babinski",
+  "opzioni": [
+   "Segno di Lasègue",
+   "Segno di Babinski",
+   "Segno di Romberg",
+   "Segno di Tinel"
+  ]
+ },
+ {
+  "id": 1242,
+  "topic": "Encefalo - corteccia e lobi",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Dove si trova l'area di Broca (aree 44 e 45) nell'emisfero dominante?",
+  "a": "Giro frontale inferiore",
+  "opzioni": [
+   "Giro frontale medio",
+   "Giro temporale superiore",
+   "Giro frontale inferiore",
+   "Giro parietale inferiore"
+  ]
+ },
+ {
+  "id": 1243,
+  "topic": "Organi di senso",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quali cellule retiniche sono responsabili della visione notturna?",
+  "a": "Bastoncelli",
+  "opzioni": [
+   "Cellule gangliari",
+   "Cellule bipolari",
+   "Coni",
+   "Bastoncelli"
+  ]
+ },
+ {
+  "id": 1244,
+  "topic": "Diencefalo",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Da quale derivato embrionale origina la neuroipofisi?",
+  "a": "Diencefalo",
+  "opzioni": [
+   "Diencefalo",
+   "Mesencefalo",
+   "Telencefalo",
+   "Tasca di Rathke"
+  ]
+ },
+ {
+  "id": 1245,
+  "topic": "Vie motorie",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "In quale sede della capsula interna passano le fibre corticobulbari?",
+  "a": "Ginocchio",
+  "opzioni": [
+   "Parte sublenticolare",
+   "Ginocchio",
+   "Braccio anteriore",
+   "Braccio posteriore"
+  ]
+ },
+ {
+  "id": 1246,
+  "topic": "Neurofisiologia e istologia",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "In quali lamine di Rexed terminano le afferenze nocicettive?",
+  "a": "Lamine I e II",
+  "opzioni": [
+   "Lamina IX",
+   "Lamine VII e VIII",
+   "Lamine I e II",
+   "Lamina X"
+  ]
+ },
+ {
+  "id": 1247,
+  "topic": "Clinica neuroanatomica",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale ernia cerebrale comprime il nervo oculomotore?",
+  "a": "Ernia uncale",
+  "opzioni": [
+   "Ernia transcalvariale",
+   "Ernia tonsillare",
+   "Ernia subfalcina",
+   "Ernia uncale"
+  ]
+ },
+ {
+  "id": 1248,
+  "topic": "Nuclei della base",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quali strutture formano il nucleo lenticolare?",
+  "a": "Putamen e globo pallido",
+  "opzioni": [
+   "Putamen e globo pallido",
+   "Caudato e putamen",
+   "Putamen e claustro",
+   "Caudato e globo pallido"
+  ]
+ },
+ {
+  "id": 1249,
+  "topic": "Nervi cranici",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Da quale forame esce la branca mandibolare del trigemino (V3)?",
+  "a": "Forame ovale",
+  "opzioni": [
+   "Forame spinoso",
+   "Forame ovale",
+   "Fessura orbitaria superiore",
+   "Forame rotondo"
+  ]
+ },
+ {
+  "id": 1250,
+  "topic": "Neurofisiologia e istologia",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale cellula gliale forma la guaina mielinica nel SNC?",
+  "a": "Oligodendrocita",
+  "opzioni": [
+   "Astrocita",
+   "Microglia",
+   "Oligodendrocita",
+   "Cellula di Schwann"
+  ]
+ },
+ {
+  "id": 1251,
+  "topic": "Meningi",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quali vasi sono tipicamente responsabili dell'ematoma subdurale?",
+  "a": "Vene a ponte",
+  "opzioni": [
+   "Arteria meningea media",
+   "Arteria cerebrale media",
+   "Seno sagittale superiore",
+   "Vene a ponte"
+  ]
+ },
+ {
+  "id": 1252,
+  "topic": "Tronco encefalico",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quali rilievi del tetto del mesencefalo sono coinvolti nei movimenti oculari riflessi?",
+  "a": "Collicoli superiori",
+  "opzioni": [
+   "Collicoli superiori",
+   "Corpi genicolati mediali",
+   "Corpi genicolati laterali",
+   "Collicoli inferiori"
+  ]
+ },
+ {
+  "id": 1253,
+  "topic": "Riflessi e nuclei dei nervi cranici",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura coordina lo sguardo orizzontale coniugato?",
+  "a": "Formazione reticolare pontina",
+  "opzioni": [
+   "Collicolo inferiore",
+   "Formazione reticolare pontina",
+   "Nucleo vestibolare laterale",
+   "Nucleo olivare superiore"
+  ]
+ },
+ {
+  "id": 1254,
+  "topic": "Vie motorie",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "In quale parte della capsula interna decorrono le fibre corticospinali?",
+  "a": "Braccio posteriore",
+  "opzioni": [
+   "Ginocchio",
+   "Braccio anteriore",
+   "Braccio posteriore",
+   "Parte retrolenticolare"
+  ]
+ },
+ {
+  "id": 1255,
+  "topic": "Ventricoli e liquor",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale seno venoso riceve il liquor dalle granulazioni aracnoidee?",
+  "a": "Seno sagittale superiore",
+  "opzioni": [
+   "Seno retto",
+   "Seno trasverso",
+   "Seno cavernoso",
+   "Seno sagittale superiore"
+  ]
+ },
+ {
+  "id": 1256,
+  "topic": "Sistema limbico",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale è la principale via efferente dell'ippocampo?",
+  "a": "Fornice",
+  "opzioni": [
+   "Fornice",
+   "Cingolo",
+   "Fascio uncinato",
+   "Stria midollare"
+  ]
+ },
+ {
+  "id": 1257,
+  "topic": "Vascolarizzazione",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale vena drena il sangue venoso profondo dell'encefalo nel seno retto?",
+  "a": "Vena di Galeno",
+  "opzioni": [
+   "Vena di Sylvio",
+   "Vena di Galeno",
+   "Vena di Trolard",
+   "Vena di Labbé"
+  ]
+ },
+ {
+  "id": 1258,
+  "topic": "Ventricoli e liquor",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Dove avviene principalmente il riassorbimento del liquor?",
+  "a": "Granulazioni aracnoidee",
+  "opzioni": [
+   "Plessi corioidei dei ventricoli",
+   "Canale centrale midollare",
+   "Granulazioni aracnoidee",
+   "Pia madre dell'encefalo"
+  ]
+ },
+ {
+  "id": 1259,
+  "topic": "Nervi cranici",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale nervo cranico innerva il muscolo stapedio?",
+  "a": "Facciale (VII)",
+  "opzioni": [
+   "Vestibolococleare (VIII)",
+   "Trigemino (V)",
+   "Glossofaringeo (IX)",
+   "Facciale (VII)"
+  ]
+ },
+ {
+  "id": 1260,
+  "topic": "Neurofisiologia e istologia",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale è il principale neurotrasmettitore eccitatorio del SNC?",
+  "a": "Glutammato",
+  "opzioni": [
+   "Glutammato",
+   "Glicina",
+   "Dopamina",
+   "GABA"
+  ]
+ },
+ {
+  "id": 1261,
+  "topic": "Meningi",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale prolungamento durale separa il cervelletto dai lobi occipitali?",
+  "a": "Tentorio del cervelletto",
+  "opzioni": [
+   "Diaframma della sella",
+   "Tentorio del cervelletto",
+   "Falce cerebrale mediana",
+   "Falce cerebellare"
+  ]
+ },
+ {
+  "id": 1262,
+  "topic": "Clinica neuroanatomica",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale sindrome è dovuta a lesione della parte laterale del bulbo?",
+  "a": "Sindrome di Wallenberg",
+  "opzioni": [
+   "Sindrome di Weber",
+   "Sindrome di Foville",
+   "Sindrome di Wallenberg",
+   "Sindrome di Benedikt"
+  ]
+ },
+ {
+  "id": 1263,
+  "topic": "Nervi cranici",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale nucleo contiene i motoneuroni branchiomotori del vago per faringe e laringe?",
+  "a": "Nucleo ambiguo",
+  "opzioni": [
+   "Nucleo motore dorsale del vago",
+   "Nucleo salivatorio superiore",
+   "Nucleo del tratto solitario",
+   "Nucleo ambiguo"
+  ]
+ },
+ {
+  "id": 1264,
+  "topic": "Encefalo - corteccia e lobi",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "In quale giro si trova l'area motoria primaria (area 4)?",
+  "a": "Giro precentrale",
+  "opzioni": [
+   "Giro precentrale",
+   "Giro frontale medio",
+   "Giro postcentrale",
+   "Giro frontale superiore"
+  ]
+ },
+ {
+  "id": 1265,
+  "topic": "Organi di senso",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura dell'occhio regola la quantità di luce che raggiunge la retina?",
+  "a": "Iride",
+  "opzioni": [
+   "Corpo ciliare",
+   "Iride",
+   "Cristallino",
+   "Cornea"
+  ]
+ },
+ {
+  "id": 1266,
+  "topic": "Vascolarizzazione",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quali arterie si uniscono a formare l'arteria basilare?",
+  "a": "Le due vertebrali",
+  "opzioni": [
+   "Le due carotidi interne",
+   "Le due cerebrali posteriori",
+   "Le due vertebrali",
+   "Le due cerebrali anteriori"
+  ]
+ },
+ {
+  "id": 1267,
+  "topic": "Sistema limbico",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale nucleo ipotalamico è tradizionalmente il centro della sazietà?",
+  "a": "Nucleo ventromediale",
+  "opzioni": [
+   "Nucleo soprachiasmatico",
+   "Nucleo laterale",
+   "Nucleo preottico",
+   "Nucleo ventromediale"
+  ]
+ },
+ {
+  "id": 1268,
+  "topic": "Organi di senso",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale nervo trasporta le informazioni uditive e vestibolari?",
+  "a": "Vestibolococleare",
+  "opzioni": [
+   "Vestibolococleare",
+   "Facciale",
+   "Trigemino",
+   "Glossofaringeo"
+  ]
+ },
+ {
+  "id": 1269,
+  "topic": "Diencefalo",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura riceve le fibre della stria midollare del talamo?",
+  "a": "Abenula",
+  "opzioni": [
+   "Zona incerta",
+   "Abenula",
+   "Nucleo subtalamico",
+   "Corpi mammillari"
+  ]
+ },
+ {
+  "id": 1270,
+  "topic": "Sviluppo del SNC",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura deriva dalle cellule della cresta neurale?",
+  "a": "Gangli spinali",
+  "opzioni": [
+   "Neuroni motori spinali",
+   "Neuroni piramidali",
+   "Gangli spinali",
+   "Cellule di Purkinje"
+  ]
+ },
+ {
+  "id": 1271,
+  "topic": "Vascolarizzazione",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale arteria irrora la parte mediale del bulbo e le piramidi?",
+  "a": "Spinale anteriore",
+  "opzioni": [
+   "Cerebellare antero-inferiore",
+   "Cerebrale posteriore",
+   "Cerebellare postero-inferiore",
+   "Spinale anteriore"
+  ]
+ },
+ {
+  "id": 1272,
+  "topic": "Clinica neuroanatomica",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale area lesa provoca afasia di Broca?",
+  "a": "Giro frontale inferiore",
+  "opzioni": [
+   "Giro frontale inferiore",
+   "Giro temporale superiore",
+   "Giro sopramarginale",
+   "Giro angolare"
+  ]
+ },
+ {
+  "id": 1273,
+  "topic": "Tronco encefalico",
+  "d": 1,
+  "tipo": "scelta multipla",
+  "q": "Quale parte dell'encefalo presenta le piramidi sulla sua superficie ventrale?",
+  "a": "Bulbo",
+  "opzioni": [
+   "Ponte",
+   "Bulbo",
+   "Mesencefalo",
+   "Diencefalo"
+  ]
+ },
+ {
+  "id": 1274,
+  "topic": "Ventricoli e liquor",
+  "d": 1,
+  "tipo": "scelta multipla",
+  "q": "Quanti ventricoli ha l'encefalo?",
+  "a": "Quattro",
+  "opzioni": [
+   "Cinque",
+   "Due",
+   "Quattro",
+   "Tre"
+  ]
+ },
+ {
+  "id": 1275,
+  "topic": "Verifica vero/falso",
+  "d": 2,
+  "tipo": "vero/falso",
+  "q": "Il fascicolo gracile trasporta informazioni dall'arto superiore.",
+  "a": "Falso",
+  "opzioni": [
+   "Vero",
+   "Falso"
+  ]
+ },
+ {
+  "id": 1276,
+  "topic": "Tronco encefalico",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "In quale parte dell'encefalo si trova la substantia nigra?",
+  "a": "Mesencefalo",
+  "opzioni": [
+   "Diencefalo",
+   "Bulbo",
+   "Ponte",
+   "Mesencefalo"
+  ]
+ },
+ {
+  "id": 1277,
+  "topic": "Nervi cranici",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quali nervi cranici escono dal forame giugulare?",
+  "a": "IX, X, XI",
+  "opzioni": [
+   "IX, X, XI",
+   "X, XI, XII",
+   "IX, X, XII",
+   "VII, VIII, IX"
+  ]
+ },
+ {
+  "id": 1278,
+  "topic": "Nervi cranici",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Da quale forame il nervo facciale esce dal cranio?",
+  "a": "Forame stilomastoideo",
+  "opzioni": [
+   "Forame giugulare",
+   "Forame stilomastoideo",
+   "Forame ovale",
+   "Meato acustico interno"
+  ]
+ },
+ {
+  "id": 1279,
+  "topic": "Organi di senso",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale recettore cutaneo è sensibile alla pressione sostenuta e al tatto fine?",
+  "a": "Disco di Merkel",
+  "opzioni": [
+   "Terminazione di Ruffini",
+   "Corpuscolo di Pacini",
+   "Disco di Merkel",
+   "Corpuscolo di Meissner"
+  ]
+ },
+ {
+  "id": 1280,
+  "topic": "Encefalo - corteccia e lobi",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale lobo è situato in profondità nel solco laterale ed è coperto dagli opercoli?",
+  "a": "Lobo dell'insula",
+  "opzioni": [
+   "Lobo parietale",
+   "Lobo limbico",
+   "Lobo temporale",
+   "Lobo dell'insula"
+  ]
+ },
+ {
+  "id": 1281,
+  "topic": "Vie motorie",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Dove si trovano i corpi cellulari del secondo motoneurone per i muscoli degli arti?",
+  "a": "Corno anteriore",
+  "opzioni": [
+   "Corno anteriore",
+   "Gangli spinali",
+   "Nucleo rosso",
+   "Corteccia motoria"
+  ]
+ },
+ {
+  "id": 1282,
+  "topic": "Verifica vero/falso",
+  "d": 3,
+  "tipo": "vero/falso",
+  "q": "Il tratto spinotalamico laterale decussa nel bulbo.",
+  "a": "Falso",
+  "opzioni": [
+   "Vero",
+   "Falso"
+  ]
+ },
+ {
+  "id": 1283,
+  "topic": "Neurofisiologia e istologia",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale canale ionico è responsabile della fase di depolarizzazione del potenziale d'azione?",
+  "a": "Canali del sodio voltaggio-dipendenti",
+  "opzioni": [
+   "Canali del potassio voltaggio-dipendenti",
+   "Canali del sodio voltaggio-dipendenti",
+   "Canali del calcio voltaggio-dipendenti",
+   "Canali del cloro ligando-dipendenti"
+  ]
+ },
+ {
+  "id": 1284,
+  "topic": "Tronco encefalico",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale peduncolo cerebellare contiene prevalentemente fibre efferenti dal cervelletto?",
+  "a": "Peduncolo cerebellare superiore",
+  "opzioni": [
+   "Peduncolo cerebrale",
+   "Peduncolo cerebellare medio",
+   "Peduncolo cerebellare superiore",
+   "Peduncolo cerebellare inferiore"
+  ]
+ },
+ {
+  "id": 1285,
+  "topic": "Riflessi e nuclei dei nervi cranici",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale riflesso ha afferenza dal glossofaringeo ed efferenza dal vago?",
+  "a": "Riflesso faringeo",
+  "opzioni": [
+   "Riflesso corneale",
+   "Riflesso fotomotore",
+   "Riflesso masseterino",
+   "Riflesso faringeo"
+  ]
+ },
+ {
+  "id": 1286,
+  "topic": "Midollo spinale",
+  "d": 1,
+  "tipo": "scelta multipla",
+  "q": "A quale livello vertebrale termina nell'adulto il cono midollare?",
+  "a": "L1-L2",
+  "opzioni": [
+   "L1-L2",
+   "T10-T11",
+   "L4-L5",
+   "S1-S2"
+  ]
+ },
+ {
+  "id": 1287,
+  "topic": "Vie motorie",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Come si chiama la parte del tratto corticospinale che non decussa a livello bulbare?",
+  "a": "Tratto corticospinale anteriore",
+  "opzioni": [
+   "Tratto corticospinale laterale",
+   "Tratto corticospinale anteriore",
+   "Tratto rubrospinale",
+   "Tratto corticobulbare"
+  ]
+ },
+ {
+  "id": 1288,
+  "topic": "Vascolarizzazione",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale ramo della carotide interna irrora plesso corioideo e parte della capsula interna?",
+  "a": "Coroidea anteriore",
+  "opzioni": [
+   "Cerebellare superiore",
+   "Comunicante anteriore",
+   "Coroidea anteriore",
+   "Cerebrale posteriore"
+  ]
+ },
+ {
+  "id": 1289,
+  "topic": "Sviluppo del SNC",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale vitamina riduce il rischio di difetti del tubo neurale se assunta in gravidanza?",
+  "a": "Acido folico",
+  "opzioni": [
+   "Acido nicotinico",
+   "Acido pantotenico",
+   "Acido ascorbico",
+   "Acido folico"
+  ]
+ },
+ {
+  "id": 1290,
+  "topic": "Midollo spinale",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Da quale struttura è formato il filum terminale interno?",
+  "a": "Pia madre",
+  "opzioni": [
+   "Pia madre",
+   "Aracnoide",
+   "Dura madre",
+   "Tessuto ependimale"
+  ]
+ },
+ {
+  "id": 1291,
+  "topic": "Diencefalo",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quali nuclei ipotalamici producono ossitocina e ADH?",
+  "a": "Sopraottico e paraventricolare",
+  "opzioni": [
+   "Mammillari e ventromediale",
+   "Sopraottico e paraventricolare",
+   "Soprachiasmatico e dorsomediale",
+   "Arcuato e preottico"
+  ]
+ },
+ {
+  "id": 1292,
+  "topic": "Clinica neuroanatomica",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale sindrome causa perdita di dolore e temperatura con conservazione del tatto?",
+  "a": "Siringomielia",
+  "opzioni": [
+   "Sclerosi laterale amiotrofica",
+   "Sindrome di Brown-Séquard",
+   "Siringomielia",
+   "Sindrome della cauda equina"
+  ]
+ },
+ {
+  "id": 1293,
+  "topic": "Organi di senso",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quali papille linguali non contengono calici gustativi?",
+  "a": "Filiformi",
+  "opzioni": [
+   "Fungiformi",
+   "Foliate",
+   "Circonvallate",
+   "Filiformi"
+  ]
+ },
+ {
+  "id": 1294,
+  "topic": "Diencefalo",
+  "d": 3,
+  "tipo": "scelta multipla",
+  "q": "Quale nucleo talamico fa parte del circuito di Papez e proietta al giro del cingolo?",
+  "a": "Nucleo anteriore",
+  "opzioni": [
+   "Nucleo anteriore",
+   "Nucleo ventrale laterale",
+   "Pulvinar",
+   "Nucleo laterale posteriore"
+  ]
+ },
+ {
+  "id": 1295,
+  "topic": "Diencefalo",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura del diencefalo produce melatonina?",
+  "a": "Epifisi",
+  "opzioni": [
+   "Infundibolo",
+   "Epifisi",
+   "Neuroipofisi",
+   "Abenula"
+  ]
+ },
+ {
+  "id": 1296,
+  "topic": "Organi di senso",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale struttura dell'orecchio rileva le accelerazioni angolari della testa?",
+  "a": "Canali semicircolari",
+  "opzioni": [
+   "Coclea",
+   "Utricolo",
+   "Canali semicircolari",
+   "Sacculo"
+  ]
+ },
+ {
+  "id": 1297,
+  "topic": "Verifica vero/falso",
+  "d": 3,
+  "tipo": "vero/falso",
+  "q": "Il nucleo di Edinger-Westphal contiene neuroni parasimpatici pregangliari.",
+  "a": "Vero",
+  "opzioni": [
+   "Vero",
+   "Falso"
+  ]
+ },
+ {
+  "id": 1298,
+  "topic": "Clinica neuroanatomica",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale area lesa provoca afasia di Wernicke?",
+  "a": "Giro temporale superiore",
+  "opzioni": [
+   "Giro precentrale",
+   "Giro frontale inferiore",
+   "Giro del cingolo",
+   "Giro temporale superiore"
+  ]
+ },
+ {
+  "id": 1299,
+  "topic": "Riflessi e nuclei dei nervi cranici",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale nucleo del tronco è il centro motorio dei muscoli della lingua?",
+  "a": "Nucleo dell'ipoglosso",
+  "opzioni": [
+   "Nucleo dell'ipoglosso",
+   "Nucleo del tratto solitario",
+   "Nucleo motore del trigemino",
+   "Nucleo ambiguo"
+  ]
+ },
+ {
+  "id": 1300,
+  "topic": "Clinica neuroanatomica",
+  "d": 2,
+  "tipo": "scelta multipla",
+  "q": "Quale quadro caratterizza la paralisi del nervo oculomotore?",
+  "a": "Ptosi e midriasi con occhio deviato in basso e in fuori",
+  "opzioni": [
+   "Ptosi e miosi con enoftalmo e anidrosi",
+   "Ptosi e midriasi con occhio deviato in basso e in fuori",
+   "Diplopia verticale con inclinazione del capo",
+   "Strabismo convergente con diplopia orizzontale"
+  ]
+ }
 ]
