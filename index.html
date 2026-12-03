@@ -5,46 +5,93 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AnatoRipasso</title>
 <style>
-  :root { --bg:#0f172a; --card:#1e293b; --txt:#f1f5f9; --acc:#38bdf8; --ok:#22c55e; --ko:#ef4444; }
-  * { box-sizing:border-box; }
-  body { margin:0; font-family:system-ui,sans-serif; background:var(--bg); color:var(--txt); }
-  .wrap { max-width:640px; margin:0 auto; padding:16px; }
-  h1 { margin:0 0 8px; font-size:1.5rem; }
-  .sub { opacity:.8; margin-bottom:16px; }
-  .stats { display:flex; gap:8px; margin-bottom:16px; }
-  .stats div { background:var(--card); padding:10px; border-radius:12px; flex:1; text-align:center; }
-  .big { font-size:1.4rem; font-weight:700; color:var(--acc); }
-  .menu { display:grid; gap:10px; }
-  .menu button { text-align:left; padding:16px; border-radius:14px; font-size:1.05rem; }
-  .menu button small { display:block; opacity:.75; font-weight:400; margin-top:4px; }
-  .top { display:flex; align-items:center; gap:10px; margin-bottom:14px; }
-  .back { padding:8px 12px; border-radius:10px; }
-  .tabs { display:flex; gap:8px; margin-bottom:12px; }
-  button { font:inherit; border:0; border-radius:10px; padding:12px; cursor:pointer;
-           background:var(--card); color:var(--txt); }
-  button:hover { filter:brightness(1.2); }
-  .tabs button { flex:1; }
-  .tabs button.on { background:var(--acc); color:#0f172a; font-weight:600; }
-  .box { background:var(--card); border-radius:14px; padding:20px; min-height:140px; }
-  .tag { font-size:.75rem; color:var(--acc); margin-bottom:8px; }
-  .q { font-size:1.15rem; margin-bottom:12px; }
-  .a { color:var(--ok); margin-top:12px; }
-  .row { display:flex; gap:8px; margin-top:12px; }
+  :root { --bg:#0b1220; --card:#16213a; --card2:#1d2b4a; --txt:#f1f5f9; --mut:#94a3b8;
+          --acc:#38bdf8; --ok:#22c55e; --ko:#ef4444; }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--txt); }
+  .wrap { max-width:640px; margin:0 auto; padding:18px 16px 40px; }
+  h1 { margin:0; font-size:1.6rem; }
+  h2 { margin:0; font-size:1.2rem; }
+  button { font:inherit; border:0; border-radius:12px; padding:12px; cursor:pointer;
+           background:var(--card); color:var(--txt); transition:transform .1s, filter .15s; }
+  button:active { transform:scale(.97); }
+  .hidden { display:none !important; }
+
+  /* ---------- HOME ---------- */
+  .hero { margin:6px 0 18px; }
+  .hero .sub { color:var(--mut); margin-top:4px; }
+  .level { background:var(--card); border-radius:16px; padding:14px 16px; margin-bottom:20px; }
+  .level-top { display:flex; justify-content:space-between; align-items:baseline; margin-bottom:8px; }
+  .level-top b { font-size:1.1rem; }
+  .level-top span { color:var(--mut); font-size:.9rem; }
+  .bar { height:8px; background:#0b1220; border-radius:99px; overflow:hidden; }
+  .bar i { display:block; height:100%; width:0; background:linear-gradient(90deg,#38bdf8,#818cf8); border-radius:99px; transition:width .4s; }
+  .mini { display:flex; gap:16px; margin-top:10px; color:var(--mut); font-size:.85rem; }
+  .menu { display:grid; gap:14px; }
+  .mode { display:flex; align-items:center; gap:14px; text-align:left; padding:18px; border-radius:20px;
+          color:#fff; box-shadow:0 8px 20px rgba(0,0,0,.35); }
+  .mode .ico { width:52px; height:52px; border-radius:16px; background:rgba(255,255,255,.2);
+               display:flex; align-items:center; justify-content:center; font-size:1.7rem; flex:none; }
+  .mode .mt { flex:1; }
+  .mode .mt b { display:block; font-size:1.15rem; }
+  .mode .mt small { display:block; opacity:.85; margin-top:3px; font-size:.85rem; }
+  .mode .go { font-size:1.4rem; opacity:.8; }
+  .mode .cnt { background:rgba(255,255,255,.25); border-radius:99px; padding:3px 10px; font-weight:700; font-size:.85rem; }
+  .m-flash { background:linear-gradient(135deg,#2563eb,#7c3aed); }
+  .m-quiz  { background:linear-gradient(135deg,#f97316,#ec4899); }
+  .m-wrong { background:linear-gradient(135deg,#dc2626,#f59e0b); }
+
+  /* ---------- ESERCIZI ---------- */
+  .top { display:flex; align-items:center; gap:12px; margin-bottom:14px; }
+  .back { padding:9px 14px; border-radius:12px; font-size:.95rem; }
+  .fbar { display:flex; align-items:center; gap:10px; margin-bottom:8px; }
+  .fbtn { display:flex; align-items:center; gap:8px; background:var(--card2); padding:9px 14px; border-radius:99px; font-weight:600; }
+  .badge { background:var(--acc); color:#0b1220; border-radius:99px; min-width:20px; height:20px; padding:0 6px;
+           font-size:.75rem; display:inline-flex; align-items:center; justify-content:center; }
+  .conta { margin-left:auto; color:var(--mut); font-size:.85rem; }
+  .attivi { display:flex; gap:6px; overflow-x:auto; padding-bottom:6px; margin-bottom:8px; scrollbar-width:none; }
+  .attivi::-webkit-scrollbar { display:none; }
+  .att { flex:none; background:rgba(56,189,248,.15); color:var(--acc); border-radius:99px; padding:5px 10px; font-size:.8rem; }
+
+  .box { background:var(--card); border-radius:20px; padding:20px; min-height:180px; box-shadow:0 8px 20px rgba(0,0,0,.3); }
+  .chead { display:flex; justify-content:space-between; align-items:flex-start; gap:10px; margin-bottom:14px; }
+  .ctags { display:flex; flex-wrap:wrap; gap:5px; }
+  .pill { background:rgba(56,189,248,.14); color:var(--acc); border-radius:99px; padding:3px 9px; font-size:.7rem; font-weight:600; }
+  .pill.more { background:rgba(148,163,184,.18); color:var(--mut); }
+  .stars { color:#fbbf24; font-size:.8rem; letter-spacing:1px; flex:none; }
+  .q { font-size:1.2rem; line-height:1.4; margin-bottom:14px; }
+  .a { color:var(--ok); margin-top:14px; font-size:1.05rem; line-height:1.4; }
+  .row { display:flex; gap:8px; margin-top:14px; }
   .row button { flex:1; }
-  .opt { display:block; width:100%; margin-top:8px; text-align:left; }
-  .good { background:var(--ok)!important; color:#0f172a; }
-  .bad { background:var(--ko)!important; }
-  select { background:var(--card); color:var(--txt); border:0; border-radius:8px; padding:6px; }
-  .small { font-size:.8rem; opacity:.7; margin-top:12px; }
-  .hidden { display:none; }
-  .filtri { margin-bottom:12px; }
-  .lbl { font-size:.85rem; opacity:.8; margin-bottom:6px; }
-  .chips { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px; }
-  .chip { padding:6px 12px; border-radius:999px; font-size:.85rem; }
-  .chip.on { background:var(--acc); color:#0f172a; font-weight:600; }
-  .filtri-row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
-  .azzera { padding:6px 12px; font-size:.85rem; }
-  .conta { font-size:.85rem; opacity:.8; margin-left:auto; }
+  .main { width:100%; background:var(--acc); color:#0b1220; font-weight:700; }
+  .opt { display:block; width:100%; margin-top:8px; text-align:left; background:var(--card2); }
+  .good { background:var(--ok) !important; color:#0b1220; }
+  .bad { background:var(--ko) !important; }
+  .small { font-size:.8rem; color:var(--mut); margin-top:14px; }
+
+  /* ---------- PANNELLO FILTRI ---------- */
+  .sheet { position:fixed; inset:0; z-index:50; }
+  .sheet-bg { position:absolute; inset:0; background:rgba(0,0,0,.6); }
+  .sheet-panel { position:absolute; left:0; right:0; bottom:0; max-width:640px; margin:0 auto;
+                 background:var(--card); border-radius:24px 24px 0 0; padding:10px 18px 18px;
+                 max-height:85vh; display:flex; flex-direction:column; animation:su .22s ease-out; }
+  @keyframes su { from { transform:translateY(40px); opacity:0; } to { transform:none; opacity:1; } }
+  .grip { width:44px; height:5px; background:#334155; border-radius:99px; margin:0 auto 12px; }
+  .sheet-head { display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; }
+  .x { padding:6px 12px; background:var(--card2); }
+  .sheet-body { overflow-y:auto; flex:1; padding-bottom:8px; }
+  #cerca { width:100%; background:var(--card2); border:0; border-radius:12px; padding:11px 14px; color:var(--txt); font:inherit; margin-bottom:12px; outline:none; }
+  .lbl { font-size:.8rem; color:var(--mut); text-transform:uppercase; letter-spacing:.06em; margin:10px 0 8px; }
+  .chips { display:flex; flex-wrap:wrap; gap:7px; }
+  .chip { padding:7px 12px; border-radius:99px; font-size:.85rem; background:var(--card2); }
+  .chip em { font-style:normal; opacity:.6; margin-left:4px; font-size:.75rem; }
+  .chip.on { background:var(--acc); color:#0b1220; font-weight:700; }
+  .seg { display:flex; gap:6px; background:var(--card2); padding:4px; border-radius:14px; }
+  .seg button { flex:1; padding:9px 4px; background:transparent; font-size:.9rem; }
+  .seg button.on { background:var(--acc); color:#0b1220; font-weight:700; }
+  .sheet-foot { display:flex; gap:10px; padding-top:12px; border-top:1px solid #243352; }
+  .ghost { background:var(--card2); flex:0 0 auto; padding:12px 18px; }
+  .primary { flex:1; background:var(--acc); color:#0b1220; font-weight:700; }
 </style>
 </head>
 <body>
@@ -52,19 +99,33 @@
 
   <!-- ===== HOME ===== -->
   <div id="home">
-    <h1>AnatoRipasso</h1>
-    <div class="sub">Ripassa anatomia con flashcard e quiz.</div>
+    <div class="hero">
+      <h1>🫀 AnatoRipasso</h1>
+      <div class="sub">Ripassa anatomia, un po' ogni giorno.</div>
+    </div>
 
-    <div class="stats">
-      <div>⭐ <span class="big" id="pts">0</span><br>Punti</div>
-      <div>🏅 <span class="big" id="lvl">1</span><br>Livello</div>
-      <div>📚 <span class="big" id="tot">0</span><br>Schede</div>
+    <div class="level">
+      <div class="level-top"><b>Livello <span id="lvl" style="color:var(--acc);font-size:inherit">1</span></b><span><span id="pts">0</span> punti</span></div>
+      <div class="bar"><i id="barfill"></i></div>
+      <div class="mini"><span>📚 <span id="tot">0</span> schede</span><span id="prossimo"></span></div>
     </div>
 
     <div class="menu">
-      <button id="m1">🃏 Flashcard<small>Ripasso con ripetizione spaziata</small></button>
-      <button id="m2">🎯 Quiz<small>Risposta multipla a tempo libero</small></button>
-      <button id="m3">🔁 Sbagliate<small>Recupera e ripassa le schede sbagliate</small></button>
+      <button class="mode m-flash" id="m1">
+        <span class="ico">🃏</span>
+        <span class="mt"><b>Flashcard</b><small>Ripetizione spaziata</small></span>
+        <span class="cnt hidden" id="c1"></span><span class="go">›</span>
+      </button>
+      <button class="mode m-quiz" id="m2">
+        <span class="ico">🎯</span>
+        <span class="mt"><b>Quiz</b><small>Risposta multipla</small></span>
+        <span class="go">›</span>
+      </button>
+      <button class="mode m-wrong" id="m3">
+        <span class="ico">🔁</span>
+        <span class="mt"><b>Sbagliate</b><small>Recupera i tuoi errori</small></span>
+        <span class="cnt hidden" id="c3"></span><span class="go">›</span>
+      </button>
     </div>
   </div>
 
@@ -72,39 +133,50 @@
   <div id="esercizi" class="hidden">
     <div class="top">
       <button class="back" id="indietro">← Home</button>
-      <h1 id="titolo">Flashcard</h1>
+      <h2 id="titolo">Flashcard</h2>
     </div>
 
-    <div class="tabs">
-      <button id="t1">Flashcard</button>
-      <button id="t2">Quiz</button>
-      <button id="t3">Sbagliate</button>
+    <div class="fbar">
+      <button class="fbtn" id="apriFiltri">☰ Filtri <span class="badge hidden" id="nfiltri">0</span></button>
+      <span class="conta" id="conta"></span>
     </div>
-
-    <div class="filtri">
-      <div class="lbl">Argomenti (puoi sceglierne più di uno):</div>
-      <div class="chips" id="chips"></div>
-
-      <div class="filtri-row">
-        <span>Difficoltà:</span>
-        <select id="diff">
-          <option value="0">Tutte</option><option value="1">1</option>
-          <option value="2">2</option><option value="3">3</option>
-        </select>
-        <button class="azzera" id="azzera">Azzera filtri</button>
-        <span class="conta" id="conta"></span>
-      </div>
-    </div>
+    <div class="attivi hidden" id="attivi"></div>
 
     <div class="box" id="box"></div>
     <div class="small">Materiale didattico: verificare sempre sul testo di riferimento.</div>
   </div>
 </div>
 
+<!-- ===== PANNELLO FILTRI ===== -->
+<div class="sheet hidden" id="sheet">
+  <div class="sheet-bg" id="sheetBg"></div>
+  <div class="sheet-panel">
+    <div class="grip"></div>
+    <div class="sheet-head"><h2>Filtri</h2><button class="x" id="chiudi">✕</button></div>
+    <div class="sheet-body">
+      <input id="cerca" type="search" placeholder="Cerca un argomento…">
+      <div class="lbl">Argomenti</div>
+      <div class="chips" id="chips"></div>
+      <div class="lbl">Difficoltà</div>
+      <div class="seg" id="seg">
+        <button data-d="0">Tutte</button>
+        <button data-d="1">★</button>
+        <button data-d="2">★★</button>
+        <button data-d="3">★★★</button>
+      </div>
+    </div>
+    <div class="sheet-foot">
+      <button class="ghost" id="azzera">Azzera</button>
+      <button class="primary" id="applica">Mostra schede</button>
+    </div>
+  </div>
+</div>
+
 <script>
 // ====== LE SCHEDE SONO NEL FILE cards.json ======
 let CARDS = [];
-let TAG_SEL = new Set();   // tag selezionati nel filtro
+let TAG_SEL = new Set();
+let DIFF = 0;
 
 // ====== SALVATAGGIO NEL BROWSER ======
 const KEY = "anatoripasso_v2";
@@ -113,38 +185,40 @@ const save = () => localStorage.setItem(KEY, JSON.stringify(S));
 const $ = id => document.getElementById(id);
 const INTERVALS_MIN = [0, 1440, 2880, 5760, 11520, 23040];
 
-function addPoints(n) { S.points += n; save(); stats(); }
+function addPoints(n) { S.points += n; save(); }
 function stats() {
+  const now = Date.now();
   $("pts").textContent = S.points;
   $("lvl").textContent = Math.floor(S.points / 100) + 1;
   $("tot").textContent = CARDS.length;
+  const resto = S.points % 100;
+  $("barfill").style.width = resto + "%";
+  $("prossimo").textContent = (100 - resto) + " punti al prossimo livello";
+  const due = CARDS.filter(c => (S.cards[c.id]?.due || 0) <= now).length;
+  const sb = CARDS.filter(c => S.cards[c.id]?.sbagliata).length;
+  $("c1").textContent = due; $("c1").classList.toggle("hidden", due === 0);
+  $("c3").textContent = sb;  $("c3").classList.toggle("hidden", sb === 0);
 }
 
 // ====== TAG ======
-// Usa "tags" se presente, altrimenti il vecchio "topic" come unico tag
 function normalizzaTag(c) {
   if (Array.isArray(c.tags) && c.tags.length) c.tags = c.tags.map(t => String(t).trim()).filter(Boolean);
   else c.tags = c.topic ? [String(c.topic).trim()] : [];
 }
 
-// ====== RIPASSO E FILTRI ======
+// ====== FILTRI E SCELTA SCHEDE ======
 function filtered() {
-  const d = +$("diff").value;
   const sel = [...TAG_SEL];
-  return CARDS.filter(c =>
-    (d === 0 || c.d === d) && sel.every(t => c.tags.includes(t))
-  );
+  return CARDS.filter(c => (DIFF === 0 || c.d === DIFF) && sel.every(t => c.tags.includes(t)));
 }
 function pickDue() {
   const now = Date.now();
   const due = filtered().filter(c => (S.cards[c.id]?.due || 0) <= now);
-  if (!due.length) return null;
-  return due[Math.floor(Math.random() * due.length)];
+  return due.length ? due[Math.floor(Math.random() * due.length)] : null;
 }
 function pickSbagliata() {
   const list = filtered().filter(c => S.cards[c.id]?.sbagliata);
-  if (!list.length) return null;
-  return list[Math.floor(Math.random() * list.length)];
+  return list.length ? list[Math.floor(Math.random() * list.length)] : null;
 }
 function grade(card, ok) {
   const st = S.cards[card.id] || {box:0, due:0, sbagliata:false};
@@ -154,24 +228,6 @@ function grade(card, ok) {
   S.cards[card.id] = st;
   addPoints(ok ? 5 * card.d : 1);
 }
-function etichetta(c) { return c.tags.join(" · ") + " · difficoltà " + c.d; }
-
-// ====== NAVIGAZIONE ======
-let mode = "flash";
-function apriHome() {
-  $("home").classList.remove("hidden");
-  $("esercizi").classList.add("hidden");
-}
-function apriEsercizi(tipo) {
-  mode = tipo;
-  $("home").classList.add("hidden");
-  $("esercizi").classList.remove("hidden");
-  $("titolo").textContent = {flash:"Flashcard", quiz:"Quiz", sbagliate:"Sbagliate"}[tipo];
-  $("t1").className = tipo === "flash" ? "on" : "";
-  $("t2").className = tipo === "quiz" ? "on" : "";
-  $("t3").className = tipo === "sbagliate" ? "on" : "";
-  render();
-}
 
 // ====== ELEMENTI ======
 function el(tag, cls, text) {
@@ -180,33 +236,84 @@ function el(tag, cls, text) {
   if (text) e.textContent = text;
   return e;
 }
+function intestazione(c) {
+  const h = el("div", "chead");
+  const t = el("div", "ctags");
+  c.tags.slice(0, 3).forEach(x => t.append(el("span", "pill", x)));
+  if (c.tags.length > 3) t.append(el("span", "pill more", "+" + (c.tags.length - 3)));
+  h.append(t);
+  h.append(el("span", "stars", "★".repeat(c.d) + "☆".repeat(Math.max(0, 3 - c.d))));
+  return h;
+}
 
-// ====== CHIP DEI TAG ======
+// ====== NAVIGAZIONE ======
+let mode = "flash";
+function apriHome() {
+  $("home").classList.remove("hidden");
+  $("esercizi").classList.add("hidden");
+  stats();
+}
+function apriEsercizi(tipo) {
+  mode = tipo;
+  $("home").classList.add("hidden");
+  $("esercizi").classList.remove("hidden");
+  $("titolo").textContent = {flash:"Flashcard", quiz:"Quiz", sbagliate:"Sbagliate"}[tipo];
+  aggiornaBarra();
+  render();
+}
+
+// ====== PANNELLO FILTRI ======
 function costruisciChips() {
   const conteggio = {};
   CARDS.forEach(c => c.tags.forEach(t => conteggio[t] = (conteggio[t] || 0) + 1));
-  const tutti = Object.keys(conteggio).sort((a, b) => a.localeCompare(b, "it"));
-  TAG_SEL = new Set([...TAG_SEL].filter(t => tutti.includes(t)));
+  TAG_SEL = new Set([...TAG_SEL].filter(t => t in conteggio));
+  const q = $("cerca").value.trim().toLowerCase();
+  const tutti = Object.keys(conteggio)
+    .filter(t => t.toLowerCase().includes(q))
+    .sort((a, b) => a.localeCompare(b, "it"));
   const box = $("chips"); box.innerHTML = "";
+  if (!tutti.length) box.append(el("span", "small", "Nessun argomento trovato."));
   tutti.forEach(t => {
-    const b = el("button", "chip" + (TAG_SEL.has(t) ? " on" : ""), t + " (" + conteggio[t] + ")");
+    const b = el("button", "chip" + (TAG_SEL.has(t) ? " on" : ""), t);
+    b.append(el("em", "", conteggio[t]));
     b.onclick = () => {
       TAG_SEL.has(t) ? TAG_SEL.delete(t) : TAG_SEL.add(t);
-      costruisciChips();
-      render();
+      costruisciChips(); aggiornaBarra();
     };
     box.append(b);
   });
 }
+function aggiornaBarra() {
+  const n = filtered().length;
+  const nf = TAG_SEL.size + (DIFF ? 1 : 0);
+  $("nfiltri").textContent = nf; $("nfiltri").classList.toggle("hidden", nf === 0);
+  $("conta").textContent = n + (n === 1 ? " scheda" : " schede");
+  $("applica").textContent = "Mostra " + n + (n === 1 ? " scheda" : " schede");
+  document.querySelectorAll("#seg button").forEach(b => b.classList.toggle("on", +b.dataset.d === DIFF));
+  const att = $("attivi"); att.innerHTML = "";
+  [...TAG_SEL].forEach(t => {
+    const p = el("button", "att", t + " ✕");
+    p.onclick = () => { TAG_SEL.delete(t); aggiornaBarra(); render(); };
+    att.append(p);
+  });
+  if (DIFF) {
+    const p = el("button", "att", "★".repeat(DIFF) + " ✕");
+    p.onclick = () => { DIFF = 0; aggiornaBarra(); render(); };
+    att.append(p);
+  }
+  att.classList.toggle("hidden", nf === 0);
+}
+function apriFiltri() { costruisciChips(); aggiornaBarra(); $("sheet").classList.remove("hidden"); }
+function chiudiFiltri() { $("sheet").classList.add("hidden"); aggiornaBarra(); render(); }
 
 // ====== SCHERMATE ======
 function showFlash() {
   const box = $("box"); box.innerHTML = "";
   const c = pickDue();
   if (!c) { box.append(el("div","q","🎉 Nessuna scheda da ripassare ora con questi filtri. Cambia filtro o prova il Quiz.")); return; }
-  box.append(el("div","tag", etichetta(c)));
+  box.append(intestazione(c));
   box.append(el("div","q", c.q));
-  const show = el("button", "", "Mostra risposta");
+  const show = el("button", "main", "Mostra risposta");
   show.onclick = () => {
     show.remove();
     box.append(el("div","a", c.a));
@@ -227,7 +334,7 @@ function showQuiz() {
   const c = list[Math.floor(Math.random() * list.length)];
   const wrong = CARDS.filter(x => x.id !== c.id).sort(() => Math.random() - .5).slice(0,3);
   const opts = [c, ...wrong].sort(() => Math.random() - .5);
-  box.append(el("div","tag", etichetta(c)));
+  box.append(intestazione(c));
   box.append(el("div","q", c.q));
   let done = false;
   opts.forEach(o => {
@@ -238,8 +345,8 @@ function showQuiz() {
       b.classList.add(ok ? "good" : "bad");
       if (!ok) [...box.querySelectorAll(".opt")].find(x => x.textContent === c.a).classList.add("good");
       grade(c, ok);
-      const next = el("button","", "Prossima domanda ➡️");
-      next.style.marginTop = "12px";
+      const next = el("button","main", "Prossima domanda ➡️");
+      next.style.marginTop = "14px";
       next.onclick = showQuiz;
       box.append(next);
     };
@@ -250,19 +357,16 @@ function showQuiz() {
 function showSbagliate() {
   const box = $("box"); box.innerHTML = "";
   const c = pickSbagliata();
-  if (!c) {
-    box.append(el("div","q","🎉 Non hai schede sbagliate con questi filtri."));
-    return;
-  }
-  box.append(el("div","tag", etichetta(c)));
+  if (!c) { box.append(el("div","q","🎉 Non hai schede sbagliate con questi filtri.")); return; }
+  box.append(intestazione(c));
   box.append(el("div","q", c.q));
-  const show = el("button", "", "Mostra risposta");
+  const show = el("button", "main", "Mostra risposta");
   show.onclick = () => {
     show.remove();
     box.append(el("div","a", c.a));
     const row = el("div","row");
-    const ko = el("button","bad","❌ Ancora non la sapevo");
-    const ok = el("button","good","✅ Ora la sapevo");
+    const ko = el("button","bad","❌ Ancora no");
+    const ok = el("button","good","✅ Ora sì");
     ko.onclick = () => { grade(c,false); showSbagliate(); };
     ok.onclick = () => { grade(c,true); showSbagliate(); };
     row.append(ko, ok); box.append(row);
@@ -271,27 +375,26 @@ function showSbagliate() {
 }
 
 function render() {
-  const n = filtered().length;
-  $("conta").textContent = n + (n === 1 ? " scheda" : " schede");
+  aggiornaBarra();
   if (mode === "flash") showFlash();
   else if (mode === "quiz") showQuiz();
   else showSbagliate();
 }
 
+// ====== COLLEGAMENTI ======
 $("m1").onclick = () => apriEsercizi("flash");
 $("m2").onclick = () => apriEsercizi("quiz");
 $("m3").onclick = () => apriEsercizi("sbagliate");
 $("indietro").onclick = apriHome;
-$("t1").onclick = () => apriEsercizi("flash");
-$("t2").onclick = () => apriEsercizi("quiz");
-$("t3").onclick = () => apriEsercizi("sbagliate");
-$("diff").onchange = render;
-$("azzera").onclick = () => {
-  TAG_SEL.clear();
-  $("diff").value = "0";
-  costruisciChips();
-  render();
-};
+$("apriFiltri").onclick = apriFiltri;
+$("chiudi").onclick = chiudiFiltri;
+$("sheetBg").onclick = chiudiFiltri;
+$("applica").onclick = chiudiFiltri;
+$("cerca").oninput = costruisciChips;
+$("azzera").onclick = () => { TAG_SEL.clear(); DIFF = 0; $("cerca").value = ""; costruisciChips(); aggiornaBarra(); };
+document.querySelectorAll("#seg button").forEach(b => {
+  b.onclick = () => { DIFF = +b.dataset.d; aggiornaBarra(); };
+});
 
 // ====== CARICAMENTO DELLE SCHEDE ======
 fetch("cards.json?v=" + Date.now())
@@ -299,11 +402,9 @@ fetch("cards.json?v=" + Date.now())
   .then(d => {
     CARDS = d;
     CARDS.forEach(normalizzaTag);
-    costruisciChips();
     stats();
-    render();
   })
-  .catch(() => { $("box").textContent = "Errore nel caricamento delle schede."; });
+  .catch(() => { $("home").innerHTML = "<p>Errore nel caricamento delle schede.</p>"; });
 </script>
 </body>
 </html>
