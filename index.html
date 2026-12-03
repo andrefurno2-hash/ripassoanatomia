@@ -37,6 +37,14 @@
   select { background:var(--card); color:var(--txt); border:0; border-radius:8px; padding:6px; }
   .small { font-size:.8rem; opacity:.7; margin-top:12px; }
   .hidden { display:none; }
+  .filtri { margin-bottom:12px; }
+  .lbl { font-size:.85rem; opacity:.8; margin-bottom:6px; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px; }
+  .chip { padding:6px 12px; border-radius:999px; font-size:.85rem; }
+  .chip.on { background:var(--acc); color:#0f172a; font-weight:600; }
+  .filtri-row { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+  .azzera { padding:6px 12px; font-size:.85rem; }
+  .conta { font-size:.85rem; opacity:.8; margin-left:auto; }
 </style>
 </head>
 <body>
@@ -73,15 +81,19 @@
       <button id="t3">Sbagliate</button>
     </div>
 
-    <div style="margin-bottom:10px">
-      Argomento:
-      <select id="argomento"><option value="">Tutti</option></select>
+    <div class="filtri">
+      <div class="lbl">Argomenti (puoi sceglierne più di uno):</div>
+      <div class="chips" id="chips"></div>
 
-      Difficoltà:
-      <select id="diff">
-        <option value="0">Tutte</option><option value="1">1</option>
-        <option value="2">2</option><option value="3">3</option>
-      </select>
+      <div class="filtri-row">
+        <span>Difficoltà:</span>
+        <select id="diff">
+          <option value="0">Tutte</option><option value="1">1</option>
+          <option value="2">2</option><option value="3">3</option>
+        </select>
+        <button class="azzera" id="azzera">Azzera filtri</button>
+        <span class="conta" id="conta"></span>
+      </div>
     </div>
 
     <div class="box" id="box"></div>
@@ -92,6 +104,7 @@
 <script>
 // ====== LE SCHEDE SONO NEL FILE cards.json ======
 let CARDS = [];
+let TAG_SEL = new Set();   // tag selezionati nel filtro
 
 // ====== SALVATAGGIO NEL BROWSER ======
 const KEY = "anatoripasso_v2";
@@ -107,21 +120,26 @@ function stats() {
   $("tot").textContent = CARDS.length;
 }
 
+// ====== TAG ======
+// Usa "tags" se presente, altrimenti il vecchio "topic" come unico tag
+function normalizzaTag(c) {
+  if (Array.isArray(c.tags) && c.tags.length) c.tags = c.tags.map(t => String(t).trim()).filter(Boolean);
+  else c.tags = c.topic ? [String(c.topic).trim()] : [];
+}
+
 // ====== RIPASSO E FILTRI ======
 function filtered() {
   const d = +$("diff").value;
-  const arg = $("argomento").value;
+  const sel = [...TAG_SEL];
   return CARDS.filter(c =>
-    (d === 0 || c.d === d) && (arg === "" || c.topic === arg)
+    (d === 0 || c.d === d) && sel.every(t => c.tags.includes(t))
   );
 }
 function pickDue() {
   const now = Date.now();
-  const list = filtered();
-  const due = list.filter(c => (S.cards[c.id]?.due || 0) <= now);
-  const pool = due.length ? due : null;
-  if (!pool) return null;
-  return pool[Math.floor(Math.random() * pool.length)];
+  const due = filtered().filter(c => (S.cards[c.id]?.due || 0) <= now);
+  if (!due.length) return null;
+  return due[Math.floor(Math.random() * due.length)];
 }
 function pickSbagliata() {
   const list = filtered().filter(c => S.cards[c.id]?.sbagliata);
@@ -136,8 +154,10 @@ function grade(card, ok) {
   S.cards[card.id] = st;
   addPoints(ok ? 5 * card.d : 1);
 }
+function etichetta(c) { return c.tags.join(" · ") + " · difficoltà " + c.d; }
 
 // ====== NAVIGAZIONE ======
+let mode = "flash";
 function apriHome() {
   $("home").classList.remove("hidden");
   $("esercizi").classList.add("hidden");
@@ -153,8 +173,7 @@ function apriEsercizi(tipo) {
   render();
 }
 
-// ====== SCHERMATE ======
-let mode = "flash";
+// ====== ELEMENTI ======
 function el(tag, cls, text) {
   const e = document.createElement(tag);
   if (cls) e.className = cls;
@@ -162,21 +181,30 @@ function el(tag, cls, text) {
   return e;
 }
 
-function aggiornaArgomenti() {
-  const argomenti = [...new Set(CARDS.map(c => c.topic))].sort();
-  const menu = $("argomento");
-  menu.innerHTML = '<option value="">Tutti</option>';
-  argomenti.forEach(a => {
-    const o = document.createElement("option");
-    o.value = a; o.textContent = a; menu.append(o);
+// ====== CHIP DEI TAG ======
+function costruisciChips() {
+  const conteggio = {};
+  CARDS.forEach(c => c.tags.forEach(t => conteggio[t] = (conteggio[t] || 0) + 1));
+  const tutti = Object.keys(conteggio).sort((a, b) => a.localeCompare(b, "it"));
+  TAG_SEL = new Set([...TAG_SEL].filter(t => tutti.includes(t)));
+  const box = $("chips"); box.innerHTML = "";
+  tutti.forEach(t => {
+    const b = el("button", "chip" + (TAG_SEL.has(t) ? " on" : ""), t + " (" + conteggio[t] + ")");
+    b.onclick = () => {
+      TAG_SEL.has(t) ? TAG_SEL.delete(t) : TAG_SEL.add(t);
+      costruisciChips();
+      render();
+    };
+    box.append(b);
   });
 }
 
+// ====== SCHERMATE ======
 function showFlash() {
   const box = $("box"); box.innerHTML = "";
   const c = pickDue();
-  if (!c) { box.append(el("div","q","🎉 Hai finito il ripasso per ora! Torna più tardi o prova il Quiz.")); return; }
-  box.append(el("div","tag", c.topic + " · difficoltà " + c.d));
+  if (!c) { box.append(el("div","q","🎉 Nessuna scheda da ripassare ora con questi filtri. Cambia filtro o prova il Quiz.")); return; }
+  box.append(el("div","tag", etichetta(c)));
   box.append(el("div","q", c.q));
   const show = el("button", "", "Mostra risposta");
   show.onclick = () => {
@@ -195,11 +223,11 @@ function showFlash() {
 function showQuiz() {
   const box = $("box"); box.innerHTML = "";
   const list = filtered();
-  if (list.length < 1 || CARDS.length < 4) { box.append(el("div","q","Nessuna scheda disponibile per questo filtro.")); return; }
+  if (list.length < 1 || CARDS.length < 4) { box.append(el("div","q","Nessuna scheda disponibile per questi filtri.")); return; }
   const c = list[Math.floor(Math.random() * list.length)];
   const wrong = CARDS.filter(x => x.id !== c.id).sort(() => Math.random() - .5).slice(0,3);
   const opts = [c, ...wrong].sort(() => Math.random() - .5);
-  box.append(el("div","tag", c.topic + " · difficoltà " + c.d));
+  box.append(el("div","tag", etichetta(c)));
   box.append(el("div","q", c.q));
   let done = false;
   opts.forEach(o => {
@@ -223,10 +251,10 @@ function showSbagliate() {
   const box = $("box"); box.innerHTML = "";
   const c = pickSbagliata();
   if (!c) {
-    box.append(el("div","q","🎉 Non hai schede segnate come sbagliate in questo filtro."));
+    box.append(el("div","q","🎉 Non hai schede sbagliate con questi filtri."));
     return;
   }
-  box.append(el("div","tag", c.topic + " · difficoltà " + c.d));
+  box.append(el("div","tag", etichetta(c)));
   box.append(el("div","q", c.q));
   const show = el("button", "", "Mostra risposta");
   show.onclick = () => {
@@ -243,6 +271,8 @@ function showSbagliate() {
 }
 
 function render() {
+  const n = filtered().length;
+  $("conta").textContent = n + (n === 1 ? " scheda" : " schede");
   if (mode === "flash") showFlash();
   else if (mode === "quiz") showQuiz();
   else showSbagliate();
@@ -255,15 +285,21 @@ $("indietro").onclick = apriHome;
 $("t1").onclick = () => apriEsercizi("flash");
 $("t2").onclick = () => apriEsercizi("quiz");
 $("t3").onclick = () => apriEsercizi("sbagliate");
-$("argomento").addEventListener("change", render);
 $("diff").onchange = render;
+$("azzera").onclick = () => {
+  TAG_SEL.clear();
+  $("diff").value = "0";
+  costruisciChips();
+  render();
+};
 
 // ====== CARICAMENTO DELLE SCHEDE ======
 fetch("cards.json?v=" + Date.now())
   .then(r => r.json())
   .then(d => {
     CARDS = d;
-    aggiornaArgomenti();
+    CARDS.forEach(normalizzaTag);
+    costruisciChips();
     stats();
     render();
   })
