@@ -238,7 +238,7 @@
     "a": "Forame rotondo",
     "opzioni": [
       "Fessura orbitaria superiore",
-      "Forame lacero",
+      "Forame spinoso",
       "Forame rotondo",
       "Forame ovale"
     ]
@@ -445,10 +445,10 @@
     "q": "Quale nervo cranico trasmette il gusto del terzo posteriore della lingua?",
     "a": "Glossofaringeo (IX)",
     "opzioni": [
-      "Vestibolococleare (VIII)",
+      "Trigemino (V)",
       "Facciale (VII)",
       "Glossofaringeo (IX)",
-      "Accessorio (XI)"
+      "Vago (X)"
     ]
   },
   {
@@ -499,7 +499,7 @@
       "Fornice",
       "Nucleo caudato",
       "Talamo",
-      "Putamen"
+      "Corpo calloso"
     ]
   },
   {
@@ -672,7 +672,7 @@
       "Acquedotto cerebrale",
       "Canale centrale",
       "Cisterna lombare",
-      "Spazio epidurale"
+      "Quarto ventricolo"
     ]
   },
   {
@@ -722,7 +722,7 @@
     "a": "Sindrome di Horner",
     "opzioni": [
       "Sindrome di Weber",
-      "Sindrome di Wallenberg",
+      "Sindrome di Adie",
       "Sindrome di Horner",
       "Sindrome di Parinaud"
     ]
@@ -828,8 +828,8 @@
     "opzioni": [
       "Nucleo del tratto solitario",
       "Nucleo ambiguo",
-      "Nucleo dell'ipoglosso",
-      "Nucleo salivatorio inferiore"
+      "Nucleo spinale del trigemino",
+      "Nucleo sensitivo principale del trigemino"
     ]
   },
   {
@@ -843,10 +843,10 @@
     "q": "Quale struttura contiene i neuroni dopaminergici la cui perdita causa il morbo di Parkinson?",
     "a": "Substantia nigra",
     "opzioni": [
-      "Grigio periacqueduttale",
+      "Area tegmentale ventrale",
       "Substantia nigra",
       "Nucleo rosso",
-      "Collicolo superiore"
+      "Locus coeruleus"
     ]
   },
   {
@@ -1135,7 +1135,7 @@
     "q": "Quale struttura è il principale sito di neurogenesi adulta nell'encefalo?",
     "a": "Giro dentato",
     "opzioni": [
-      "Setto pellucido",
+      "Corteccia entorinale",
       "Giro dentato",
       "Giro del cingolo",
       "Amigdala"
@@ -1203,9 +1203,9 @@
     "q": "Quale difetto deriva dalla mancata chiusura del neuroporo rostrale?",
     "a": "Anencefalia",
     "opzioni": [
-      "Microcefalia",
+      "Oloprosencefalia",
       "Anencefalia",
-      "Siringomielia",
+      "Idrocefalo congenito",
       "Spina bifida"
     ]
   },
@@ -1257,7 +1257,7 @@
       "Claustro",
       "Nucleo caudato",
       "Putamen",
-      "Amigdala"
+      "Globo pallido"
     ]
   },
   {
@@ -1526,7 +1526,7 @@
     ],
     "d": 2,
     "tipo": "scelta multipla",
-    "q": "Quale derivato del prosencefalo forma gli emisferi cerebrali?",
+    "q": "Quale vescicola encefalica secondaria forma gli emisferi cerebrali?",
     "a": "Telencefalo",
     "opzioni": [
       "Metencefalo",
@@ -1601,9 +1601,9 @@
     "a": "Spina bifida",
     "opzioni": [
       "Anencefalia",
-      "Idrocefalo",
-      "Spina bifida",
-      "Microcefalia"
+      "Encefalocele",
+      "Exencefalia",
+      "Spina bifida"
     ]
   },
   {
@@ -1618,9 +1618,9 @@
     "q": "Quale quadro è tipico della lesione dei fasci posteriori del midollo?",
     "a": "Atassia sensitiva",
     "opzioni": [
-      "Paralisi flaccida",
-      "Anestesia termodolorifica",
-      "Spasticità",
+      "Perdita termo-dolorifica controlaterale",
+      "Anestesia termodolorifica bilaterale",
+      "Ipoestesia a sella",
       "Atassia sensitiva"
     ]
   },
@@ -2035,7 +2035,7 @@
     "a": "Striato",
     "opzioni": [
       "Nucleo subtalamico",
-      "Nucleo rosso",
+      "Globo pallido",
       "Substantia nigra",
       "Striato"
     ]
@@ -2342,7 +2342,7 @@
     "q": "Quale struttura cellulare corrisponde ai corpi di Nissl?",
     "a": "Reticolo endoplasmatico rugoso",
     "opzioni": [
-      "Mitocondri neuronali",
+      "Reticolo endoplasmatico liscio",
       "Reticolo endoplasmatico rugoso",
       "Apparato di Golgi",
       "Neurofilamenti"
@@ -2878,7 +2878,7 @@
     "q": "Da quale foglietto embrionale deriva il tubo neurale?",
     "a": "Ectoderma",
     "opzioni": [
-      "Ipoblasto",
+      "Notocorda",
       "Mesoderma",
       "Ectoderma",
       "Endoderma"
@@ -3847,9 +3847,9 @@
     "a": "Midollare del surrene",
     "opzioni": [
       "Midollare del surrene",
-      "Muscolo sfintere della pupilla",
-      "Ghiandole salivari",
-      "Muscolo ciliare"
+      "Ghiandole sudoripare",
+      "Muscolo dilatatore della pupilla",
+      "Ghiandole salivari"
     ]
   },
   {
@@ -4020,9 +4020,9 @@
     "a": "Gangli spinali",
     "opzioni": [
       "Gangli simpatici",
-      "Corno laterale",
+      "Nucleo proprio",
       "Gangli spinali",
-      "Corno posteriore"
+      "Nucleo gracile"
     ]
   },
   {
@@ -5126,7 +5126,7 @@
       "Pia madre",
       "Aracnoide",
       "Dura madre",
-      "Tessuto ependimale"
+      "Legamento coccigeo"
     ]
   },
   {
@@ -5212,7 +5212,7 @@
       "Neuroipofisi",
       "Epifisi",
       "Adenoipofisi",
-      "Ghiandola surrenale"
+      "Ipotalamo"
     ]
   },
   {
