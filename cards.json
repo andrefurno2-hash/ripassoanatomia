@@ -5177,5 +5177,3660 @@
       "Diplopia verticale con inclinazione del capo",
       "Strabismo convergente con diplopia orizzontale"
     ]
+  },
+  {
+    "id": 1301,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "In quale spazio intercostale si proietta normalmente l'itto della punta del cuore?",
+    "a": "Quinto spazio intercostale sinistro sulla linea emiclaveare",
+    "opzioni": [
+      "Quarto spazio intercostale sinistro sulla linea parasternale",
+      "Quinto spazio intercostale sinistro sulla linea emiclaveare",
+      "Quinto spazio intercostale destro sulla linea emiclaveare",
+      "Sesto spazio intercostale sinistro sulla linea ascellare anteriore"
+    ]
+  },
+  {
+    "id": 1302,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale cavità cardiaca forma la maggior parte della faccia sternocostale del cuore?",
+    "a": "Ventricolo destro",
+    "opzioni": [
+      "Ventricolo destro",
+      "Ventricolo sinistro",
+      "Atrio destro",
+      "Atrio sinistro"
+    ]
+  },
+  {
+    "id": 1303,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale struttura separa esternamente gli atri dai ventricoli?",
+    "a": "Solco coronario",
+    "opzioni": [
+      "Solco coronario",
+      "Solco interventricolare anteriore",
+      "Solco interventricolare posteriore",
+      "Solco terminale"
+    ]
+  },
+  {
+    "id": 1304,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "A cosa corrisponde internamente il solco terminale dell'atrio destro?",
+    "a": "Alla cresta terminale",
+    "opzioni": [
+      "Alla cresta terminale",
+      "Alla cresta sopraventricolare",
+      "Al limbus della fossa ovale",
+      "Alla valvola del seno coronario"
+    ]
+  },
+  {
+    "id": 1305,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale muscolo pettinato delimita la porzione liscia dell'atrio destro da quella trabecolata?",
+    "a": "Cresta terminale",
+    "opzioni": [
+      "Cresta terminale",
+      "Trabecola settomarginale",
+      "Cresta sopraventricolare",
+      "Banda moderatrice"
+    ]
+  },
+  {
+    "id": 1306,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Dove sbocca il seno coronario?",
+    "a": "Nell'atrio destro, tra l'orifizio della vena cava inferiore e l'orifizio atrioventricolare destro",
+    "opzioni": [
+      "Nell'atrio destro, tra l'orifizio della vena cava inferiore e l'orifizio atrioventricolare destro",
+      "Nell'atrio destro, superiormente all'orifizio della vena cava superiore",
+      "Nell'atrio sinistro, in prossimità dello sbocco delle vene polmonari inferiori",
+      "Nel ventricolo destro, subito al di sotto della cuspide settale della tricuspide"
+    ]
+  },
+  {
+    "id": 1307,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale valvola rudimentale si trova all'orifizio del seno coronario?",
+    "a": "Valvola di Tebesio",
+    "opzioni": [
+      "Valvola di Tebesio",
+      "Valvola di Eustachio",
+      "Valvola di Vieussens",
+      "Valvola di Aranzio"
+    ]
+  },
+  {
+    "id": 1308,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale struttura embriologica è rappresentata dalla fossa ovale sul setto interatriale?",
+    "a": "Il residuo del foro ovale di Botallo",
+    "opzioni": [
+      "Il residuo del foro ovale di Botallo",
+      "Il residuo del dotto arterioso di Botallo",
+      "Il residuo del dotto venoso di Aranzio",
+      "Il residuo del seno venoso embrionale"
+    ]
+  },
+  {
+    "id": 1309,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale struttura forma il pavimento della fossa ovale?",
+    "a": "Il septum primum",
+    "opzioni": [
+      "Il septum primum",
+      "Il septum secundum",
+      "Il septum spurium",
+      "Il cuscinetto endocardico dorsale"
+    ]
+  },
+  {
+    "id": 1310,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale caratteristica distingue la parete dell'atrio sinistro rispetto a quella dell'atrio destro?",
+    "a": "La superficie interna è quasi interamente liscia, con muscoli pettinati limitati all'auricola",
+    "opzioni": [
+      "La superficie interna è quasi interamente liscia, con muscoli pettinati limitati all'auricola",
+      "La superficie interna presenta una cresta terminale molto sviluppata",
+      "La parete posteriore accoglie lo sbocco diretto del seno coronario",
+      "La parete mediale è priva di residui del foro ovale"
+    ]
+  },
+  {
+    "id": 1311,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quante vene polmonari sboccano normalmente nell'atrio sinistro?",
+    "a": "Quattro",
+    "opzioni": [
+      "Due",
+      "Tre",
+      "Quattro",
+      "Cinque"
+    ]
+  },
+  {
+    "id": 1312,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale struttura separa la camera di afflusso da quella di efflusso nel ventricolo destro?",
+    "a": "Cresta sopraventricolare",
+    "opzioni": [
+      "Cresta sopraventricolare",
+      "Cresta terminale",
+      "Trabecola settomarginale",
+      "Limbus della fossa ovale"
+    ]
+  },
+  {
+    "id": 1313,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale fascio di conduzione decorre all'interno della trabecola settomarginale?",
+    "a": "La branca destra del fascio atrioventricolare",
+    "opzioni": [
+      "La branca destra del fascio atrioventricolare",
+      "La branca sinistra del fascio atrioventricolare",
+      "Il fascio internodale anteriore",
+      "Il tronco comune del fascio di His"
+    ]
+  },
+  {
+    "id": 1314,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale muscolo papillare del ventricolo destro si inserisce direttamente sulla trabecola settomarginale?",
+    "a": "Muscolo papillare anteriore",
+    "opzioni": [
+      "Muscolo papillare anteriore",
+      "Muscolo papillare posteriore",
+      "Muscolo papillare settale",
+      "Muscolo papillare del cono arterioso"
+    ]
+  },
+  {
+    "id": 1315,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale differenza morfologica caratterizza il ventricolo sinistro rispetto al ventricolo destro?",
+    "a": "Parete miocardica circa tre volte più spessa e sezione trasversa circolare",
+    "opzioni": [
+      "Parete miocardica circa tre volte più spessa e sezione trasversa circolare",
+      "Parete miocardica più sottile e sezione trasversa semilunare",
+      "Presenza di tre muscoli papillari ben distinti e trabecole carnee grossolane",
+      "Presenza di una cresta sopraventricolare che separa afflusso ed efflusso"
+    ]
+  },
+  {
+    "id": 1316,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quanti muscoli papillari sono presenti normalmente nel ventricolo sinistro?",
+    "a": "Due, anteriore e posteriore",
+    "opzioni": [
+      "Due, anteriore e posteriore",
+      "Tre, anteriore, posteriore e settale",
+      "Due, mediale e laterale",
+      "Quattro, disposti a croce"
+    ]
+  },
+  {
+    "id": 1317,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale cuspide della valvola mitrale separa la camera di afflusso dalla camera di efflusso del ventricolo sinistro?",
+    "a": "Cuspide anteriore",
+    "opzioni": [
+      "Cuspide anteriore",
+      "Cuspide posteriore",
+      "Cuspide settale",
+      "Cuspide laterale"
+    ]
+  },
+  {
+    "id": 1318,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali cuspidi compongono la valvola tricuspide?",
+    "a": "Anteriore, posteriore e settale",
+    "opzioni": [
+      "Anteriore, posteriore e settale",
+      "Anteriore, posteriore e laterale",
+      "Destra, sinistra e posteriore",
+      "Destra, sinistra e anteriore"
+    ]
+  },
+  {
+    "id": 1319,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Come si chiamano i noduli fibrosi presenti sul margine libero delle valvole semilunari aortiche?",
+    "a": "Noduli di Aranzio",
+    "opzioni": [
+      "Noduli di Aranzio",
+      "Noduli di Morgagni",
+      "Noduli di Aschoff",
+      "Noduli di Albini"
+    ]
+  },
+  {
+    "id": 1320,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Come si chiamano i noduli fibrosi presenti sul margine libero delle valvole semilunari polmonari?",
+    "a": "Noduli di Morgagni",
+    "opzioni": [
+      "Noduli di Morgagni",
+      "Noduli di Aranzio",
+      "Noduli di Tebesio",
+      "Noduli di Eustachio"
+    ]
+  },
+  {
+    "id": 1321,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Da quali seni aortici di Valsalva originano le arterie coronarie?",
+    "a": "Dai seni aortici destro e sinistro",
+    "opzioni": [
+      "Dai seni aortici destro e sinistro",
+      "Dai seni aortici anteriore e posteriore",
+      "Dal seno aortico posteriore e da quello destro",
+      "Dal seno aortico non coronarico e da quello sinistro"
+    ]
+  },
+  {
+    "id": 1322,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali strutture costituiscono lo scheletro fibroso del cuore?",
+    "a": "Anelli fibrosi valvolari, trigoni fibrosi destro e sinistro, parte membranosa del setto interventricolare",
+    "opzioni": [
+      "Anelli fibrosi valvolari, trigoni fibrosi destro e sinistro, parte membranosa del setto interventricolare",
+      "Anelli fibrosi valvolari, cresta terminale e trabecola settomarginale",
+      "Trigoni fibrosi destro e sinistro, tendine di Todaro e valvola di Eustachio",
+      "Parte muscolare del setto interventricolare, corde tendinee e muscoli papillari"
+    ]
+  },
+  {
+    "id": 1323,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale struttura dello scheletro fibroso del cuore è attraversata dal fascio atrioventricolare di His?",
+    "a": "Il trigono fibroso destro",
+    "opzioni": [
+      "Il trigono fibroso destro",
+      "Il trigono fibroso sinistro",
+      "L'anello fibroso polmonare",
+      "L'anello fibroso mitralico"
+    ]
+  },
+  {
+    "id": 1324,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Qual è la sede anatomica del nodo senoatriale di Keith e Flack?",
+    "a": "Nella parete dell'atrio destro, all'estremità superiore del solco terminale presso lo sbocco della vena cava superiore",
+    "opzioni": [
+      "Nella parete dell'atrio destro, all'estremità superiore del solco terminale presso lo sbocco della vena cava superiore",
+      "Nel setto interatriale, subito superiormente all'orifizio del seno coronario",
+      "Nella parete dell'atrio sinistro, tra gli sbocchi delle vene polmonari destre",
+      "Nella parte membranosa del setto interventricolare, sotto la cuspide settale della tricuspide"
+    ]
+  },
+  {
+    "id": 1325,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali sono i tre margini del triangolo di Koch, sede del nodo atrioventricolare?",
+    "a": "Tendine di Todaro, orifizio del seno coronario e inserzione della cuspide settale della tricuspide",
+    "opzioni": [
+      "Tendine di Todaro, orifizio del seno coronario e inserzione della cuspide settale della tricuspide",
+      "Cresta terminale, fossa ovale e orifizio della vena cava superiore",
+      "Cresta sopraventricolare, trabecola settomarginale e muscolo papillare anteriore",
+      "Valvola di Eustachio, limbus della fossa ovale e orifizio della vena cava inferiore"
+    ]
+  },
+  {
+    "id": 1326,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "In quante branche principali si divide il fascio atrioventricolare di His?",
+    "a": "Due, branca destra e branca sinistra",
+    "opzioni": [
+      "Due, branca destra e branca sinistra",
+      "Tre, anteriore, posteriore e settale",
+      "Quattro, una per ciascuna cavità cardiaca",
+      "Una sola, che si ramifica direttamente nei muscoli papillari"
+    ]
+  },
+  {
+    "id": 1327,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale rete terminale diffonde l'impulso elettrico nel miocardio ventricolare?",
+    "a": "Rete subendocardica delle fibre di Purkinje",
+    "opzioni": [
+      "Rete subendocardica delle fibre di Purkinje",
+      "Rete subepicardica dei fasci internodali",
+      "Plesso cardiaco profondo del simpatico",
+      "Sistema delle vene cardiache minime di Tebesio"
+    ]
+  },
+  {
+    "id": 1328,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali sono i due rami terminali dell'arteria coronaria sinistra?",
+    "a": "Arteria interventricolare anteriore e arteria circonflessa",
+    "opzioni": [
+      "Arteria interventricolare anteriore e arteria circonflessa",
+      "Arteria interventricolare posteriore e arteria marginale destra",
+      "Arteria del cono arterioso e arteria del nodo senoatriale",
+      "Arteria interventricolare anteriore e arteria marginale destra"
+    ]
+  },
+  {
+    "id": 1329,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Cosa si intende per dominanza coronarica destra (presente nella maggioranza dei soggetti)?",
+    "a": "L'arteria interventricolare posteriore origina dall'arteria coronaria destra",
+    "opzioni": [
+      "L'arteria interventricolare posteriore origina dall'arteria coronaria destra",
+      "L'arteria interventricolare anteriore origina dall'arteria coronaria destra",
+      "L'arteria circonflessa origina dal seno aortico destro",
+      "Il nodo senoatriale è vascolarizzato esclusivamente dalla coronaria sinistra"
+    ]
+  },
+  {
+    "id": 1330,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale vena cardiaca decorre nel solco interventricolare anteriore accanto all'omonima arteria?",
+    "a": "Vena cardiaca magna",
+    "opzioni": [
+      "Vena cardiaca magna",
+      "Vena cardiaca media",
+      "Vena cardiaca parva",
+      "Vena obliqua dell'atrio sinistro"
+    ]
+  },
+  {
+    "id": 1331,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale vena cardiaca decorre nel solco interventricolare posteriore?",
+    "a": "Vena cardiaca media",
+    "opzioni": [
+      "Vena cardiaca media",
+      "Vena cardiaca magna",
+      "Vena cardiaca parva",
+      "Vena posteriore del ventricolo sinistro"
+    ]
+  },
+  {
+    "id": 1332,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale foglietto del pericardio costituisce l'epicardio?",
+    "a": "Il foglietto viscerale del pericardio sieroso",
+    "opzioni": [
+      "Il foglietto viscerale del pericardio sieroso",
+      "Il foglietto parietale del pericardio sieroso",
+      "Lo strato interno del pericardio fibroso",
+      "La lamina propria dell'endocardio"
+    ]
+  },
+  {
+    "id": 1333,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Tra quali strutture decorre il seno trasverso del pericardio (di Theile)?",
+    "a": "Posteriormente ad aorta ascendente e tronco polmonare e anteriormente agli atri e alla vena cava superiore",
+    "opzioni": [
+      "Posteriormente ad aorta ascendente e tronco polmonare e anteriormente agli atri e alla vena cava superiore",
+      "Posteriormente all'atrio sinistro e anteriormente all'esofago",
+      "Tra il margine destro del cuore e il diaframma",
+      "Tra la faccia sternocostale del ventricolo destro e lo sterno"
+    ]
+  },
+  {
+    "id": 1334,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale cavità cardiaca delimita anteriormente il seno obliquo del pericardio (di Haller)?",
+    "a": "L'atrio sinistro",
+    "opzioni": [
+      "L'atrio sinistro",
+      "L'atrio destro",
+      "Il ventricolo destro",
+      "Il ventricolo sinistro"
+    ]
+  },
+  {
+    "id": 1335,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale nervo decorre lateralmente al pericardio fibroso, tra questo e la pleura mediastinica?",
+    "a": "Nervo frenico",
+    "opzioni": [
+      "Nervo frenico",
+      "Nervo vago",
+      "Nervo laringeo ricorrente",
+      "Nervo splancnico maggiore"
+    ]
+  },
+  {
+    "id": 1336,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale cavità cardiaca forma la maggior parte della base del cuore?",
+    "a": "Atrio sinistro",
+    "opzioni": [
+      "Atrio sinistro",
+      "Atrio destro",
+      "Ventricolo sinistro",
+      "Ventricolo destro"
+    ]
+  },
+  {
+    "id": 1337,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale cavità cardiaca forma la maggior parte della faccia diaframmatica del cuore?",
+    "a": "Ventricolo sinistro",
+    "opzioni": [
+      "Ventricolo sinistro",
+      "Ventricolo destro",
+      "Atrio destro",
+      "Atrio sinistro"
+    ]
+  },
+  {
+    "id": 1338,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale struttura costituisce il margine destro (margine acuto) del cuore?",
+    "a": "Ventricolo destro",
+    "opzioni": [
+      "Ventricolo destro",
+      "Atrio destro",
+      "Ventricolo sinistro",
+      "Atrio sinistro"
+    ]
+  },
+  {
+    "id": 1339,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale struttura forma il margine sinistro (margine ottuso) del cuore?",
+    "a": "Ventricolo sinistro e auricola sinistra",
+    "opzioni": [
+      "Ventricolo sinistro e auricola sinistra",
+      "Atrio sinistro e ventricolo destro",
+      "Ventricolo destro e cono arterioso",
+      "Atrio destro e ventricolo sinistro"
+    ]
+  },
+  {
+    "id": 1340,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Qual è il punto di incrocio tra solco coronario, solco interatriale e solco interventricolare posteriore?",
+    "a": "Crux cordis",
+    "opzioni": [
+      "Crux cordis",
+      "Apex cordis",
+      "Cono arterioso",
+      "Seno trasverso"
+    ]
+  },
+  {
+    "id": 1341,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale porzione del ventricolo destro conduce il sangue verso l'orifizio polmonare?",
+    "a": "Cono arterioso (infundibolo)",
+    "opzioni": [
+      "Cono arterioso (infundibolo)",
+      "Seno venoso",
+      "Vestibolo aortico",
+      "Trabecola settomarginale"
+    ]
+  },
+  {
+    "id": 1342,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale valvola si trova all'orifizio della vena cava inferiore?",
+    "a": "Valvola di Eustachio",
+    "opzioni": [
+      "Valvola di Eustachio",
+      "Valvola di Tebesio",
+      "Valvola di Vieussens",
+      "Valvola di Aranzio"
+    ]
+  },
+  {
+    "id": 1343,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale caratteristica presenta l'orifizio della vena cava superiore nell'atrio destro?",
+    "a": "È privo di valvola",
+    "opzioni": [
+      "È privo di valvola",
+      "Presenta la valvola di Eustachio",
+      "Presenta la valvola di Tebesio",
+      "È delimitato dal tendine di Todaro"
+    ]
+  },
+  {
+    "id": 1344,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale struttura collega la valvola di Eustachio al trigono fibroso destro?",
+    "a": "Tendine di Todaro",
+    "opzioni": [
+      "Tendine di Todaro",
+      "Legamento arterioso",
+      "Cresta terminale",
+      "Trabecola settomarginale"
+    ]
+  },
+  {
+    "id": 1345,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Cosa sono i vasi di Tebesio (vene cardiache minime)?",
+    "a": "Piccoli vasi venosi che sboccano direttamente nelle cavità cardiache tramite i forami venosi",
+    "opzioni": [
+      "Piccoli vasi venosi che sboccano direttamente nelle cavità cardiache tramite i forami venosi",
+      "Vasi arteriosi che irrorano esclusivamente lo scheletro fibroso del cuore",
+      "Rami collaterali che uniscono la vena cardiaca magna alla vena cava superiore",
+      "Canali linfatici subendocardici diretti ai linfonodi mediastinici"
+    ]
+  },
+  {
+    "id": 1346,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale porzione del setto interventricolare è più sottile e priva di miocardio?",
+    "a": "Parte membranosa",
+    "opzioni": [
+      "Parte membranosa",
+      "Parte muscolare",
+      "Parte trabecolata",
+      "Parte infundibolare"
+    ]
+  },
+  {
+    "id": 1347,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale valvola cardiaca è dotata di due sole cuspidi?",
+    "a": "Valvola mitrale (bicuspide)",
+    "opzioni": [
+      "Valvola mitrale (bicuspide)",
+      "Valvola tricuspide",
+      "Valvola semilunare aortica",
+      "Valvola semilunare polmonare"
+    ]
+  },
+  {
+    "id": 1348,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali sono le tre valvole semilunari della valvola aortica secondo la nomenclatura anatomica?",
+    "a": "Destra, sinistra e posteriore",
+    "opzioni": [
+      "Destra, sinistra e posteriore",
+      "Destra, sinistra e anteriore",
+      "Anteriore, posteriore e settale",
+      "Mediale, laterale e superiore"
+    ]
+  },
+  {
+    "id": 1349,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali sono le tre valvole semilunari della valvola polmonare?",
+    "a": "Anteriore, destra e sinistra",
+    "opzioni": [
+      "Anteriore, destra e sinistra",
+      "Posteriore, destra e sinistra",
+      "Anteriore, posteriore e settale",
+      "Superiore, inferiore e laterale"
+    ]
+  },
+  {
+    "id": 1350,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Qual è la funzione principale delle corde tendinee?",
+    "a": "Impedire il prolasso delle cuspidi atrioventricolari negli atri durante la sistole ventricolare",
+    "opzioni": [
+      "Impedire il prolasso delle cuspidi atrioventricolari negli atri durante la sistole ventricolare",
+      "Favorire l'apertura passiva delle valvole semilunari durante la diastole",
+      "Ancorare il nodo atrioventricolare allo scheletro fibroso del cuore",
+      "Trasmettere l'impulso elettrico dal fascio di His ai muscoli pettinati"
+    ]
+  },
+  {
+    "id": 1351,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale strato della parete cardiaca è costituito da endotelio e da uno strato subendoteliale connettivale?",
+    "a": "Endocardio",
+    "opzioni": [
+      "Endocardio",
+      "Miocardio",
+      "Epicardio",
+      "Pericardio fibroso"
+    ]
+  },
+  {
+    "id": 1352,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale struttura collega il nodo senoatriale al nodo atrioventricolare?",
+    "a": "Fasci internodali anteriore, medio e posteriore",
+    "opzioni": [
+      "Fasci internodali anteriore, medio e posteriore",
+      "Branca destra e branca sinistra del fascio di His",
+      "Fibre di Purkinje subendocardiche",
+      "Tendine di Todaro e cresta sopraventricolare"
+    ]
+  },
+  {
+    "id": 1353,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Da quale arteria origina più frequentemente il ramo per il nodo senoatriale?",
+    "a": "Arteria coronaria destra",
+    "opzioni": [
+      "Arteria coronaria destra",
+      "Arteria interventricolare anteriore",
+      "Arteria marginale sinistra",
+      "Arteria toracica interna"
+    ]
+  },
+  {
+    "id": 1354,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale territorio cardiaco è vascolarizzato principalmente dall'arteria interventricolare anteriore?",
+    "a": "I due terzi anteriori del setto interventricolare e la parete anteriore dei ventricoli",
+    "opzioni": [
+      "I due terzi anteriori del setto interventricolare e la parete anteriore dei ventricoli",
+      "Il terzo posteriore del setto interventricolare e l'atrio destro",
+      "La parete laterale del ventricolo destro e il nodo senoatriale",
+      "La faccia diaframmatica dell'atrio sinistro e il seno coronario"
+    ]
+  },
+  {
+    "id": 1355,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale ramo collaterale dell'arteria coronaria destra irrora il margine acuto del cuore?",
+    "a": "Arteria marginale destra",
+    "opzioni": [
+      "Arteria marginale destra",
+      "Arteria circonflessa",
+      "Arteria diagonale",
+      "Arteria interventricolare anteriore"
+    ]
+  },
+  {
+    "id": 1356,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale vena cardiaca decorre lungo il margine destro del cuore prima di sboccare nel seno coronario?",
+    "a": "Vena cardiaca parva",
+    "opzioni": [
+      "Vena cardiaca parva",
+      "Vena cardiaca magna",
+      "Vena cardiaca media",
+      "Vena obliqua dell'atrio sinistro"
+    ]
+  },
+  {
+    "id": 1357,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Dove sboccano le vene cardiache anteriori?",
+    "a": "Direttamente nell'atrio destro",
+    "opzioni": [
+      "Direttamente nell'atrio destro",
+      "Nel seno coronario",
+      "Nella vena cardiaca magna",
+      "Nella vena cava superiore"
+    ]
+  },
+  {
+    "id": 1358,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Con quale struttura si fonde inferiormente il pericardio fibroso?",
+    "a": "Con il centro tendineo del diaframma",
+    "opzioni": [
+      "Con il centro tendineo del diaframma",
+      "Con la fascia endotoracica posteriore",
+      "Con il legamento polmonare inferiore",
+      "Con la lamina prevertebrale della fascia cervicale"
+    ]
+  },
+  {
+    "id": 1359,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali legamenti fissano il pericardio fibroso alla faccia posteriore dello sterno?",
+    "a": "Legamenti sternopericardici superiore e inferiore",
+    "opzioni": [
+      "Legamenti sternopericardici superiore e inferiore",
+      "Legamenti vertebropericardici",
+      "Legamenti frenopericardici",
+      "Legamenti tracheopericardici"
+    ]
+  },
+  {
+    "id": 1360,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale arteria fornisce la principale vascolarizzazione al pericardio fibroso?",
+    "a": "Arteria pericardiofrenica, ramo dell'arteria toracica interna",
+    "opzioni": [
+      "Arteria pericardiofrenica, ramo dell'arteria toracica interna",
+      "Arteria coronaria destra, tramite il ramo del cono",
+      "Arteria bronchiale superiore, ramo dell'aorta toracica",
+      "Arteria epigastrica superiore, ramo dell'arteria iliaca esterna"
+    ]
+  },
+  {
+    "id": 1361,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale nervo provvede all'innervazione sensitiva dolorifica del pericardio fibroso?",
+    "a": "Nervo frenico",
+    "opzioni": [
+      "Nervo frenico",
+      "Nervo vago",
+      "Nervo intercostale primo",
+      "Nervo laringeo ricorrente"
+    ]
+  },
+  {
+    "id": 1362,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Qual è il rapporto posteriore principale della base del cuore (atrio sinistro) attraverso il pericardio?",
+    "a": "L'esofago",
+    "opzioni": [
+      "L'esofago",
+      "La trachea",
+      "Il timo",
+      "Lo sterno"
+    ]
+  },
+  {
+    "id": 1363,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale effetto esercita il sistema parasimpatico (nervo vago) sul cuore?",
+    "a": "Riduce la frequenza cardiaca e la velocità di conduzione atrioventricolare",
+    "opzioni": [
+      "Riduce la frequenza cardiaca e la velocità di conduzione atrioventricolare",
+      "Aumenta la frequenza cardiaca e la forza di contrazione ventricolare",
+      "Provoca vasodilatazione diretta delle arterie coronarie epicardiche",
+      "Stimola esclusivamente la contrazione dei muscoli papillari"
+    ]
+  },
+  {
+    "id": 1364,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Da quali segmenti midollari originano le fibre simpatiche pregangliari dirette al cuore?",
+    "a": "T1–T4 (talvolta fino a T5)",
+    "opzioni": [
+      "T1–T4 (talvolta fino a T5)",
+      "C1–C4",
+      "T8–T12",
+      "L1–L2"
+    ]
+  },
+  {
+    "id": 1365,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "In quale punto si proietta sulla parete toracica l'aia di auscultazione della valvola aortica?",
+    "a": "Secondo spazio intercostale destro sulla linea marginosternale",
+    "opzioni": [
+      "Secondo spazio intercostale destro sulla linea marginosternale",
+      "Secondo spazio intercostale sinistro sulla linea marginosternale",
+      "Quinto spazio intercostale sinistro sulla linea emiclaveare",
+      "Quarto spazio intercostale destro sulla linea parasternale"
+    ]
+  },
+  {
+    "id": 1366,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "In quale punto si ausculta elettivamente la valvola mitrale?",
+    "a": "Quinto spazio intercostale sinistro sulla linea emiclaveare",
+    "opzioni": [
+      "Quinto spazio intercostale sinistro sulla linea emiclaveare",
+      "Secondo spazio intercostale destro sulla linea marginosternale",
+      "Secondo spazio intercostale sinistro sulla linea marginosternale",
+      "Quinto spazio intercostale destro sulla linea marginosternale"
+    ]
+  },
+  {
+    "id": 1367,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale cavità cardiaca riceve il sangue refluo dalle vene polmonari?",
+    "a": "Atrio sinistro",
+    "opzioni": [
+      "Atrio sinistro",
+      "Atrio destro",
+      "Ventricolo sinistro",
+      "Ventricolo destro"
+    ]
+  },
+  {
+    "id": 1368,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale struttura separa le trabecole carnee di primo ordine da quelle di secondo ordine?",
+    "a": "Le prime aderiscono alla parete per tutta la lunghezza, le seconde solo alle estremità",
+    "opzioni": [
+      "Le prime aderiscono alla parete per tutta la lunghezza, le seconde solo alle estremità",
+      "Le prime si continuano nelle corde tendinee, le seconde formano i muscoli pettinati",
+      "Le prime sono presenti solo negli atri, le seconde solo nei ventricoli",
+      "Le prime appartengono al sistema di conduzione, le seconde al miocardio comune"
+    ]
+  },
+  {
+    "id": 1369,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale struttura rappresenta la vena obliqua dell'atrio sinistro (di Marshall)?",
+    "a": "Il residuo della vena cava superiore sinistra embrionale",
+    "opzioni": [
+      "Il residuo della vena cava superiore sinistra embrionale",
+      "Il residuo del dotto venoso di Aranzio",
+      "Il residuo della vena ombelicale sinistra",
+      "Il residuo dell'arteria intersegmentale dorsale"
+    ]
+  },
+  {
+    "id": 1370,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Cuore e pericardio"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale spazio è compreso tra il foglietto parietale e il foglietto viscerale del pericardio sieroso?",
+    "a": "Cavità pericardica",
+    "opzioni": [
+      "Cavità pericardica",
+      "Seno coronario",
+      "Mediastino anteriore",
+      "Recesso costomediastinico"
+    ]
+  },
+  {
+    "id": 1371,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali sono i tre rami principali che originano dall'arco dell'aorta in ordine da destra a sinistra?",
+    "a": "Tronco brachiocefalico, arteria carotide comune sinistra, arteria succlavia sinistra",
+    "opzioni": [
+      "Tronco brachiocefalico, arteria carotide comune sinistra, arteria succlavia sinistra",
+      "Arteria succlavia destra, arteria carotide comune destra, tronco brachiocefalico",
+      "Arteria carotide comune destra, arteria succlavia sinistra, arteria carotide comune sinistra",
+      "Tronco brachiocefalico, arteria succlavia sinistra, arteria carotide comune sinistra"
+    ]
+  },
+  {
+    "id": 1372,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali rami terminali origina il tronco brachiocefalico (arteria anonima)?",
+    "a": "Arteria carotide comune destra e arteria succlavia destra",
+    "opzioni": [
+      "Arteria carotide comune destra e arteria succlavia destra",
+      "Arteria carotide esterna destra e arteria vertebrale destra",
+      "Arteria carotide comune sinistra e arteria succlavia destra",
+      "Arteria succlavia destra e arteria toracica interna destra"
+    ]
+  },
+  {
+    "id": 1373,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "A livello di quale vertebra l'arco dell'aorta si continua nell'aorta toracica discendente?",
+    "a": "T4",
+    "opzioni": [
+      "T2",
+      "T4",
+      "T6",
+      "T8"
+    ]
+  },
+  {
+    "id": 1374,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale legamento collega la concavità dell'arco aortico al ramo sinistro del tronco polmonare?",
+    "a": "Legamento arterioso (di Botallo)",
+    "opzioni": [
+      "Legamento arterioso (di Botallo)",
+      "Legamento venoso (di Aranzio)",
+      "Legamento rotondo del fegato",
+      "Legamento pericardiofrenico"
+    ]
+  },
+  {
+    "id": 1375,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale nervo circonda inferiormente l'arco dell'aorta passando dietro al legamento arterioso?",
+    "a": "Nervo laringeo ricorrente sinistro",
+    "opzioni": [
+      "Nervo laringeo ricorrente sinistro",
+      "Nervo laringeo ricorrente destro",
+      "Nervo frenico sinistro",
+      "Nervo splancnico maggiore"
+    ]
+  },
+  {
+    "id": 1376,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali rami parietali originano dall'aorta toracica?",
+    "a": "Arterie intercostali posteriori (III–XI), arterie sottocostali e arterie freniche superiori",
+    "opzioni": [
+      "Arterie intercostali posteriori (III–XI), arterie sottocostali e arterie freniche superiori",
+      "Arterie intercostali anteriori, arterie toraciche interne e arterie lombari",
+      "Arterie bronchiali, arterie esofagee e arterie pericardiche",
+      "Arterie freniche inferiori, arterie surrenali medie e arterie intercostali supreme"
+    ]
+  },
+  {
+    "id": 1377,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "A livello di quale vertebra l'aorta attraversa lo iato aortico del diaframma?",
+    "a": "T12",
+    "opzioni": [
+      "T8",
+      "T10",
+      "T12",
+      "L2"
+    ]
+  },
+  {
+    "id": 1378,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali sono i tre rami viscerali impari dell'aorta addominale in ordine cranio-caudale?",
+    "a": "Tronco celiaco, arteria mesenterica superiore, arteria mesenterica inferiore",
+    "opzioni": [
+      "Tronco celiaco, arteria mesenterica superiore, arteria mesenterica inferiore",
+      "Arteria frenica inferiore, tronco celiaco, arteria renale",
+      "Tronco celiaco, arteria surrenale media, arteria mesenterica inferiore",
+      "Arteria mesenterica superiore, tronco celiaco, arteria mesenterica inferiore"
+    ]
+  },
+  {
+    "id": 1379,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali sono i tre rami terminali del tronco celiaco?",
+    "a": "Arteria gastrica sinistra, arteria epatica comune, arteria lienale (splenica)",
+    "opzioni": [
+      "Arteria gastrica sinistra, arteria epatica comune, arteria lienale (splenica)",
+      "Arteria gastrica destra, arteria gastroduodenale, arteria mesenterica superiore",
+      "Arteria epatica propria, arteria cistica, arteria lienale (splenica)",
+      "Arteria gastrica sinistra, arteria frenica inferiore, arteria epatica comune"
+    ]
+  },
+  {
+    "id": 1380,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "A livello di quale vertebra origina l'arteria mesenterica superiore?",
+    "a": "L1",
+    "opzioni": [
+      "T12",
+      "L1",
+      "L3",
+      "L4"
+    ]
+  },
+  {
+    "id": 1381,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale tratto dell'intestino è irrorato dall'arteria mesenterica superiore?",
+    "a": "Duodeno (porzione inferiore), digiuno, ileo, cieco, colon ascendente e due terzi destri del colon trasverso",
+    "opzioni": [
+      "Duodeno (porzione inferiore), digiuno, ileo, cieco, colon ascendente e due terzi destri del colon trasverso",
+      "Terzo sinistro del colon trasverso, colon discendente, colon sigmoideo e retto superiore",
+      "Stomaco, duodeno superiore, fegato, pancreas e milza",
+      "Colon discendente, colon sigmoideo, retto medio e canale anale"
+    ]
+  },
+  {
+    "id": 1382,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale ramo dell'arteria mesenterica inferiore vascolarizza la parte superiore del retto?",
+    "a": "Arteria rettale superiore",
+    "opzioni": [
+      "Arteria rettale superiore",
+      "Arteria rettale media",
+      "Arteria rettale inferiore",
+      "Arteria sigmoidea ima"
+    ]
+  },
+  {
+    "id": 1383,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali sono i rami viscerali pari dell'aorta addominale?",
+    "a": "Arterie surrenali medie, arterie renali, arterie gonadiche (testicolari o ovariche)",
+    "opzioni": [
+      "Arterie surrenali medie, arterie renali, arterie gonadiche (testicolari o ovariche)",
+      "Arterie freniche inferiori, arterie lombari, arterie iliache comuni",
+      "Arterie surrenali superiori, arterie renali, arterie uterine",
+      "Arterie mesenteriche, arterie renali, arterie sacrali laterali"
+    ]
+  },
+  {
+    "id": 1384,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "A livello di quale vertebra si biforca l'aorta addominale nelle due arterie iliache comuni?",
+    "a": "L4",
+    "opzioni": [
+      "L2",
+      "L3",
+      "L4",
+      "S1"
+    ]
+  },
+  {
+    "id": 1385,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale piccolo ramo impari origina dalla faccia posteriore dell'aorta addominale subito sopra la biforcazione?",
+    "a": "Arteria sacrale mediana",
+    "opzioni": [
+      "Arteria sacrale mediana",
+      "Arteria lombare quinta",
+      "Arteria iliolombare",
+      "Arteria epigastrica inferiore"
+    ]
+  },
+  {
+    "id": 1386,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "A livello di quale struttura si biforca l'arteria carotide comune in carotide esterna e carotide interna?",
+    "a": "Margine superiore della cartilagine tiroidea (livello C4)",
+    "opzioni": [
+      "Margine superiore della cartilagine tiroidea (livello C4)",
+      "Margine inferiore della cartilagine cricoidea (livello C6)",
+      "Angolo della mandibola (livello C2)",
+      "Articolazione sternoclavicolare (livello T1)"
+    ]
+  },
+  {
+    "id": 1387,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali strutture compongono il fascio vascolonervoso del collo insieme all'arteria carotide comune?",
+    "a": "Vena giugulare interna e nervo vago",
+    "opzioni": [
+      "Vena giugulare interna e nervo vago",
+      "Vena giugulare esterna e nervo frenico",
+      "Vena giugulare anteriore e nervo ipoglosso",
+      "Vena succlavia e tronco simpatico cervicale"
+    ]
+  },
+  {
+    "id": 1388,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale recettore si trova nella biforcazione carotidea ed è sensibile alle variazioni di pressione arteriosa?",
+    "a": "Seno carotideo (barocettore)",
+    "opzioni": [
+      "Seno carotideo (barocettore)",
+      "Glomo carotideo (chemocettore)",
+      "Corpo aortico",
+      "Seno cavernoso"
+    ]
+  },
+  {
+    "id": 1389,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale caratteristica distingue l'arteria carotide interna nel collo rispetto alla carotide esterna?",
+    "a": "Non emette rami collaterali nel collo",
+    "opzioni": [
+      "Non emette rami collaterali nel collo",
+      "Decorre più superficialmente e medialmente",
+      "Emette l'arteria tiroidea superiore",
+      "Termina nella ghiandola parotide"
+    ]
+  },
+  {
+    "id": 1390,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali sono i due rami terminali dell'arteria carotide esterna?",
+    "a": "Arteria temporale superficiale e arteria mascellare",
+    "opzioni": [
+      "Arteria temporale superficiale e arteria mascellare",
+      "Arteria facciale e arteria linguale",
+      "Arteria occipitale e arteria auricolare posteriore",
+      "Arteria oftalmica e arteria cerebrale media"
+    ]
+  },
+  {
+    "id": 1391,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Qual è il primo ramo anteriore dell'arteria carotide esterna?",
+    "a": "Arteria tiroidea superiore",
+    "opzioni": [
+      "Arteria tiroidea superiore",
+      "Arteria linguale",
+      "Arteria facciale",
+      "Arteria faringea ascendente"
+    ]
+  },
+  {
+    "id": 1392,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale ramo dell'arteria mascellare penetra nel cranio attraverso il foro spinoso per vascolarizzare la dura madre?",
+    "a": "Arteria meningea media",
+    "opzioni": [
+      "Arteria meningea media",
+      "Arteria alveolare inferiore",
+      "Arteria infraorbitaria",
+      "Arteria sfenopalatina"
+    ]
+  },
+  {
+    "id": 1393,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali sono i rami terminali dell'arteria carotide interna?",
+    "a": "Arteria cerebrale anteriore e arteria cerebrale media",
+    "opzioni": [
+      "Arteria cerebrale anteriore e arteria cerebrale media",
+      "Arteria cerebrale media e arteria cerebrale posteriore",
+      "Arteria oftalmica e arteria comunicante posteriore",
+      "Arteria basilare e arteria cerebellare superiore"
+    ]
+  },
+  {
+    "id": 1394,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale muscolo divide l'arteria succlavia in tre tratti (prescalenico, retroscalenico, postscalenico)?",
+    "a": "Muscolo scaleno anteriore",
+    "opzioni": [
+      "Muscolo scaleno anteriore",
+      "Muscolo scaleno medio",
+      "Muscolo sternocleidomastoideo",
+      "Muscolo piccolo pettorale"
+    ]
+  },
+  {
+    "id": 1395,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali rami originano dal primo tratto (prescalenico) dell'arteria succlavia?",
+    "a": "Arteria vertebrale, arteria toracica interna e tronco tireocervicale",
+    "opzioni": [
+      "Arteria vertebrale, arteria toracica interna e tronco tireocervicale",
+      "Tronco costocervicale, arteria trasversa del collo e arteria ascellare",
+      "Arteria tiroidea superiore, arteria soprascapolare e arteria vertebrale",
+      "Arteria toracica laterale, arteria sottoscapolare e tronco tireocervicale"
+    ]
+  },
+  {
+    "id": 1396,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Attraverso quali fori delle vertebre cervicali risale l'arteria vertebrale?",
+    "a": "Fori trasversari da C6 a C1",
+    "opzioni": [
+      "Fori trasversari da C6 a C1",
+      "Fori intervertebrali da C7 a C2",
+      "Fori trasversari da C7 a C1",
+      "Canale vertebrale da T1 a C1"
+    ]
+  },
+  {
+    "id": 1397,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale arteria si forma dalla confluenza delle due arterie vertebrali davanti al ponte?",
+    "a": "Arteria basilare",
+    "opzioni": [
+      "Arteria basilare",
+      "Arteria cerebrale posteriore",
+      "Arteria comunicante anteriore",
+      "Arteria cerebellare inferiore posteriore"
+    ]
+  },
+  {
+    "id": 1398,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali sono i rami terminali dell'arteria toracica interna (mammaria interna)?",
+    "a": "Arteria epigastrica superiore e arteria muscolofrenica",
+    "opzioni": [
+      "Arteria epigastrica superiore e arteria muscolofrenica",
+      "Arteria epigastrica inferiore e arteria pericardiofrenica",
+      "Arteria intercostale suprema e arteria toracica laterale",
+      "Arteria tiroidea inferiore e arteria soprascapolare"
+    ]
+  },
+  {
+    "id": 1399,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "A livello di quale struttura l'arteria succlavia cambia nome in arteria ascellare?",
+    "a": "Margine laterale della prima costa",
+    "opzioni": [
+      "Margine laterale della prima costa",
+      "Margine inferiore del muscolo grande pettorale",
+      "Margine inferiore del muscolo grande rotondo",
+      "Articolazione acromioclavicolare"
+    ]
+  },
+  {
+    "id": 1400,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale muscolo suddivide l'arteria ascellare in tre porzioni?",
+    "a": "Muscolo piccolo pettorale",
+    "opzioni": [
+      "Muscolo piccolo pettorale",
+      "Muscolo grande pettorale",
+      "Muscolo coracobrachiale",
+      "Muscolo sottoscapolare"
+    ]
+  },
+  {
+    "id": 1401,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale ramo dell'arteria ascellare irrora il muscolo deltoide e la testa dell'omero decorrendo nello spazio quadrangolare?",
+    "a": "Arteria circonflessa posteriore dell'omero",
+    "opzioni": [
+      "Arteria circonflessa posteriore dell'omero",
+      "Arteria toracoacromiale",
+      "Arteria toracica laterale",
+      "Arteria circonflessa della scapola"
+    ]
+  },
+  {
+    "id": 1402,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "A livello di quale struttura l'arteria ascellare diventa arteria brachiale?",
+    "a": "Margine inferiore del muscolo grande rotondo",
+    "opzioni": [
+      "Margine inferiore del muscolo grande rotondo",
+      "Margine laterale della prima costa",
+      "Collo chirurgico dell'omero",
+      "Piega del gomito"
+    ]
+  },
+  {
+    "id": 1403,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale importante ramo collaterale dell'arteria brachiale decorre nel solco del nervo radiale?",
+    "a": "Arteria brachiale profonda",
+    "opzioni": [
+      "Arteria brachiale profonda",
+      "Arteria collaterale ulnare superiore",
+      "Arteria collaterale ulnare inferiore",
+      "Arteria interossea comune"
+    ]
+  },
+  {
+    "id": 1404,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali sono i due rami terminali dell'arteria brachiale nella fossa cubitale?",
+    "a": "Arteria radiale e arteria ulnare",
+    "opzioni": [
+      "Arteria radiale e arteria ulnare",
+      "Arteria radiale e arteria interossea comune",
+      "Arteria ulnare e arteria brachiale profonda",
+      "Arteria interossea anteriore e arteria interossea posteriore"
+    ]
+  },
+  {
+    "id": 1405,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale arteria forma principalmente l'arcata palmare superficiale?",
+    "a": "Arteria ulnare",
+    "opzioni": [
+      "Arteria ulnare",
+      "Arteria radiale",
+      "Arteria interossea anteriore",
+      "Arteria mediana"
+    ]
+  },
+  {
+    "id": 1406,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale arteria forma principalmente l'arcata palmare profonda?",
+    "a": "Arteria radiale",
+    "opzioni": [
+      "Arteria radiale",
+      "Arteria ulnare",
+      "Arteria interossea posteriore",
+      "Arteria collaterale ulnare"
+    ]
+  },
+  {
+    "id": 1407,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Attraverso quale spazio anatomico al polso decorre l'arteria radiale prima di portarsi nel palmo?",
+    "a": "Tabacchiera anatomica",
+    "opzioni": [
+      "Tabacchiera anatomica",
+      "Canale di Guyon",
+      "Tunnel carpale",
+      "Solco bicipitale mediale"
+    ]
+  },
+  {
+    "id": 1408,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali sono i due rami terminali dell'arteria iliaca comune?",
+    "a": "Arteria iliaca interna e arteria iliaca esterna",
+    "opzioni": [
+      "Arteria iliaca interna e arteria iliaca esterna",
+      "Arteria femorale e arteria otturatoria",
+      "Arteria glutea superiore e arteria epigastrica inferiore",
+      "Arteria pudenda interna e arteria femorale profonda"
+    ]
+  },
+  {
+    "id": 1409,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale ramo parietale dell'arteria iliaca interna esce dalla pelvi attraverso il foro ischiatico maggiore sopra il muscolo piriforme?",
+    "a": "Arteria glutea superiore",
+    "opzioni": [
+      "Arteria glutea superiore",
+      "Arteria glutea inferiore",
+      "Arteria pudenda interna",
+      "Arteria otturatoria"
+    ]
+  },
+  {
+    "id": 1410,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale ramo dell'arteria iliaca esterna risale sulla faccia posteriore del muscolo retto dell'addome per anastomizzarsi con l'epigastrica superiore?",
+    "a": "Arteria epigastrica inferiore",
+    "opzioni": [
+      "Arteria epigastrica inferiore",
+      "Arteria circonflessa iliaca profonda",
+      "Arteria epigastrica superficiale",
+      "Arteria otturatoria"
+    ]
+  },
+  {
+    "id": 1411,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Oltrepassato il legamento inguinale, come continua l'arteria iliaca esterna?",
+    "a": "Arteria femorale",
+    "opzioni": [
+      "Arteria femorale",
+      "Arteria femorale profonda",
+      "Arteria poplitea",
+      "Arteria otturatoria"
+    ]
+  },
+  {
+    "id": 1412,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Qual è il principale ramo collaterale dell'arteria femorale per la vascolarizzazione della coscia?",
+    "a": "Arteria femorale profonda",
+    "opzioni": [
+      "Arteria femorale profonda",
+      "Arteria epigastrica superficiale",
+      "Arteria pudenda esterna",
+      "Arteria discendente del ginocchio"
+    ]
+  },
+  {
+    "id": 1413,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Attraverso quale apertura l'arteria femorale passa nella regione poplitea diventando arteria poplitea?",
+    "a": "Iato adduttorio (anello del grande adduttore)",
+    "opzioni": [
+      "Iato adduttorio (anello del grande adduttore)",
+      "Canale otturatorio",
+      "Lacuna dei vasi",
+      "Foro ischiatico minore"
+    ]
+  },
+  {
+    "id": 1414,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali sono i due rami terminali dell'arteria poplitea al margine inferiore del muscolo popliteo?",
+    "a": "Arteria tibiale anteriore e arteria tibiale posteriore",
+    "opzioni": [
+      "Arteria tibiale anteriore e arteria tibiale posteriore",
+      "Arteria tibiale posteriore e arteria peroniera (fibulare)",
+      "Arteria tibiale anteriore e arteria dorsale del piede",
+      "Arteria femorale profonda e arteria tibiale anteriore"
+    ]
+  },
+  {
+    "id": 1415,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Da quale arteria origina l'arteria peroniera (fibulare)?",
+    "a": "Arteria tibiale posteriore",
+    "opzioni": [
+      "Arteria tibiale posteriore",
+      "Arteria tibiale anteriore",
+      "Arteria poplitea",
+      "Arteria dorsale del piede"
+    ]
+  },
+  {
+    "id": 1416,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Come continua l'arteria tibiale anteriore sul dorso del piede dopo il retinacolo degli estensori?",
+    "a": "Arteria dorsale del piede (pedidia)",
+    "opzioni": [
+      "Arteria dorsale del piede (pedidia)",
+      "Arteria plantare mediale",
+      "Arteria plantare laterale",
+      "Arteria arcuata del piede"
+    ]
+  },
+  {
+    "id": 1417,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali sono i due rami terminali dell'arteria tibiale posteriore dietro al malleolo mediale?",
+    "a": "Arteria plantare mediale e arteria plantare laterale",
+    "opzioni": [
+      "Arteria plantare mediale e arteria plantare laterale",
+      "Arteria dorsale del piede e arteria arcuata",
+      "Arteria peroniera e arteria malleolare mediale",
+      "Arteria plantare profonda e arteria tarsale laterale"
+    ]
+  },
+  {
+    "id": 1418,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale arteria forma principalmente l'arcata plantare profonda anastomizzandosi con l'arteria plantare profonda?",
+    "a": "Arteria plantare laterale",
+    "opzioni": [
+      "Arteria plantare laterale",
+      "Arteria plantare mediale",
+      "Arteria peroniera (fibulare)",
+      "Arteria tarsale mediale"
+    ]
+  },
+  {
+    "id": 1419,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali arterie costituiscono la rete anastomotica periarticolare della scapola?",
+    "a": "Arteria soprascapolare, arteria trasversa del collo e arteria circonflessa della scapola",
+    "opzioni": [
+      "Arteria soprascapolare, arteria trasversa del collo e arteria circonflessa della scapola",
+      "Arteria toracoacromiale, arteria brachiale profonda e arteria radiale",
+      "Arteria circonflessa anteriore dell'omero, arteria toracica interna e arteria ulnare",
+      "Arteria sottoscapolare, arteria intercostale suprema e arteria tiroidea inferiore"
+    ]
+  },
+  {
+    "id": 1420,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale arteria origina dal tronco tireocervicale insieme all'arteria soprascapolare e all'arteria cervicale trasversa?",
+    "a": "Arteria tiroidea inferiore",
+    "opzioni": [
+      "Arteria tiroidea inferiore",
+      "Arteria tiroidea superiore",
+      "Arteria vertebrale",
+      "Arteria toracica interna"
+    ]
+  },
+  {
+    "id": 1421,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale arteria dà origine alle prime due arterie intercostali posteriori?",
+    "a": "Arteria intercostale suprema (dal tronco costocervicale)",
+    "opzioni": [
+      "Arteria intercostale suprema (dal tronco costocervicale)",
+      "Aorta toracica discendente",
+      "Arteria toracica interna",
+      "Arteria toracica laterale"
+    ]
+  },
+  {
+    "id": 1422,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale arteria irrora i primi sei spazi intercostali anteriori?",
+    "a": "Arteria toracica interna",
+    "opzioni": [
+      "Arteria toracica interna",
+      "Arteria muscolofrenica",
+      "Arteria toracica laterale",
+      "Arteria intercostale suprema"
+    ]
+  },
+  {
+    "id": 1423,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Da quale arteria originano le arterie bronchiali sinistre nella maggior parte dei soggetti?",
+    "a": "Aorta toracica",
+    "opzioni": [
+      "Aorta toracica",
+      "Arteria polmonare sinistra",
+      "Arteria toracica interna",
+      "Tronco brachiocefalico"
+    ]
+  },
+  {
+    "id": 1424,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale arteria origina dall'arteria epatica comune e scende dietro la prima porzione del duodeno?",
+    "a": "Arteria gastroduodenale",
+    "opzioni": [
+      "Arteria gastroduodenale",
+      "Arteria gastrica destra",
+      "Arteria cistica",
+      "Arteria splenica"
+    ]
+  },
+  {
+    "id": 1425,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale arteria decorre lungo la piccola curvatura dello stomaco anastomizzandosi con l'arteria gastrica destra?",
+    "a": "Arteria gastrica sinistra",
+    "opzioni": [
+      "Arteria gastrica sinistra",
+      "Arteria gastroepiploica sinistra",
+      "Arteria gastroepiploica destra",
+      "Arteria gastrica breve"
+    ]
+  },
+  {
+    "id": 1426,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Da quale arteria origina normalmente l'arteria cistica per la colecisti?",
+    "a": "Ramo destro dell'arteria epatica propria",
+    "opzioni": [
+      "Ramo destro dell'arteria epatica propria",
+      "Arteria gastroduodenale",
+      "Arteria gastrica destra",
+      "Arteria mesenterica superiore"
+    ]
+  },
+  {
+    "id": 1427,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali vasi formano l'arcata anastomotica marginale del colon (arcata di Riolano / marginale di Drummond)?",
+    "a": "Rami dell'arteria mesenterica superiore e dell'arteria mesenterica inferiore",
+    "opzioni": [
+      "Rami dell'arteria mesenterica superiore e dell'arteria mesenterica inferiore",
+      "Rami del tronco celiaco e dell'arteria mesenterica superiore",
+      "Rami dell'arteria iliaca interna e dell'arteria mesenterica inferiore",
+      "Rami delle arterie renali e delle arterie lombari"
+    ]
+  },
+  {
+    "id": 1428,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale arteria renale è più lunga e passa posteriormente alla vena cava inferiore?",
+    "a": "Arteria renale destra",
+    "opzioni": [
+      "Arteria renale destra",
+      "Arteria renale sinistra",
+      "Arteria surrenale media sinistra",
+      "Arteria gonadica sinistra"
+    ]
+  },
+  {
+    "id": 1429,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale arteria origina dal ramo anteriore dell'arteria iliaca interna e decorre nel legamento largo fino all'utero?",
+    "a": "Arteria uterina",
+    "opzioni": [
+      "Arteria uterina",
+      "Arteria ovarica",
+      "Arteria vaginale",
+      "Arteria pudenda interna"
+    ]
+  },
+  {
+    "id": 1430,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Con quale struttura contrae stretto rapporto l'arteria uterina incrociandola superiormente presso il fornice vaginale laterale?",
+    "a": "L'uretere",
+    "opzioni": [
+      "L'uretere",
+      "La tuba uterina",
+      "Il legamento rotondo",
+      "L'arteria otturatoria"
+    ]
+  },
+  {
+    "id": 1431,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale arteria irrora il perineo e i genitali esterni passando nel canale pudendo (di Alcock)?",
+    "a": "Arteria pudenda interna",
+    "opzioni": [
+      "Arteria pudenda interna",
+      "Arteria pudenda esterna profonda",
+      "Arteria glutea inferiore",
+      "Arteria rettale media"
+    ]
+  },
+  {
+    "id": 1432,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali arterie formano il poligono arterioso cerebrale (circolo di Willis)?",
+    "a": "Arterie cerebrali anteriori, comunicante anteriore, carotidi interne, comunicanti posteriori e cerebrali posteriori",
+    "opzioni": [
+      "Arterie cerebrali anteriori, comunicante anteriore, carotidi interne, comunicanti posteriori e cerebrali posteriori",
+      "Arterie cerebrali medie, arteria basilare, arterie vertebrali e arterie cerebellari superiori",
+      "Arterie carotidi esterne, arterie meningee medie, arterie oftalmiche e arteria basilare",
+      "Arterie spinali anteriori, arterie vertebrali, arterie cerebrali posteriori e seno sagittale"
+    ]
+  },
+  {
+    "id": 1433,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale arteria origina dall'arteria carotide interna subito dopo la sua emergenza dal seno cavernoso?",
+    "a": "Arteria oftalmica",
+    "opzioni": [
+      "Arteria oftalmica",
+      "Arteria meningea media",
+      "Arteria temporale superficiale",
+      "Arteria infraorbitaria"
+    ]
+  },
+  {
+    "id": 1434,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale ramo dell'arteria femorale profonda circonda il collo del femore contribuendo alla sua vascolarizzazione?",
+    "a": "Arterie circonflesse laterale e mediale del femore",
+    "opzioni": [
+      "Arterie circonflesse laterale e mediale del femore",
+      "Arterie perforanti prima e seconda",
+      "Arteria epigastrica superficiale",
+      "Arteria circonflessa iliaca superficiale"
+    ]
+  },
+  {
+    "id": 1435,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "In quale punto si palpa elettivamente il polso dell'arteria femorale?",
+    "a": "Subito inferiormente al legamento inguinale, a metà tra spina iliaca anteriore superiore e sinfisi pubica",
+    "opzioni": [
+      "Subito inferiormente al legamento inguinale, a metà tra spina iliaca anteriore superiore e sinfisi pubica",
+      "Nel canale degli adduttori, a livello del terzo medio della coscia",
+      "Superiormente al legamento inguinale, lateralmente al muscolo sartorio",
+      "Al margine mediale del grande trocantere"
+    ]
+  },
+  {
+    "id": 1436,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "In quale punto si palpa elettivamente il polso dell'arteria tibiale posteriore?",
+    "a": "Posteriormente al malleolo mediale",
+    "opzioni": [
+      "Posteriormente al malleolo mediale",
+      "Posteriormente al malleolo laterale",
+      "Anteriormente al tendine del muscolo tibiale anteriore",
+      "Tra il primo e il secondo osso metatarsale"
+    ]
+  },
+  {
+    "id": 1437,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "In quale punto si palpa elettivamente il polso dell'arteria dorsale del piede (pedidia)?",
+    "a": "Sul dorso del piede, lateralmente al tendine del muscolo estensore lungo dell'alluce",
+    "opzioni": [
+      "Sul dorso del piede, lateralmente al tendine del muscolo estensore lungo dell'alluce",
+      "Sul dorso del piede, medialmente al tendine del muscolo tibiale anteriore",
+      "Posteriormente al malleolo laterale",
+      "Sulla faccia plantare, medialmente alla tuberosità calcaneale"
+    ]
+  },
+  {
+    "id": 1438,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "In quale punto si palpa elettivamente il polso dell'arteria radiale?",
+    "a": "Sulla faccia anteriore dell'estremità distale del radio, lateralmente al tendine del flessore radiale del carpo",
+    "opzioni": [
+      "Sulla faccia anteriore dell'estremità distale del radio, lateralmente al tendine del flessore radiale del carpo",
+      "Sulla faccia anteriore dell'ulna, medialmente al tendine del flessore ulnare del carpo",
+      "Nel centro della fossa cubitale, medialmente al tendine del bicipite brachiale",
+      "Sul dorso della mano, tra il terzo e il quarto metacarpale"
+    ]
+  },
+  {
+    "id": 1439,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale arteria decorre nel canale di Guyon al polso insieme al nervo ulnare?",
+    "a": "Arteria ulnare",
+    "opzioni": [
+      "Arteria ulnare",
+      "Arteria radiale",
+      "Arteria interossea anteriore",
+      "Arteria mediana"
+    ]
+  },
+  {
+    "id": 1440,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale ramo dell'arteria brachiale partecipa alla rete anastomotica del gomito?",
+    "a": "Arterie collaterali ulnari superiore e inferiore",
+    "opzioni": [
+      "Arterie collaterali ulnari superiore e inferiore",
+      "Arteria circonflessa anteriore dell'omero",
+      "Arteria toracoacromiale",
+      "Arteria interossea posteriore"
+    ]
+  },
+  {
+    "id": 1441,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali arterie formano la rete articolare del ginocchio?",
+    "a": "Arterie superiori e inferiori mediali e laterali del ginocchio, arteria media del ginocchio e rami discendenti/ricorrenti",
+    "opzioni": [
+      "Arterie superiori e inferiori mediali e laterali del ginocchio, arteria media del ginocchio e rami discendenti/ricorrenti",
+      "Arterie circonflesse del femore, arteria otturatoria e arteria peroniera",
+      "Arteria femorale profonda, arteria epigastrica inferiore e arteria plantare laterale",
+      "Arteria glutea superiore, arteria pudenda interna e arteria dorsale del piede"
+    ]
+  },
+  {
+    "id": 1442,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Da quale arteria originano le arterie freniche inferiori?",
+    "a": "Aorta addominale (subito sotto lo iato aortico)",
+    "opzioni": [
+      "Aorta addominale (subito sotto lo iato aortico)",
+      "Aorta toracica",
+      "Tronco celiaco",
+      "Arteria toracica interna"
+    ]
+  },
+  {
+    "id": 1443,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale arteria irrora la ghiandola surrenale attraverso i rami surrenali superiori?",
+    "a": "Arteria frenica inferiore",
+    "opzioni": [
+      "Arteria frenica inferiore",
+      "Aorta addominale",
+      "Arteria renale",
+      "Arteria mesenterica superiore"
+    ]
+  },
+  {
+    "id": 1444,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale arteria decorre nel funicolo spermatico per vascolarizzare il testicolo?",
+    "a": "Arteria testicolare",
+    "opzioni": [
+      "Arteria testicolare",
+      "Arteria pudenda interna",
+      "Arteria epigastrica inferiore",
+      "Arteria otturatoria"
+    ]
+  },
+  {
+    "id": 1445,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale ramo dell'arteria carotide esterna incrocia il margine inferiore della mandibola anteriormente al muscolo massetere?",
+    "a": "Arteria facciale",
+    "opzioni": [
+      "Arteria facciale",
+      "Arteria linguale",
+      "Arteria mascellare",
+      "Arteria temporale superficiale"
+    ]
+  },
+  {
+    "id": 1446,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale arteria si anastomizza con l'arteria epigastrica inferiore nella guaina del muscolo retto dell'addome?",
+    "a": "Arteria epigastrica superiore",
+    "opzioni": [
+      "Arteria epigastrica superiore",
+      "Arteria muscolofrenica",
+      "Arteria circonflessa iliaca profonda",
+      "Arteria sottocostale"
+    ]
+  },
+  {
+    "id": 1447,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale ramo dell'arteria mesenterica superiore si anastomizza con l'arteria colica sinistra?",
+    "a": "Arteria colica media",
+    "opzioni": [
+      "Arteria colica media",
+      "Arteria ileocolica",
+      "Arteria pancreaticoduodenale inferiore",
+      "Arteria colica destra"
+    ]
+  },
+  {
+    "id": 1448,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale arteria vascolarizza l'appendice vermiforme?",
+    "a": "Arteria appendicolare, ramo dell'arteria ileocolica",
+    "opzioni": [
+      "Arteria appendicolare, ramo dell'arteria ileocolica",
+      "Arteria colica destra, ramo dell'arteria mesenterica inferiore",
+      "Arteria sigmoidea superiore, ramo dell'arteria mesenterica inferiore",
+      "Arteria rettale superiore, ramo dell'arteria iliaca interna"
+    ]
+  },
+  {
+    "id": 1449,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale arteria decorre lungo il margine superiore del pancreas con andamento tortuoso?",
+    "a": "Arteria lienale (splenica)",
+    "opzioni": [
+      "Arteria lienale (splenica)",
+      "Arteria epatica comune",
+      "Arteria gastrica sinistra",
+      "Arteria mesenterica superiore"
+    ]
+  },
+  {
+    "id": 1450,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali sono i rami terminali dell'arteria epatica propria all'ilo del fegato?",
+    "a": "Ramo destro e ramo sinistro",
+    "opzioni": [
+      "Ramo destro e ramo sinistro",
+      "Arteria gastroduodenale e arteria gastrica destra",
+      "Arteria cistica e arteria pancreaticoduodenale",
+      "Arteria epatica media e arteria epatica accessoria"
+    ]
+  },
+  {
+    "id": 1451,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale struttura separa l'arteria succlavia dalla vena succlavia sopra la prima costa?",
+    "a": "Il muscolo scaleno anteriore",
+    "opzioni": [
+      "Il muscolo scaleno anteriore",
+      "Il muscolo scaleno medio",
+      "Il muscolo succlavio",
+      "Il muscolo omoioideo"
+    ]
+  },
+  {
+    "id": 1452,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale ramo dell'arteria ascellare origina dalla prima porzione (soprapettorale)?",
+    "a": "Arteria toracica suprema",
+    "opzioni": [
+      "Arteria toracica suprema",
+      "Arteria toracoacromiale",
+      "Arteria toracica laterale",
+      "Arteria sottoscapolare"
+    ]
+  },
+  {
+    "id": 1453,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Qual è il ramo più voluminoso dell'arteria ascellare?",
+    "a": "Arteria sottoscapolare",
+    "opzioni": [
+      "Arteria sottoscapolare",
+      "Arteria toracica suprema",
+      "Arteria toracoacromiale",
+      "Arteria circonflessa anteriore dell'omero"
+    ]
+  },
+  {
+    "id": 1454,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale arteria accompagna il nervo mediano o il nervo ulnare nell'avambraccio senza raggiungere normalmente la mano?",
+    "a": "Arteria interossea anteriore",
+    "opzioni": [
+      "Arteria interossea anteriore",
+      "Arteria radiale",
+      "Arteria ulnare",
+      "Arteria brachiale"
+    ]
+  },
+  {
+    "id": 1455,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Arterie sistemiche"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale arteria origina dall'arteria cerebrale posteriore o dalla carotide interna per formare il circolo anastomotico anteroposteriore dell'encefalo?",
+    "a": "Arteria comunicante posteriore",
+    "opzioni": [
+      "Arteria comunicante posteriore",
+      "Arteria comunicante anteriore",
+      "Arteria corioidea anteriore",
+      "Arteria cerebellare superiore"
+    ]
+  },
+  {
+    "id": 1456,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Dalla confluenza di quali vene si forma la vena cava superiore?",
+    "a": "Vene brachiocefaliche (anonime) destra e sinistra",
+    "opzioni": [
+      "Vene brachiocefaliche (anonime) destra e sinistra",
+      "Vene giugulari interne destra e sinistra",
+      "Vene succlavie destra e sinistra",
+      "Vena azigos e vena emiazigos"
+    ]
+  },
+  {
+    "id": 1457,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali vene confluiscono a formare ciascuna vena brachiocefalica?",
+    "a": "Vena giugulare interna e vena succlavia",
+    "opzioni": [
+      "Vena giugulare interna e vena succlavia",
+      "Vena giugulare esterna e vena succlavia",
+      "Vena giugulare interna e vena giugulare esterna",
+      "Vena ascellare e vena cefalica"
+    ]
+  },
+  {
+    "id": 1458,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Qual è il principale affluente impari della vena cava superiore prima del suo ingresso nel pericardio?",
+    "a": "Vena azigos",
+    "opzioni": [
+      "Vena azigos",
+      "Vena emiazigos",
+      "Vena toracica interna destra",
+      "Vena pericardiofrenica"
+    ]
+  },
+  {
+    "id": 1459,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale struttura scavalca superiormente la vena azigos formando il suo arco prima di sboccare nella vena cava superiore?",
+    "a": "Il bronco principale destro (peduncolo polmonare destro)",
+    "opzioni": [
+      "Il bronco principale destro (peduncolo polmonare destro)",
+      "L'arco dell'aorta",
+      "Il tronco brachiocefalico",
+      "L'esofago toracico"
+    ]
+  },
+  {
+    "id": 1460,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Dove sboccano la vena emiazigos e la vena emiazigos accessoria?",
+    "a": "Nella vena azigos",
+    "opzioni": [
+      "Nella vena azigos",
+      "Nella vena cava superiore",
+      "Nella vena brachiocefalica sinistra",
+      "Nella vena cava inferiore"
+    ]
+  },
+  {
+    "id": 1461,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "A livello di quale vertebra si forma la vena cava inferiore dalla confluenza delle vene iliache comuni?",
+    "a": "L5",
+    "opzioni": [
+      "L3",
+      "L4",
+      "L5",
+      "S1"
+    ]
+  },
+  {
+    "id": 1462,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Attraverso quale orifizio del diaframma passa la vena cava inferiore?",
+    "a": "Forame della vena cava nel centro tendineo (livello T8)",
+    "opzioni": [
+      "Forame della vena cava nel centro tendineo (livello T8)",
+      "Iato esofageo nella parte muscolare (livello T10)",
+      "Iato aortico tra i pilastri mediali (livello T12)",
+      "Trigono sternocostale sinistro"
+    ]
+  },
+  {
+    "id": 1463,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "In quale vena sboccano la vena gonadica sinistra e la vena surrenale sinistra?",
+    "a": "Vena renale sinistra",
+    "opzioni": [
+      "Vena renale sinistra",
+      "Vena cava inferiore",
+      "Vena emiazigos",
+      "Vena mesenterica inferiore"
+    ]
+  },
+  {
+    "id": 1464,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale vena drena direttamente nella vena cava inferiore subito sotto il diaframma?",
+    "a": "Vene epatiche (destra, media e sinistra)",
+    "opzioni": [
+      "Vene epatiche (destra, media e sinistra)",
+      "Vena porta",
+      "Vena lienale (splenica)",
+      "Vena mesenterica superiore"
+    ]
+  },
+  {
+    "id": 1465,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Attraverso quale foro della base cranica esce la vena giugulare interna?",
+    "a": "Foro giugulare (foro lacero posteriore)",
+    "opzioni": [
+      "Foro giugulare (foro lacero posteriore)",
+      "Foro magno",
+      "Canale carotico",
+      "Foro ovale"
+    ]
+  },
+  {
+    "id": 1466,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale seno venoso della dura madre continua direttamente nella vena giugulare interna?",
+    "a": "Seno sigmoideo",
+    "opzioni": [
+      "Seno sigmoideo",
+      "Seno sagittale superiore",
+      "Seno retto",
+      "Seno cavernoso"
+    ]
+  },
+  {
+    "id": 1467,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali seni confluiscono nel confluente dei seni (torculare di Erofilo)?",
+    "a": "Seno sagittale superiore, seno retto e seno occipitale",
+    "opzioni": [
+      "Seno sagittale superiore, seno retto e seno occipitale",
+      "Seno cavernoso, seno petroso superiore e seno petroso inferiore",
+      "Seno sigmoideo, seno sfenoparietale e seno sagittale inferiore",
+      "Seno trasverso, seno cavernoso e plesso basilare"
+    ]
+  },
+  {
+    "id": 1468,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale vena forma insieme al seno sagittale inferiore il seno retto?",
+    "a": "Grande vena cerebrale (di Galeno)",
+    "opzioni": [
+      "Grande vena cerebrale (di Galeno)",
+      "Vena oftalmica superiore",
+      "Vena cerebrale media superficiale",
+      "Vena giugulare interna"
+    ]
+  },
+  {
+    "id": 1469,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali strutture decorrono all'interno del seno cavernoso?",
+    "a": "Arteria carotide interna e nervo abducente (VI)",
+    "opzioni": [
+      "Arteria carotide interna e nervo abducente (VI)",
+      "Arteria meningea media e nervo mandibolare (V3)",
+      "Arteria cerebrale media e nervo ottico (II)",
+      "Arteria oftalmica e nervo ipoglosso (XII)"
+    ]
+  },
+  {
+    "id": 1470,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Dove sbocca la vena giugulare esterna?",
+    "a": "Nella vena succlavia",
+    "opzioni": [
+      "Nella vena succlavia",
+      "Nella vena giugulare interna",
+      "Nella vena cava superiore",
+      "Nella vena ascellare"
+    ]
+  },
+  {
+    "id": 1471,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali due vene superficiali principali drenano l'arto superiore?",
+    "a": "Vena cefalica e vena basilica",
+    "opzioni": [
+      "Vena cefalica e vena basilica",
+      "Vena radiale e vena ulnare",
+      "Vena brachiale e vena ascellare",
+      "Vena grande safena e vena piccola safena"
+    ]
+  },
+  {
+    "id": 1472,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "In quale solco muscolare decorre la vena cefalica prima di sboccare nella vena ascellare?",
+    "a": "Solco deltopettorale",
+    "opzioni": [
+      "Solco deltopettorale",
+      "Solco bicipitale mediale",
+      "Solco del nervo radiale",
+      "Solco bicipitale laterale"
+    ]
+  },
+  {
+    "id": 1473,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale vena collega obliquamente la vena cefalica alla vena basilica nella piega del gomito?",
+    "a": "Vena mediana del gomito (mediana cubitale)",
+    "opzioni": [
+      "Vena mediana del gomito (mediana cubitale)",
+      "Vena brachiale profonda",
+      "Vena interossea anteriore",
+      "Vena collaterale ulnare"
+    ]
+  },
+  {
+    "id": 1474,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Dalla confluenza di quali vene si forma la vena ascellare?",
+    "a": "Vena basilica e vene brachiali",
+    "opzioni": [
+      "Vena basilica e vene brachiali",
+      "Vena cefalica e vena succlavia",
+      "Vena radiale e vena ulnare",
+      "Vena giugulare esterna e vena cefalica"
+    ]
+  },
+  {
+    "id": 1475,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale vena superficiale dell'arto inferiore origina davanti al malleolo mediale e risale fino alla vena femorale?",
+    "a": "Vena grande safena",
+    "opzioni": [
+      "Vena grande safena",
+      "Vena piccola safena",
+      "Vena femorale profonda",
+      "Vena tibiale anteriore"
+    ]
+  },
+  {
+    "id": 1476,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Dove sbocca la vena piccola safena?",
+    "a": "Nella vena poplitea",
+    "opzioni": [
+      "Nella vena poplitea",
+      "Nella vena femorale",
+      "Nella vena grande safena",
+      "Nella vena iliaca esterna"
+    ]
+  },
+  {
+    "id": 1477,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Attraverso quale apertura della fascia lata passa la vena grande safena per sboccare nella vena femorale?",
+    "a": "Iato safeno (fossa ovale)",
+    "opzioni": [
+      "Iato safeno (fossa ovale)",
+      "Iato adduttorio",
+      "Canale otturatorio",
+      "Anello femorale"
+    ]
+  },
+  {
+    "id": 1478,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Dalla confluenza di quali vene si forma la vena porta?",
+    "a": "Vena mesenterica superiore e vena lienale (splenica)",
+    "opzioni": [
+      "Vena mesenterica superiore e vena lienale (splenica)",
+      "Vena mesenterica superiore e vena mesenterica inferiore",
+      "Vena epatica destra e vena epatica sinistra",
+      "Vena gastrica sinistra e vena cava inferiore"
+    ]
+  },
+  {
+    "id": 1479,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "In quale vena sbocca normalmente la vena mesenterica inferiore?",
+    "a": "Nella vena lienale (splenica)",
+    "opzioni": [
+      "Nella vena lienale (splenica)",
+      "Direttamente nella vena cava inferiore",
+      "Nella vena renale sinistra",
+      "Nella vena epatica sinistra"
+    ]
+  },
+  {
+    "id": 1480,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale anastomosi porto-cavale si realizza a livello del cardias e dell'esofago inferiore?",
+    "a": "Tra vene gastriche (sistema portale) e vene esofagee tributarie della vena azigos (sistema cava superiore)",
+    "opzioni": [
+      "Tra vene gastriche (sistema portale) e vene esofagee tributarie della vena azigos (sistema cava superiore)",
+      "Tra vena rettale superiore e vene rettali medie e inferiori",
+      "Tra vene paraombelicali e vene epigastriche superficiali",
+      "Tra vene coliche e vene lombari retroperitoneali"
+    ]
+  },
+  {
+    "id": 1481,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale anastomosi porto-cavale si realizza a livello del retto?",
+    "a": "Tra vena rettale superiore (portale) e vene rettali medie e inferiori (cava inferiore)",
+    "opzioni": [
+      "Tra vena rettale superiore (portale) e vene rettali medie e inferiori (cava inferiore)",
+      "Tra vene gastriche e vene esofagee inferiori",
+      "Tra vene paraombelicali e vene epigastriche",
+      "Tra vena lienale e vena renale sinistra"
+    ]
+  },
+  {
+    "id": 1482,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale anastomosi porto-cavale si realizza nella regione ombelicale?",
+    "a": "Tra vene paraombelicali (portale) e vene epigastriche superficiali e toracoepigastriche (sistema cavale)",
+    "opzioni": [
+      "Tra vene paraombelicali (portale) e vene epigastriche superficiali e toracoepigastriche (sistema cavale)",
+      "Tra vena rettale superiore e vene pudende interne",
+      "Tra vena gastrica sinistra e vena azigos",
+      "Tra vene epatiche e vene freniche inferiori"
+    ]
+  },
+  {
+    "id": 1483,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale sistema venoso realizza una via anastomotica cavo-cava lungo la parete toraco-addominale anteriore?",
+    "a": "Vene epigastriche superiori e inferiori (e vena toracoepigastrica)",
+    "opzioni": [
+      "Vene epigastriche superiori e inferiori (e vena toracoepigastrica)",
+      "Vene renali e vene epatiche",
+      "Vene giugulari interne ed esterne",
+      "Vene polmonari superiori e inferiori"
+    ]
+  },
+  {
+    "id": 1484,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale struttura decorre nel margine libero del piccolo omento insieme alla vena porta e al dotto coledoco?",
+    "a": "Arteria epatica propria",
+    "opzioni": [
+      "Arteria epatica propria",
+      "Arteria lienale",
+      "Vena cava inferiore",
+      "Arteria mesenterica superiore"
+    ]
+  },
+  {
+    "id": 1485,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale caratteristica istologica è tipica delle vene rispetto alle arterie di pari calibro?",
+    "a": "Parete più sottile, lume più ampio e presenza di valvole semilunari (soprattutto negli arti)",
+    "opzioni": [
+      "Parete più sottile, lume più ampio e presenza di valvole semilunari (soprattutto negli arti)",
+      "Tonaca media molto più spessa ricca di lamine elastiche concentriche",
+      "Assenza di tonaca avventizia e presenza di membrana elastica interna molto sviluppata",
+      "Lume più stretto e circolare con elevata pressione intraluminale"
+    ]
+  },
+  {
+    "id": 1486,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale vena brachiocefalica è più lunga e decorre quasi orizzontalmente dietro il manubrio sternale?",
+    "a": "Vena brachiocefalica sinistra",
+    "opzioni": [
+      "Vena brachiocefalica sinistra",
+      "Vena brachiocefalica destra",
+      "Vena giugulare interna sinistra",
+      "Vena succlavia destra"
+    ]
+  },
+  {
+    "id": 1487,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale vena drena gli spazi intercostali posteriori superiori destri (II e III) prima di sboccare nella vena azigos?",
+    "a": "Vena intercostale superiore destra",
+    "opzioni": [
+      "Vena intercostale superiore destra",
+      "Vena emiazigos accessoria",
+      "Vena toracica interna destra",
+      "Vena brachiocefalica destra"
+    ]
+  },
+  {
+    "id": 1488,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "A livello di quali vertebre toraciche la vena emiazigos incrocia la colonna vertebrale per sboccare nella vena azigos?",
+    "a": "T7–T8 (o T8–T9)",
+    "opzioni": [
+      "T7–T8 (o T8–T9)",
+      "T1–T2",
+      "T11–T12",
+      "L1–L2"
+    ]
+  },
+  {
+    "id": 1489,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale via venosa rappresenta la principale anastomosi cavo-cava profonda lungo la parete posteriore del tronco?",
+    "a": "Sistema delle vene azigos (che collega la vena cava inferiore alla vena cava superiore)",
+    "opzioni": [
+      "Sistema delle vene azigos (che collega la vena cava inferiore alla vena cava superiore)",
+      "Sistema portale epatico",
+      "Plesso venoso pampiniforme",
+      "Seno coronario e vene cardiache anteriori"
+    ]
+  },
+  {
+    "id": 1490,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale vena drena il testicolo risalendo nel funicolo spermatico attraverso il plesso pampiniforme?",
+    "a": "Vena testicolare",
+    "opzioni": [
+      "Vena testicolare",
+      "Vena pudenda interna",
+      "Vena epigastrica inferiore",
+      "Vena otturatoria"
+    ]
+  },
+  {
+    "id": 1491,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "In quale vena sbocca direttamente la vena testicolare destra?",
+    "a": "Vena cava inferiore",
+    "opzioni": [
+      "Vena cava inferiore",
+      "Vena renale destra",
+      "Vena iliaca comune destra",
+      "Vena porta"
+    ]
+  },
+  {
+    "id": 1492,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale vena renale è più lunga e decorre anteriormente all'aorta addominale, sotto l'arteria mesenterica superiore?",
+    "a": "Vena renale sinistra",
+    "opzioni": [
+      "Vena renale sinistra",
+      "Vena renale destra",
+      "Vena surrenale destra",
+      "Vena lombare ascendente"
+    ]
+  },
+  {
+    "id": 1493,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali vene raccolgono il sangue dai sinusoidi epatici e sboccano nella vena cava inferiore?",
+    "a": "Vene epatiche",
+    "opzioni": [
+      "Vene epatiche",
+      "Rami della vena porta",
+      "Vene paraombelicali",
+      "Vene gastriche brevi"
+    ]
+  },
+  {
+    "id": 1494,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale seno della dura madre decorre lungo il margine aderente della falce cerebrale?",
+    "a": "Seno sagittale superiore",
+    "opzioni": [
+      "Seno sagittale superiore",
+      "Seno sagittale inferiore",
+      "Seno retto",
+      "Seno trasverso"
+    ]
+  },
+  {
+    "id": 1495,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale seno della dura madre decorre nel margine libero inferiore della falce cerebrale?",
+    "a": "Seno sagittale inferiore",
+    "opzioni": [
+      "Seno sagittale inferiore",
+      "Seno sagittale superiore",
+      "Seno occipitale",
+      "Seno petroso superiore"
+    ]
+  },
+  {
+    "id": 1496,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali seni collegano il seno cavernoso al seno trasverso e alla vena giugulare interna?",
+    "a": "Seni petrosi superiore e inferiore",
+    "opzioni": [
+      "Seni petrosi superiore e inferiore",
+      "Seni sagittali superiore e inferiore",
+      "Seni intercavernosi anteriore e posteriore",
+      "Seni sfenoparietali destro e sinistro"
+    ]
+  },
+  {
+    "id": 1497,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali nervi cranici decorrono nella parete laterale del seno cavernoso?",
+    "a": "Oculomotore (III), trocleare (IV), oftalmico (V1) e mascellare (V2)",
+    "opzioni": [
+      "Oculomotore (III), trocleare (IV), oftalmico (V1) e mascellare (V2)",
+      "Ottico (II), abducente (VI), facciale (VII) e vestibolococleare (VIII)",
+      "Glossofaringeo (IX), vago (X), accessorio (XI) e ipoglosso (XII)",
+      "Olfattivo (I), ottico (II), mandibolare (V3) e abducente (VI)"
+    ]
+  },
+  {
+    "id": 1498,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale vena superficiale dell'arto superiore decorre lungo il margine mediale dell'avambraccio e del braccio?",
+    "a": "Vena basilica",
+    "opzioni": [
+      "Vena basilica",
+      "Vena cefalica",
+      "Vena mediana dell'avambraccio",
+      "Vena brachiale laterale"
+    ]
+  },
+  {
+    "id": 1499,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale vena superficiale dell'arto superiore decorre lungo il margine laterale dell'avambraccio e del braccio?",
+    "a": "Vena cefalica",
+    "opzioni": [
+      "Vena cefalica",
+      "Vena basilica",
+      "Vena ulnare",
+      "Vena ascellare"
+    ]
+  },
+  {
+    "id": 1500,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Come si chiamano le vene profonde che accompagnano a coppia le arterie di medio e piccolo calibro negli arti?",
+    "a": "Vene comitanti (satelliti)",
+    "opzioni": [
+      "Vene comitanti (satelliti)",
+      "Vene perforanti",
+      "Vene emissarie",
+      "Vene diploiche"
+    ]
+  },
+  {
+    "id": 1501,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale nervo decorre strettamente adiacente alla vena grande safena lungo la faccia mediale della gamba?",
+    "a": "Nervo safeno",
+    "opzioni": [
+      "Nervo safeno",
+      "Nervo surale",
+      "Nervo peroniero comune",
+      "Nervo tibiale"
+    ]
+  },
+  {
+    "id": 1502,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale nervo accompagna la vena piccola safena lungo il margine laterale del piede e la faccia posteriore della gamba?",
+    "a": "Nervo surale",
+    "opzioni": [
+      "Nervo surale",
+      "Nervo safeno",
+      "Nervo femorale",
+      "Nervo otturatorio"
+    ]
+  },
+  {
+    "id": 1503,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Qual è il ruolo delle vene perforanti nell'arto inferiore?",
+    "a": "Mettono in comunicazione il circolo venoso superficiale con quello profondo attraverso la fascia muscolare",
+    "opzioni": [
+      "Mettono in comunicazione il circolo venoso superficiale con quello profondo attraverso la fascia muscolare",
+      "Collegamento diretto tra arterie tibiali e vene safene senza interposizione capillare",
+      "Drenano esclusivamente il midollo osseo della tibia nella vena poplitea",
+      "Uniscono la vena grande safena alla vena porta attraverso la parete addominale"
+    ]
+  },
+  {
+    "id": 1504,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Dove si forma la vena porta rispetto al pancreas?",
+    "a": "Posteriormente al collo del pancreas",
+    "opzioni": [
+      "Posteriormente al collo del pancreas",
+      "Anteriormente alla testa del pancreas",
+      "Inferiormente alla coda del pancreas",
+      "Superiormente al margine superiore della milza"
+    ]
+  },
+  {
+    "id": 1505,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali affluenti riceve direttamente il tronco della vena porta prima di dividersi all'ilo epatico?",
+    "a": "Vena gastrica sinistra, vena gastrica destra, vena cistica e vene paraombelicali",
+    "opzioni": [
+      "Vena gastrica sinistra, vena gastrica destra, vena cistica e vene paraombelicali",
+      "Vene epatiche destra, media e sinistra",
+      "Vena renale destra e vena surrenale destra",
+      "Vena azigos e vena emiazigos"
+    ]
+  },
+  {
+    "id": 1506,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale legamento epatico rappresenta il residuo fibroso della vena ombelicale sinistra fetale?",
+    "a": "Legamento rotondo del fegato",
+    "opzioni": [
+      "Legamento rotondo del fegato",
+      "Legamento venoso di Aranzio",
+      "Legamento falciforme",
+      "Legamento coronario"
+    ]
+  },
+  {
+    "id": 1507,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale struttura dell'ilo epatico accoglie i rami della vena porta, dell'arteria epatica propria e del dotto epatico?",
+    "a": "Triade portale (spazio portobiliare)",
+    "opzioni": [
+      "Triade portale (spazio portobiliare)",
+      "Vena centrolobulare",
+      "Seno venoso epatico",
+      "Fossa cistica"
+    ]
+  },
+  {
+    "id": 1508,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale vena drena la parete toracica anteriore e i primi sei spazi intercostali anteriori?",
+    "a": "Vena toracica interna",
+    "opzioni": [
+      "Vena toracica interna",
+      "Vena azigos",
+      "Vena emiazigos",
+      "Vena toracica laterale"
+    ]
+  },
+  {
+    "id": 1509,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quali vene drenano la tiroide?",
+    "a": "Vene tiroidee superiori e medie nella giugulare interna; vene tiroidee inferiori nella brachiocefalica",
+    "opzioni": [
+      "Vene tiroidee superiori e medie nella giugulare interna; vene tiroidee inferiori nella brachiocefalica",
+      "Tutte e tre le vene tiroidee sboccano nella vena giugulare esterna",
+      "Vene tiroidee superiori nella succlavia; vene tiroidee inferiori nella cava superiore",
+      "Tutte e tre le vene tiroidee sboccano nella vena azigos"
+    ]
+  },
+  {
+    "id": 1510,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale vena mette in comunicazione i seni della dura madre con le vene extracraniche del cuoio capelluto?",
+    "a": "Vene emissarie",
+    "opzioni": [
+      "Vene emissarie",
+      "Vene diploiche",
+      "Vene cerebrali superficiali",
+      "Vene giugulari anteriori"
+    ]
+  },
+  {
+    "id": 1511,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale plesso venoso circonda il canale vertebrale e comunica con le vene lombari e azigos?",
+    "a": "Plesso venoso vertebrale (di Batson)",
+    "opzioni": [
+      "Plesso venoso vertebrale (di Batson)",
+      "Plesso venoso pterigoideo",
+      "Plesso venoso pampiniforme",
+      "Plesso venoso emorroidario"
+    ]
+  },
+  {
+    "id": 1512,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale vena superficiale del collo decorre superficialmente al muscolo sternocleidomastoideo?",
+    "a": "Vena giugulare esterna",
+    "opzioni": [
+      "Vena giugulare esterna",
+      "Vena giugulare interna",
+      "Vena vertebrale",
+      "Vena tiroidea inferiore"
+    ]
+  },
+  {
+    "id": 1513,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale caratteristica distingue i seni venosi della dura madre dalle vene sistemiche?",
+    "a": "Sono privi di valvole e la loro parete è formata da endotelio poggiante sulla dura madre senza tonaca media muscolare",
+    "opzioni": [
+      "Sono privi di valvole e la loro parete è formata da endotelio poggiante sulla dura madre senza tonaca media muscolare",
+      "Possiedono numerose valvole semilunari e una spessa tonaca media elastica",
+      "Decorrono esclusivamente all'esterno della cavità cranica",
+      "Trasportano sangue ossigenato verso l'encefalo"
+    ]
+  },
+  {
+    "id": 1514,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale vena iliaca decorre posteriormente all'arteria iliaca comune destra prima di unirsi alla controlaterale?",
+    "a": "Vena iliaca comune sinistra",
+    "opzioni": [
+      "Vena iliaca comune sinistra",
+      "Vena iliaca comune destra",
+      "Vena iliaca interna destra",
+      "Vena iliaca esterna sinistra"
+    ]
+  },
+  {
+    "id": 1515,
+    "tags": [
+      "Apparato cardiovascolare",
+      "Vene sistemiche e sistema portale"
+    ],
+    "d": 2,
+    "tipo": "scelta multipla",
+    "q": "Quale vena drena la porzione retroperitoneale del colon ascendente e discendente partecipando alle anastomosi porto-cavali?",
+    "a": "Vene coliche (portali) in anastomosi con vene lombari e renali (cava inferiore)",
+    "opzioni": [
+      "Vene coliche (portali) in anastomosi con vene lombari e renali (cava inferiore)",
+      "Vene epatiche in anastomosi con vene freniche superiori",
+      "Vene gastriche in anastomosi con vene toraciche interne",
+      "Vene paraombelicali in anastomosi con vene femorali"
+    ]
   }
 ]
