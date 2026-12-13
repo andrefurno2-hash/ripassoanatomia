@@ -1,129 +1,5 @@
 [
   {
-    "id": 1,
-    "tags": [
-      "Arto superiore",
-      "Muscoli",
-      "Nervi"
-    ],
-    "d": 1,
-    "q": "Quale nervo innerva il muscolo bicipite brachiale?",
-    "a": "Nervo muscolocutaneo (C5-C6)"
-  },
-  {
-    "id": 2,
-    "tags": [
-      "Arto superiore",
-      "Mano",
-      "Ossa"
-    ],
-    "d": 1,
-    "q": "Qual è l'osso del carpo più frequentemente fratturato?",
-    "a": "Lo scafoide"
-  },
-  {
-    "id": 3,
-    "tags": [
-      "Arto superiore",
-      "Spalla",
-      "Muscoli"
-    ],
-    "d": 2,
-    "q": "Quali sono i quattro muscoli della cuffia dei rotatori?",
-    "a": "Sovraspinato, sottospinato, piccolo rotondo, sottoscapolare"
-  },
-  {
-    "id": 4,
-    "tags": [
-      "Arto superiore",
-      "Spalla",
-      "Muscoli"
-    ],
-    "d": 2,
-    "q": "Quale muscolo dà il via all'abduzione della spalla (primi 0°-15°)?",
-    "a": "Il sovraspinato; poi il deltoide diventa il principale abduttore"
-  },
-  {
-    "id": 5,
-    "tags": [
-      "Arto superiore",
-      "Spalla",
-      "Nervi"
-    ],
-    "d": 2,
-    "q": "Quale nervo è a rischio nelle fratture del collo chirurgico dell'omero?",
-    "a": "Il nervo ascellare"
-  },
-  {
-    "id": 6,
-    "tags": [
-      "Arto superiore",
-      "Spalla",
-      "Nervi",
-      "Muscoli"
-    ],
-    "d": 2,
-    "q": "Quali muscoli innerva il nervo ascellare?",
-    "a": "Deltoide e piccolo rotondo"
-  },
-  {
-    "id": 7,
-    "tags": [
-      "Arto superiore",
-      "Spalla",
-      "Nervi",
-      "Vascolarizzazione"
-    ],
-    "d": 3,
-    "q": "Quali sono i limiti dello spazio quadrilatero?",
-    "a": "Sopra: piccolo rotondo; sotto: grande rotondo; medialmente: capo lungo del tricipite; lateralmente: collo chirurgico dell'omero"
-  },
-  {
-    "id": 8,
-    "tags": [
-      "Arto superiore",
-      "Mano",
-      "Muscoli"
-    ],
-    "d": 3,
-    "q": "Quali tendini delimitano la tabacchiera anatomica?",
-    "a": "Ulnare: estensore lungo del pollice. Radiale: estensore breve del pollice e abduttore lungo del pollice"
-  },
-  {
-    "id": 9,
-    "tags": [
-      "Arto superiore",
-      "Mano",
-      "Ossa",
-      "Vascolarizzazione"
-    ],
-    "d": 3,
-    "q": "Quali ossa formano il pavimento della tabacchiera anatomica e quale arteria la attraversa?",
-    "a": "Scafoide e trapezio; arteria radiale"
-  },
-  {
-    "id": 10,
-    "tags": [
-      "Arto superiore",
-      "Mano",
-      "Nervi"
-    ],
-    "d": 1,
-    "q": "Quale nervo passa nel tunnel carpale?",
-    "a": "Il nervo mediano"
-  },
-  {
-    "id": 11,
-    "tags": [
-      "Arto superiore",
-      "Nervi",
-      "Plesso brachiale"
-    ],
-    "d": 2,
-    "q": "Da quali radici del plesso brachiale è formato il tronco superiore?",
-    "a": "C5 e C6"
-  },
-  {
     "id": 1001,
     "tags": [
       "Neuroanatomia",
@@ -135,9 +11,9 @@
     "a": "Utricolo",
     "opzioni": [
       "Utricolo",
-      "Coclea",
       "Sacculo",
-      "Canali semicircolari"
+      "Dotto semicircolare laterale",
+      "Cresta ampollare"
     ]
   },
   {
@@ -199,7 +75,7 @@
     ],
     "d": 3,
     "tipo": "scelta multipla",
-    "q": "Quale è la principale struttura di output GABAergico dei nuclei della base verso il talamo?",
+    "q": "Qual è la principale struttura di efferenza GABAergica dei nuclei della base verso il talamo?",
     "a": "Globo pallido interno",
     "opzioni": [
       "Globo pallido interno",
@@ -321,10 +197,10 @@
     ],
     "d": 3,
     "tipo": "scelta multipla",
-    "q": "In quale strato si trovano i neuroni eccitatori più piccoli e numerosi del cervelletto?",
+    "q": "In quale zona del cervelletto si trovano i neuroni eccitatori più piccoli e numerosi?",
     "a": "Strato dei granuli",
     "opzioni": [
-      "Strato piramidale interno",
+      "Corpo midollare",
       "Strato molecolare",
       "Strato di Purkinje",
       "Strato dei granuli"
@@ -358,10 +234,10 @@
     "q": "Quale arteria collega le due arterie cerebrali anteriori nel circolo di Willis?",
     "a": "Comunicante anteriore",
     "opzioni": [
-      "Carotide interna",
+      "Cerebrale anteriore",
       "Comunicante anteriore",
       "Comunicante posteriore",
-      "Basilare"
+      "Cerebrale posteriore"
     ]
   },
   {
@@ -394,7 +270,7 @@
     "a": "Coclea",
     "opzioni": [
       "Utricolo",
-      "Canali semicircolari",
+      "Vestibolo",
       "Sacculo",
       "Coclea"
     ]
@@ -791,10 +667,10 @@
     "q": "Quale nervo attraversa il tunnel carpale?",
     "a": "Nervo mediano",
     "opzioni": [
-      "Nervo muscolocutaneo",
+      "Nervo interosseo anteriore",
       "Nervo ulnare",
       "Nervo mediano",
-      "Nervo radiale"
+      "Nervo interosseo posteriore"
     ]
   },
   {
@@ -808,9 +684,9 @@
     "q": "Quale giro appartiene al lobo limbico?",
     "a": "Giro paraippocampale",
     "opzioni": [
-      "Giro angolare",
-      "Giro sopramarginale",
-      "Giro precentrale",
+      "Giro linguale",
+      "Giro occipitotemporale laterale",
+      "Giro temporale inferiore",
       "Giro paraippocampale"
     ]
   },
@@ -860,10 +736,10 @@
     "q": "Quale neurotrasmettitore è rilasciato dai neuroni pregangliari autonomi?",
     "a": "Acetilcolina",
     "opzioni": [
-      "Serotonina",
+      "Adrenalina",
       "Noradrenalina",
       "Acetilcolina",
-      "Dopamina"
+      "Ossido nitrico"
     ]
   },
   {
@@ -982,7 +858,7 @@
     "opzioni": [
       "Fibre Aα",
       "Fibre C",
-      "Fibre B",
+      "Fibre Aδ",
       "Fibre Aβ"
     ]
   },
@@ -1153,7 +1029,7 @@
     "a": "Cellule ependimali",
     "opzioni": [
       "Astrociti fibrosi",
-      "Cellule di Schwann",
+      "Cellule microgliali",
       "Cellule ependimali",
       "Oligodendrociti"
     ]
@@ -1171,7 +1047,7 @@
     "opzioni": [
       "Bulbo encefalico",
       "Talamo dorsale",
-      "Ponte di Varolio",
+      "Ponte",
       "Midollo spinale"
     ]
   },
@@ -1239,7 +1115,7 @@
     "opzioni": [
       "Cresta neurale",
       "Placode otico",
-      "Somiti",
+      "Mesoderma parassiale",
       "Notocorda"
     ]
   },
@@ -1512,9 +1388,9 @@
     "q": "Quale riflesso dipende dai segmenti C5-C6?",
     "a": "Bicipitale",
     "opzioni": [
-      "Achilleo",
+      "Stilo-ulnare",
       "Bicipitale",
-      "Patellare",
+      "Flessori delle dita",
       "Tricipitale"
     ]
   },
@@ -1580,7 +1456,7 @@
     ],
     "d": 2,
     "tipo": "scelta multipla",
-    "q": "Quale muscolo intrinseco dell'occhio è innervato dal simpatico?",
+    "q": "Quale muscolo del bulbo oculare è innervato dal simpatico?",
     "a": "Muscolo dilatatore della pupilla",
     "opzioni": [
       "Muscolo ciliare",
@@ -1600,10 +1476,10 @@
     "q": "Quale difetto deriva dalla mancata chiusura del neuroporo caudale?",
     "a": "Spina bifida",
     "opzioni": [
-      "Anencefalia",
-      "Encefalocele",
-      "Exencefalia",
-      "Spina bifida"
+      "Siringomielia",
+      "Diastematomielia",
+      "Spina bifida",
+      "Agenesia sacrale"
     ]
   },
   {
@@ -1633,9 +1509,9 @@
     "d": 1,
     "tipo": "scelta multipla",
     "q": "Quale vaso arterioso si divide nei due rami terminali destinati rispettivamente all'encefalo e alle strutture di collo e volto?",
-    "a": "Carotide comune",
+    "a": "Arteria carotide comune",
     "opzioni": [
-      "Carotide comune",
+      "Arteria carotide comune",
       "Tronco brachiocefalico",
       "Arteria succlavia",
       "Arteria vertebrale"
@@ -1826,7 +1702,7 @@
     "q": "Quale arteria irrora i cordoni anteriori e laterali nonché le corna anteriori del midollo spinale?",
     "a": "Arteria spinale anteriore",
     "opzioni": [
-      "Arteria intercostale posteriore",
+      "Arteria radicolare magna",
       "Arteria spinale posteriore",
       "Arteria vertebrale",
       "Arteria spinale anteriore"
@@ -1860,10 +1736,10 @@
     "q": "Quali arterie irrorano i nuclei della base e la sostanza bianca adiacente?",
     "a": "Arterie lenticolo-striate",
     "opzioni": [
-      "Arteria coroidea anteriore",
+      "Arterie corioidee posteriori",
       "Arterie lenticolo-striate",
       "Arterie talamoperforanti",
-      "Arterie corticali terminali"
+      "Arterie talamogenicolate"
     ]
   },
   {
@@ -1896,7 +1772,7 @@
     "q": "Quale nervo innerva il muscolo deltoide?",
     "a": "Nervo ascellare",
     "opzioni": [
-      "Nervo mediano",
+      "Nervo soprascapolare",
       "Nervo muscolocutaneo",
       "Nervo radiale",
       "Nervo ascellare"
@@ -1910,13 +1786,13 @@
     ],
     "d": 2,
     "tipo": "scelta multipla",
-    "q": "Quale plesso origina da C5-T1?",
-    "a": "Plesso brachiale",
+    "q": "Dai rami anteriori di quali nervi spinali origina il plesso brachiale?",
+    "a": "C5-T1",
     "opzioni": [
-      "Plesso brachiale",
-      "Plesso cervicale",
-      "Plesso sacrale",
-      "Plesso lombare"
+      "C5-T1",
+      "C1-C4",
+      "C4-C8",
+      "C6-T2"
     ]
   },
   {
@@ -1930,10 +1806,10 @@
     "q": "Quale cisterna subaracnoidea si trova sotto il cervelletto?",
     "a": "Cisterna magna",
     "opzioni": [
-      "Cisterna chiasmatica",
+      "Cisterna prepontina",
       "Cisterna magna",
       "Cisterna ambiens",
-      "Cisterna interpeduncolare"
+      "Cisterna pontocerebellare"
     ]
   },
   {
@@ -1947,8 +1823,8 @@
     "q": "Quale volume approssimativo di liquor è presente nell'adulto?",
     "a": "150 mL",
     "opzioni": [
-      "1000 mL",
       "500 mL",
+      "300 mL",
       "150 mL",
       "50 mL"
     ]
@@ -2054,7 +1930,7 @@
       "Fibre rampicanti",
       "Fibre muscoidi",
       "Fibre parallele",
-      "Assoni delle cellule di Purkinje"
+      "Fibre monoaminergiche"
     ]
   },
   {
@@ -2068,10 +1944,10 @@
     "q": "Quale percentuale approssimativa di fibre corticospinali decussa a livello bulbare?",
     "a": "85-90%",
     "opzioni": [
-      "20-30%",
-      "85-90%",
       "50-60%",
-      "100%"
+      "70-75%",
+      "85-90%",
+      "95-98%"
     ]
   },
   {
@@ -2123,7 +1999,7 @@
       "Collicoli inferiori",
       "Corpi genicolati laterali",
       "Collicoli superiori",
-      "Corpi mammillari"
+      "Nuclei pretettali"
     ]
   },
   {
@@ -2171,9 +2047,9 @@
     "q": "Quale area corticale riceve direttamente le fibre del tratto olfattivo senza relè talamico?",
     "a": "Corteccia piriforme",
     "opzioni": [
-      "Corteccia calcarina",
-      "Giro del cingolo",
-      "Ippocampo",
+      "Corteccia orbitofrontale",
+      "Corteccia insulare",
+      "Corteccia cingolata anteriore",
       "Corteccia piriforme"
     ]
   },
@@ -2206,9 +2082,9 @@
     "q": "Quale nervo innerva il muscolo coracobrachiale?",
     "a": "Nervo muscolocutaneo",
     "opzioni": [
-      "Nervo ulnare",
+      "Nervo pettorale mediale",
       "Nervo muscolocutaneo",
-      "Nervo mediano",
+      "Nervo sottoscapolare",
       "Nervo ascellare"
     ]
   },
@@ -2240,8 +2116,8 @@
     "q": "Quale arteria collega lateralmente il sistema carotideo con quello vertebro-basilare nel circolo di Willis?",
     "a": "Comunicante posteriore",
     "opzioni": [
-      "Cerebrale media",
-      "Basilare",
+      "Cerebrale anteriore",
+      "Cerebrale posteriore",
       "Comunicante anteriore",
       "Comunicante posteriore"
     ]
@@ -2308,9 +2184,9 @@
     "q": "Quale seno venoso è situato a lato della sella turcica e contiene la carotide interna?",
     "a": "Seno cavernoso",
     "opzioni": [
-      "Seno sigmoideo",
-      "Seno sagittale superiore",
-      "Seno trasverso",
+      "Seno sfenoparietale",
+      "Seno petroso superiore",
+      "Seno petroso inferiore",
       "Seno cavernoso"
     ]
   },
@@ -2429,10 +2305,10 @@
     "q": "Quale segno indica una lesione dei cordoni posteriori?",
     "a": "Segno di Romberg",
     "opzioni": [
-      "Segno di Hoffmann",
-      "Segno di Babinski",
+      "Segno di Stewart-Holmes",
+      "Segno di Lasègue",
       "Segno di Romberg",
-      "Clono"
+      "Segno di Kernig"
     ]
   },
   {
@@ -2565,11 +2441,11 @@
     "d": 2,
     "tipo": "scelta multipla",
     "q": "Quale prolungamento durale separa i due emisferi cerebrali?",
-    "a": "Falce cerebrale",
+    "a": "Falce del cervello",
     "opzioni": [
-      "Falce cerebellare",
+      "Falce del cervelletto",
       "Tentorio del cervelletto",
-      "Falce cerebrale",
+      "Falce del cervello",
       "Diaframma della sella"
     ]
   },
@@ -2635,11 +2511,11 @@
     "d": 3,
     "tipo": "scelta multipla",
     "q": "Come si chiama la principale arteria che irrora il midollo toraco-lombare inferiore?",
-    "a": "Arteria radicolare magna (di Adamkiewicz)",
+    "a": "Arteria radicolare magna",
     "opzioni": [
       "Arteria spinale posteriore",
       "Arteria spinale anteriore",
-      "Arteria radicolare magna (di Adamkiewicz)",
+      "Arteria radicolare magna",
       "Arteria sacrale mediana"
     ]
   },
@@ -2690,10 +2566,10 @@
     "q": "Quale nucleo motore somatico pontino innerva il muscolo retto laterale dell'occhio?",
     "a": "Nucleo dell'abducente",
     "opzioni": [
-      "Nucleo dell'ipoglosso",
+      "Nucleo dell'oculomotore",
       "Nucleo dell'abducente",
       "Nucleo del trocleare",
-      "Nucleo ambiguo"
+      "Nucleo del facciale"
     ]
   },
   {
@@ -2794,9 +2670,9 @@
     "q": "Qual è il centro del riflesso achilleo?",
     "a": "S1-S2",
     "opzioni": [
-      "C5-C6",
+      "L1-L2",
       "L2-L4",
-      "T10-T12",
+      "L4-L5",
       "S1-S2"
     ]
   },
@@ -3138,7 +3014,7 @@
     "q": "Quale nervo cranico trasmette il gusto dei due terzi anteriori della lingua?",
     "a": "Facciale (VII)",
     "opzioni": [
-      "Ipoglosso (XII)",
+      "Trigemino (V)",
       "Facciale (VII)",
       "Vago (X)",
       "Glossofaringeo (IX)"
@@ -3156,9 +3032,9 @@
     "a": "Area 4",
     "opzioni": [
       "Area 6",
-      "Area 17",
+      "Area 8",
       "Area 4",
-      "Area 22"
+      "Area 3, 1, 2"
     ]
   },
   {
@@ -3191,9 +3067,9 @@
     "a": "Seno sagittale inferiore",
     "opzioni": [
       "Seno sagittale inferiore",
-      "Seno sagittale superiore",
+      "Seno occipitale",
       "Seno petroso superiore",
-      "Seno cavernoso"
+      "Seno trasverso"
     ]
   },
   {
@@ -3242,7 +3118,7 @@
     "a": "Ganglio di Gasser",
     "opzioni": [
       "Ganglio genicolato",
-      "Ganglio ciliare",
+      "Ganglio di Scarpa",
       "Ganglio spirale",
       "Ganglio di Gasser"
     ]
@@ -3462,10 +3338,10 @@
     "q": "Quale seno venoso continua nella vena giugulare interna?",
     "a": "Seno sigmoideo",
     "opzioni": [
-      "Seno retto",
+      "Seno occipitale",
       "Seno petroso superiore",
       "Seno sigmoideo",
-      "Seno sagittale inferiore"
+      "Seno trasverso"
     ]
   },
   {
@@ -3519,7 +3395,7 @@
       "Uncus del temporale",
       "Tonsille cerebellari",
       "Giro del cingolo",
-      "Lobo frontale"
+      "Giro paraippocampale"
     ]
   },
   {
@@ -3533,10 +3409,10 @@
     "q": "Quale neurotrasmettitore è rilasciato dai neuroni postgangliari simpatici sulla maggior parte degli organi?",
     "a": "Noradrenalina",
     "opzioni": [
-      "Serotonina",
+      "Adrenalina",
       "Acetilcolina",
       "Noradrenalina",
-      "Dopamina"
+      "Ossido nitrico"
     ]
   },
   {
@@ -3620,9 +3496,9 @@
     "q": "Quale arteria è la principale responsabile dell'ematoma epidurale?",
     "a": "Arteria meningea media",
     "opzioni": [
-      "Arteria carotide interna",
-      "Arteria cerebrale media",
-      "Arteria vertebrale",
+      "Arteria meningea anteriore",
+      "Arteria meningea posteriore",
+      "Arteria meningea accessoria",
       "Arteria meningea media"
     ]
   },
@@ -3640,7 +3516,7 @@
     "opzioni": [
       "Nervo ulnare",
       "Nervo radiale",
-      "Nervo ascellare",
+      "Nervo muscolocutaneo",
       "Nervo mediano"
     ]
   },
@@ -3691,8 +3567,8 @@
     "a": "-70 mV",
     "opzioni": [
       "-30 mV",
-      "+30 mV",
-      "+70 mV",
+      "-55 mV",
+      "-90 mV",
       "-70 mV"
     ]
   },
@@ -3709,7 +3585,7 @@
     "opzioni": [
       "Cellule ciliate interne",
       "Cellule di Deiters",
-      "Cellule del ganglio spirale",
+      "Cellule ciliate esterne",
       "Cellule di Hensen"
     ]
   },
@@ -3775,11 +3651,11 @@
     "d": 3,
     "tipo": "scelta multipla",
     "q": "La lesione di quale nervo provoca il piede cadente?",
-    "a": "Nervo peroniero (fibulare) comune",
+    "a": "Nervo peroniero comune",
     "opzioni": [
-      "Nervo peroniero (fibulare) comune",
-      "Nervo femorale",
-      "Nervo otturatorio",
+      "Nervo peroniero comune",
+      "Nervo peroniero superficiale",
+      "Nervo surale",
       "Nervo tibiale"
     ]
   },
@@ -3830,8 +3706,8 @@
     "a": "L2-L4",
     "opzioni": [
       "S1-S2",
-      "C5-C6",
-      "T10-T12",
+      "L1-L2",
+      "L5-S1",
       "L2-L4"
     ]
   },
@@ -3894,11 +3770,11 @@
     ],
     "d": 2,
     "tipo": "scelta multipla",
-    "q": "Quale strato della corteccia cerebellare è situato più superficialmente?",
+    "q": "Quale zona del cervelletto è situata più superficialmente?",
     "a": "Strato molecolare",
     "opzioni": [
       "Strato di Purkinje",
-      "Strato piramidale interno",
+      "Corpo midollare",
       "Strato dei granuli",
       "Strato molecolare"
     ]
@@ -3986,7 +3862,7 @@
     "opzioni": [
       "Nervo radiale",
       "Nervo ulnare",
-      "Nervo ascellare",
+      "Nervo muscolocutaneo",
       "Nervo mediano"
     ]
   },
@@ -4004,7 +3880,7 @@
       "Microglia",
       "Astrocita",
       "Oligodendrocita",
-      "Cellula di Schwann"
+      "Cellula ependimale"
     ]
   },
   {
@@ -4127,7 +4003,7 @@
     "opzioni": [
       "Nervo ascellare",
       "Nervo radiale",
-      "Nervo ulnare",
+      "Nervo muscolocutaneo",
       "Nervo mediano"
     ]
   },
@@ -4212,7 +4088,7 @@
     "q": "Quale struttura corrisponde alla lamina II di Rexed, coinvolta nella modulazione del dolore?",
     "a": "Sostanza gelatinosa",
     "opzioni": [
-      "Nucleo toracico (di Clarke)",
+      "Nucleo toracico",
       "Sostanza gelatinosa",
       "Sostanza grigia intermedia",
       "Sostanza grigia centrale"
@@ -4487,12 +4363,12 @@
     "d": 3,
     "tipo": "scelta multipla",
     "q": "Quale struttura coordina lo sguardo orizzontale coniugato?",
-    "a": "Formazione reticolare pontina paramediana (FRPP)",
+    "a": "Formazione reticolare pontina paramediana",
     "opzioni": [
-      "Collicolo inferiore",
-      "Formazione reticolare pontina paramediana (FRPP)",
-      "Nucleo vestibolare laterale",
-      "Nucleo olivare superiore"
+      "Collicolo superiore",
+      "Formazione reticolare pontina paramediana",
+      "Nucleo vestibolare mediale",
+      "Nucleo interstiziale rostrale"
     ]
   },
   {
@@ -4607,7 +4483,7 @@
     ],
     "d": 2,
     "tipo": "scelta multipla",
-    "q": "Quale è il principale neurotrasmettitore eccitatorio del SNC?",
+    "q": "Qual è il principale neurotrasmettitore eccitatorio del SNC?",
     "a": "Glutammato",
     "opzioni": [
       "Glutammato",
@@ -4782,10 +4658,10 @@
     "q": "Quale struttura deriva dalle cellule della cresta neurale?",
     "a": "Gangli spinali",
     "opzioni": [
-      "Corteccia cerebrale",
-      "Corno anteriore del midollo",
+      "Epitelio olfattivo",
+      "Corticale del surrene",
       "Gangli spinali",
-      "Corteccia cerebellare"
+      "Cristallino"
     ]
   },
   {
@@ -4800,7 +4676,7 @@
     "a": "Spinale anteriore",
     "opzioni": [
       "Cerebellare antero-inferiore",
-      "Cerebrale posteriore",
+      "Spinale posteriore",
       "Cerebellare postero-inferiore",
       "Spinale anteriore"
     ]
@@ -5007,7 +4883,7 @@
       "Canali del potassio voltaggio-dipendenti",
       "Canali del sodio voltaggio-dipendenti",
       "Canali del calcio voltaggio-dipendenti",
-      "Canali del cloro ligando-dipendenti"
+      "Canali del cloro voltaggio-dipendenti"
     ]
   },
   {
@@ -5038,9 +4914,9 @@
     "q": "Quale riflesso ha afferenza dal glossofaringeo ed efferenza dal vago?",
     "a": "Riflesso faringeo",
     "opzioni": [
-      "Riflesso corneale",
-      "Riflesso fotomotore",
-      "Riflesso masseterino",
+      "Riflesso della tosse",
+      "Riflesso della deglutizione",
+      "Riflesso laringeo",
       "Riflesso faringeo"
     ]
   },
@@ -5089,8 +4965,8 @@
     "q": "Quale ramo della carotide interna irrora il tratto ottico, il globo pallido interno e parte della capsula interna?",
     "a": "Coroidea anteriore",
     "opzioni": [
-      "Oftalmica",
-      "Comunicante anteriore",
+      "Comunicante posteriore",
+      "Cerebrale anteriore",
       "Coroidea anteriore",
       "Cerebrale media"
     ]
@@ -5158,10 +5034,10 @@
     "q": "Quale sindrome causa perdita bilaterale a mantellina della sensibilità termo-dolorifica con conservazione del tatto?",
     "a": "Siringomielia",
     "opzioni": [
-      "Sclerosi laterale amiotrofica",
+      "Sindrome dell'arteria spinale anteriore",
       "Sindrome di Brown-Séquard",
       "Siringomielia",
-      "Sindrome della cauda equina"
+      "Tabe dorsale"
     ]
   },
   {
@@ -5260,9 +5136,9 @@
     "q": "Quale area lesa provoca afasia di Wernicke?",
     "a": "Giro temporale superiore",
     "opzioni": [
-      "Giro precentrale",
+      "Giro sopramarginale",
+      "Giro angolare",
       "Giro frontale inferiore",
-      "Giro del cingolo",
       "Giro temporale superiore"
     ]
   },
