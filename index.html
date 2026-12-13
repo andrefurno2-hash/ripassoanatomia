@@ -127,6 +127,11 @@
         <span class="cnt hidden" id="c3"></span><span class="go">›</span>
       </button>
     </div>
+    <div class="small" style="margin-top:14px;display:flex;gap:10px;justify-content:center">
+      <button class="ghost" id="esporta" style="padding:7px 12px;font-size:.82rem">⬇ Esporta progressi</button>
+      <button class="ghost" id="importa" style="padding:7px 12px;font-size:.82rem">⬆ Importa progressi</button>
+      <input type="file" id="importFile" accept=".json,application/json" class="hidden">
+    </div>
   </div>
 
   <!-- ===== ESERCIZI ===== -->
@@ -184,6 +189,16 @@ let S = JSON.parse(localStorage.getItem(KEY) || "null") || {points:0, cards:{}};
 const save = () => localStorage.setItem(KEY, JSON.stringify(S));
 const $ = id => document.getElementById(id);
 const INTERVALS_MIN = [0, 1440, 2880, 5760, 11520, 23040];
+const GENERIC_TAGS = new Set(["Neuroanatomia", "Vero/falso"]);
+
+function shuffle(arr) {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
 
 function addPoints(n) { S.points += n; save(); }
 function stats() {
@@ -207,18 +222,44 @@ function normalizzaTag(c) {
 }
 
 // ====== FILTRI E SCELTA SCHEDE ======
+let lastId = null;
 function filtered() {
   const sel = [...TAG_SEL];
-  return CARDS.filter(c => (DIFF === 0 || c.d === DIFF) && sel.every(t => c.tags.includes(t)));
+  return CARDS.filter(c => (DIFF === 0 || c.d === DIFF) && (!sel.length || sel.some(t => c.tags.includes(t))));
 }
 function pickDue() {
   const now = Date.now();
-  const due = filtered().filter(c => (S.cards[c.id]?.due || 0) <= now);
-  return due.length ? due[Math.floor(Math.random() * due.length)] : null;
+  let due = filtered().filter(c => (S.cards[c.id]?.due || 0) <= now);
+  if (due.length > 1 && lastId !== null) due = due.filter(c => c.id !== lastId);
+  if (!due.length) return null;
+  due.sort((a, b) => {
+    const sa = S.cards[a.id] || {box:0, due:0};
+    const sb = S.cards[b.id] || {box:0, due:0};
+    return (sa.box - sb.box) || (sa.due - sb.due);
+  });
+  const top = due.slice(0, Math.min(5, due.length));
+  const c = top[Math.floor(Math.random() * top.length)];
+  lastId = c.id;
+  return c;
+}
+function pickQuizCard() {
+  const now = Date.now();
+  let list = filtered();
+  if (list.length > 1 && lastId !== null) list = list.filter(c => c.id !== lastId);
+  if (!list.length) return null;
+  const due = list.filter(c => (S.cards[c.id]?.due || 0) <= now);
+  const pool = due.length ? due : list;
+  const c = pool[Math.floor(Math.random() * pool.length)];
+  lastId = c.id;
+  return c;
 }
 function pickSbagliata() {
-  const list = filtered().filter(c => S.cards[c.id]?.sbagliata);
-  return list.length ? list[Math.floor(Math.random() * list.length)] : null;
+  let list = filtered().filter(c => S.cards[c.id]?.sbagliata);
+  if (list.length > 1 && lastId !== null) list = list.filter(c => c.id !== lastId);
+  if (!list.length) return null;
+  const c = list[Math.floor(Math.random() * list.length)];
+  lastId = c.id;
+  return c;
 }
 function grade(card, ok) {
   const st = S.cards[card.id] || {box:0, due:0, sbagliata:false};
@@ -227,6 +268,34 @@ function grade(card, ok) {
   st.sbagliata = !ok;
   S.cards[card.id] = st;
   addPoints(ok ? 5 * card.d : 1);
+}
+
+function buildQuizOptions(c) {
+  if (Array.isArray(c.opzioni) && c.opzioni.length >= 2) {
+    return c.tipo === "vero/falso" ? [...c.opzioni] : shuffle(c.opzioni);
+  }
+  if (c.tipo === "vero/falso") return ["Vero", "Falso"];
+
+  const baseTags = new Set(c.tags.filter(t => !GENERIC_TAGS.has(t)));
+  const ansNorm = c.a.trim().toLowerCase();
+  const scored = CARDS
+    .filter(x => x.id !== c.id && x.tipo !== "vero/falso" && x.a && x.a.trim().toLowerCase() !== ansNorm)
+    .map(x => {
+      const shared = x.tags.reduce((acc, t) => acc + (baseTags.has(t) ? 1 : 0), 0);
+      return { a: x.a, shared, tie: Math.random() };
+    })
+    .sort((x, y) => (y.shared - x.shared) || (x.tie - y.tie));
+
+  const seen = new Set([ansNorm]);
+  const distractors = [];
+  for (const item of scored) {
+    const key = item.a.trim().toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    distractors.push(item.a);
+    if (distractors.length === 3) break;
+  }
+  return shuffle([c.a, ...distractors]);
 }
 
 // ====== ELEMENTI ======
@@ -329,22 +398,25 @@ function showFlash() {
 
 function showQuiz() {
   const box = $("box"); box.innerHTML = "";
-  const list = filtered();
-  if (list.length < 1 || CARDS.length < 4) { box.append(el("div","q","Nessuna scheda disponibile per questi filtri.")); return; }
-  const c = list[Math.floor(Math.random() * list.length)];
-  const wrong = CARDS.filter(x => x.id !== c.id).sort(() => Math.random() - .5).slice(0,3);
-  const opts = [c, ...wrong].sort(() => Math.random() - .5);
+  const c = pickQuizCard();
+  if (!c) { box.append(el("div","q","Nessuna scheda disponibile per questi filtri.")); return; }
+  const opts = buildQuizOptions(c);
+  if (opts.length < 2) { box.append(el("div","q","Servono più schede per generare le opzioni del quiz.")); return; }
   box.append(intestazione(c));
   box.append(el("div","q", c.q));
   let done = false;
-  opts.forEach(o => {
-    const b = el("button","opt", o.a);
+  opts.forEach(optText => {
+    const isCorrect = optText === c.a;
+    const b = el("button","opt", optText);
+    if (isCorrect) b.dataset.ok = "1";
     b.onclick = () => {
       if (done) return; done = true;
-      const ok = o.id === c.id;
-      b.classList.add(ok ? "good" : "bad");
-      if (!ok) [...box.querySelectorAll(".opt")].find(x => x.textContent === c.a).classList.add("good");
-      grade(c, ok);
+      b.classList.add(isCorrect ? "good" : "bad");
+      if (!isCorrect) {
+        const rightBtn = box.querySelector('.opt[data-ok="1"]');
+        if (rightBtn) rightBtn.classList.add("good");
+      }
+      grade(c, isCorrect);
       const next = el("button","main", "Prossima domanda ➡️");
       next.style.marginTop = "14px";
       next.onclick = showQuiz;
@@ -392,6 +464,30 @@ $("sheetBg").onclick = chiudiFiltri;
 $("applica").onclick = chiudiFiltri;
 $("cerca").oninput = costruisciChips;
 $("azzera").onclick = () => { TAG_SEL.clear(); DIFF = 0; $("cerca").value = ""; costruisciChips(); aggiornaBarra(); };
+$("esporta").onclick = () => {
+  const blob = new Blob([JSON.stringify(S, null, 2)], {type: "application/json"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "anatoripasso_progressi.json";
+  a.click();
+  URL.revokeObjectURL(a.href);
+};
+$("importa").onclick = () => $("importFile").click();
+$("importFile").onchange = e => {
+  const f = e.target.files[0];
+  if (!f) return;
+  const r = new FileReader();
+  r.onload = () => {
+    try {
+      const data = JSON.parse(r.result);
+      if (typeof data.points === "number" && data.cards && typeof data.cards === "object") {
+        S = data; save(); stats(); alert("Progressi importati.");
+      } else alert("File non valido.");
+    } catch { alert("File JSON non valido."); }
+  };
+  r.readAsText(f);
+  e.target.value = "";
+};
 document.querySelectorAll("#seg button").forEach(b => {
   b.onclick = () => { DIFF = +b.dataset.d; aggiornaBarra(); };
 });
